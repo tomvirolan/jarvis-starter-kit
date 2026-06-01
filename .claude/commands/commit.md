@@ -1,76 +1,41 @@
 # /commit
 
-> Commande pour commiter proprement les changements du workspace sur Git, sans risque d'exposer des secrets.
+Dès que cette commande est lancée, exécute immédiatement la séquence suivante sans attendre de confirmation préalable.
 
----
+## Séquence d'exécution
 
-## Mission
+**1. Vérifie si Git est installé** avec `git --version`. Si Git n'est pas installé, stoppe et indique-le.
 
-Quand je lance `/commit`, exécute la séquence suivante :
+**2. Vérifie si c'est un dépôt Git** avec `git status`.
 
-### Étape 1 : Vérifier l'état du dépôt
+Si ce n'est pas encore un dépôt Git, installe tout automatiquement :
+- Lance `git init`
+- Crée un `.gitignore` à la racine s'il n'existe pas, excluant : `.env` et variantes, `*.key`, `*.pem`, `.DS_Store`, `node_modules/`, `dist/`, `build/`, `.next/`, `.vscode/`, `.idea/`, `*.log`, `*.tmp`, `coverage/`
+- Annonce : "Git initialisé et .gitignore créé. Je continue avec le commit."
 
-Lance `git status` pour voir ce qui a changé. Si le dossier n'est pas encore un dépôt Git, propose d'abord de l'initialiser avec `git init`.
+**3. Vérifie la sécurité** : si `.env` ou un fichier contenant de vraies clés API apparaît dans les fichiers modifiés, stoppe et signale-le clairement. Sinon, continue.
 
-### Étape 2 : Sécurité avant tout
-
-Avant tout staging, vérifie qu'aucun fichier sensible ne va être commité :
-- `.env` et toutes ses variantes ne doivent jamais apparaître dans le staging
-- Si un fichier suspect est détecté, stoppe et signale-le clairement
-
-### Étape 3 : Me montrer ce qui va être commité
-
-Affiche un résumé lisible des fichiers modifiés/ajoutés/supprimés et demande-moi :
+**4. Affiche les fichiers modifiés** de façon lisible, puis pose cette unique question :
 
 ```
-Voici ce qui a changé :
-
-[liste des fichiers]
-
-Qu'est-ce qui justifie ce commit ? (Décris en une phrase ce que tu as fait)
+Décris en une phrase ce que tu as fait :
 ```
 
-### Étape 4 : Construire un message de commit clair
-
-À partir de ma réponse, construis un message de commit structuré :
-- Ligne 1 : résumé court en français (max 72 caractères), style impératif ("Ajoute", "Corrige", "Met à jour", "Crée")
-- Ligne 2 vide
-- Lignes suivantes : détails si nécessaire (fichiers impactés, contexte)
-
-Propose-moi le message avant de commiter :
+**5. Dès que tu as ma réponse**, construis un message de commit en français, style impératif, max 72 caractères en première ligne. Propose-le :
 
 ```
-Je vais commiter avec ce message :
+Je commite avec :
+"[message]"
 
-[message proposé]
-
-C'est bon ?
+OK ?
 ```
 
-### Étape 5 : Exécuter le commit
+**6. Dès validation**, stage les fichiers avec `git add` ciblé (jamais `git add -A` sans vérification) et crée le commit. Affiche le hash du commit.
 
-Une fois validé :
-1. Stage les fichiers appropriés (`git add` ciblé, jamais `git add .` sans vérification)
-2. Crée le commit avec le message validé
-3. Affiche la confirmation avec le hash du commit
+**7. Si un remote est configuré**, demande : "Veux-tu aussi pusher sur GitHub ?"
 
-### Étape 6 : Proposer le push (optionnel)
+## Règles
 
-Si un remote est configuré, demande :
-
-```
-Commit créé. Veux-tu aussi pusher sur GitHub maintenant ?
-```
-
-Si oui, lance `git push`. Si non, arrête là.
-
----
-
-## Règles importantes
-
-- Ne jamais commiter `.env`, `.env.local` ou tout fichier contenant de vraies clés
-- Toujours montrer un plan et attendre validation avant d'agir
-- Préférer un `git add` ciblé par fichier plutôt que `git add -A`
-- Si le workspace n'est pas initialisé en dépôt Git, proposer `git init` en premier
-- Communication en français
-- Pas de tirets longs (em dashes)
+- Démarrer immédiatement à l'activation, sans introduction
+- Ne jamais commiter `.env` ou ses variantes
+- Communication en français, pas de tirets longs
