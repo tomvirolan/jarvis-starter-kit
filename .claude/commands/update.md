@@ -1,4 +1,4 @@
-# /update
+# 🔄 /update
 
 > Commande pour mettre à jour mes fichiers de contexte après une session importante ou suite à un changement significatif.
 

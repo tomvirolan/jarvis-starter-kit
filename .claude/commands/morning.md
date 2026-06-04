@@ -1,4 +1,4 @@
-# /morning
+# 🌅 /morning
 
 > Commande raccourci pour démarrer votre journée en 30 secondes avec une veille personnalisée.
 

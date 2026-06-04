@@ -1,4 +1,4 @@
-# /prime
+# 🧠 /prime
 
 > Commande pour démarrer une nouvelle session avec contexte complet.
 

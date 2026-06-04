@@ -1,4 +1,4 @@
-# /commit
+# 💾 /commit
 
 Dès que cette commande est lancée, exécute immédiatement la séquence suivante sans attendre de confirmation préalable.
 
