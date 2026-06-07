@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Burgouz — Street-food créole · Guadeloupe</title>
+<meta name="description" content="Burgouz — bokits, burgers créoles & saveurs des îles, faits maison au Gosier, Guadeloupe. Commandez en ligne, livraison & retrait sur place." />
+
+<!-- ============ POLICES ============ -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+
+<!-- ============ ICÔNES (Lucide) ============ -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+<style>
+/* =====================================================================
+   BURGOUZ — Feuille de style
+   Palette chaude & gourmande, mobile-first, 100% responsive
+   ===================================================================== */
+
+:root{
+  /* Couleurs de marque */
+  --cream:      #F7F0E3;   /* fond principal, crème chaude */
+  --cream-2:    #FDF8EF;   /* cartes claires */
+  --ink:        #211A13;   /* texte / sections sombres (noir chaud) */
+  --espresso:   #2C231A;   /* fond sombre alternatif */
+  --terra:      #D9542B;   /* accent primaire — piment / flamme */
+  --terra-deep: #B23E1C;
+  --basil:      #4C7A3F;   /* vert colombo / basilic */
+  --mango:      #E9A23B;   /* touche mangue / curcuma */
+  --muted:      #6E6052;   /* texte secondaire */
+  --line:       #E4D9C6;   /* filets / bordures */
+  --line-dark:  rgba(247,240,227,.14);
+
+  --radius:   18px;
+  --radius-s: 12px;
+  --shadow:   0 18px 40px -22px rgba(33,26,19,.45);
+  --shadow-lg:0 40px 80px -36px rgba(33,26,19,.55);
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body:    "DM Sans", system-ui, sans-serif;
+
+  --maxw: 1200px;
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body{
+  font-family:var(--font-body);
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:17px;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+ul{ list-style:none; }
+
+h1,h2,h3,h4{ font-family:var(--font-display); font-weight:700; line-height:1.05; letter-spacing:-.02em; }
+
+.wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 24px; }
+.section{ padding:96px 0; }
+.eyebrow{
+  font-family:var(--font-body);
+  font-weight:700; font-size:.78rem; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--terra); display:inline-flex; align-items:center; gap:9px;
+}
+.eyebrow::before{ content:""; width:26px; height:2px; background:var(--terra); display:inline-block; }
+.section-head{ max-width:640px; margin-bottom:48px; }
+.section-head h2{ font-size:clamp(2.1rem, 5vw, 3.4rem); margin:14px 0 14px; }
+.section-head p{ color:var(--muted); font-size:1.06rem; }
+
+/* ---------- Boutons ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  font-weight:700; font-size:.98rem; padding:15px 26px; border-radius:999px;
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+  white-space:nowrap;
+}
+.btn i{ width:19px; height:19px; }
+.btn-primary{ background:var(--terra); color:#fff; box-shadow:0 12px 26px -12px var(--terra); }
+.btn-primary:hover{ background:var(--terra-deep); transform:translateY(-2px); box-shadow:0 18px 34px -14px var(--terra); }
+.btn-dark{ background:var(--ink); color:var(--cream); }
+.btn-dark:hover{ transform:translateY(-2px); background:#000; }
+.btn-ghost{ background:transparent; border:1.5px solid var(--ink); color:var(--ink); }
+.btn-ghost:hover{ background:var(--ink); color:var(--cream); transform:translateY(-2px); }
+.btn-light{ background:var(--cream); color:var(--ink); }
+.btn-light:hover{ transform:translateY(-2px); }
+.btn-wa{ background:#25D366; color:#0a2e17; }
+.btn-wa:hover{ transform:translateY(-2px); background:#1fb959; }
+.btn-sm{ padding:11px 18px; font-size:.9rem; }
+
+/* ---------- Placeholders photo (à remplacer par vos clichés) ---------- */
+.ph{
+  position:relative; overflow:hidden; border-radius:var(--radius);
+  background:
+    repeating-linear-gradient(135deg, rgba(178,62,28,.05) 0 14px, transparent 14px 28px),
+    radial-gradient(120% 120% at 20% 10%, #F4E2C6 0%, #ECC79B 45%, #E0A86F 100%);
+  display:flex; align-items:flex-end;
+}
+.ph::after{
+  content:attr(data-label);
+  font-family:ui-monospace, "SF Mono", Menlo, monospace;
+  font-size:.68rem; letter-spacing:.04em; text-transform:uppercase;
+  color:#7a4a26; background:rgba(255,255,255,.62); backdrop-filter:blur(2px);
+  padding:6px 11px; border-radius:999px; margin:12px; line-height:1.2;
+}
+.ph.dark{
+  background:
+    repeating-linear-gradient(135deg, rgba(0,0,0,.18) 0 14px, transparent 14px 28px),
+    radial-gradient(120% 120% at 30% 10%, #4a3a2a 0%, #2c231a 60%, #1b150f 100%);
+}
+.ph.dark::after{ color:#e9d4b5; background:rgba(0,0,0,.4); }
+
+/* =====================================================================
+   HEADER
+   ===================================================================== */
+header.nav{
+  position:fixed; top:0; left:0; right:0; z-index:90;
+  transition:background .35s ease, box-shadow .35s ease, padding .35s ease;
+  padding:20px 0;
+}
+header.nav.scrolled{
+  background:rgba(247,240,227,.92);
+  backdrop-filter:blur(12px) saturate(1.2);
+  box-shadow:0 1px 0 var(--line), 0 10px 30px -20px rgba(33,26,19,.4);
+  padding:12px 0;
+}
+.nav-inner{ display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.logo{ display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:800; font-size:1.5rem; letter-spacing:-.03em; color:var(--cream); transition:color .35s ease; }
+.scrolled .logo{ color:var(--ink); }
+.logo .dot{ width:11px; height:11px; border-radius:50%; background:var(--terra); display:inline-block; }
+.nav-links{ display:flex; align-items:center; gap:30px; }
+.nav-links a{ font-weight:600; font-size:.96rem; color:var(--cream); opacity:.92; transition:opacity .2s, color .35s; position:relative; }
+.scrolled .nav-links a{ color:var(--ink); }
+.nav-links a:hover{ opacity:1; }
+.nav-links a::after{ content:""; position:absolute; left:0; bottom:-6px; height:2px; width:0; background:var(--terra); transition:width .25s ease; }
+.nav-links a:hover::after{ width:100%; }
+.nav-right{ display:flex; align-items:center; gap:14px; }
+
+/* Bouton panier */
+.cart-btn{ position:relative; display:flex; align-items:center; gap:9px; background:var(--terra); color:#fff; padding:11px 18px; border-radius:999px; font-weight:700; font-size:.92rem; box-shadow:0 10px 22px -12px var(--terra); transition:transform .2s; }
+.cart-btn:hover{ transform:translateY(-2px); }
+.cart-btn i{ width:18px; height:18px; }
+.cart-count{ background:#fff; color:var(--terra); min-width:21px; height:21px; border-radius:999px; display:grid; place-items:center; font-size:.78rem; font-weight:800; padding:0 5px; }
+
+.burger{ display:none; width:46px; height:46px; border-radius:12px; align-items:center; justify-content:center; background:rgba(247,240,227,.14); color:var(--cream); }
+.scrolled .burger{ background:rgba(33,26,19,.08); color:var(--ink); }
+.burger i{ width:24px; height:24px; }
+
+/* =====================================================================
+   HERO
+   ===================================================================== */
+.hero{ position:relative; min-height:100svh; display:flex; align-items:center; color:var(--cream); overflow:hidden; }
+.hero-bg{ position:absolute; inset:0; z-index:0; }
+.hero-bg .ph{ position:absolute; inset:0; border-radius:0; }
+.hero-bg::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(20,15,10,.55) 0%, rgba(20,15,10,.35) 35%, rgba(20,15,10,.82) 100%); }
+.hero-inner{ position:relative; z-index:2; width:100%; padding-top:120px; padding-bottom:64px; }
+.hero-badge{ display:inline-flex; align-items:center; gap:9px; background:rgba(247,240,227,.14); border:1px solid rgba(247,240,227,.25); backdrop-filter:blur(6px); padding:8px 15px; border-radius:999px; font-size:.82rem; font-weight:600; letter-spacing:.02em; }
+.hero-badge .pin{ width:7px; height:7px; border-radius:50%; background:var(--mango); box-shadow:0 0 0 4px rgba(233,162,59,.25); }
+.hero h1{ font-size:clamp(3rem, 9vw, 6.6rem); font-weight:800; margin:22px 0 0; max-width:14ch; }
+.hero h1 .accent{ color:var(--terra); }
+.hero-sub{ font-size:clamp(1.05rem, 2.4vw, 1.4rem); max-width:46ch; margin-top:22px; color:rgba(247,240,227,.9); }
+.hero-cta{ display:flex; flex-wrap:wrap; gap:14px; margin-top:36px; }
+.hero-meta{ display:flex; flex-wrap:wrap; gap:28px; margin-top:48px; padding-top:30px; border-top:1px solid rgba(247,240,227,.18); }
+.hero-meta .item{ display:flex; align-items:center; gap:11px; }
+.hero-meta i{ width:22px; height:22px; color:var(--mango); }
+.hero-meta .k{ font-family:var(--font-display); font-weight:700; font-size:1.15rem; line-height:1; }
+.hero-meta .v{ font-size:.82rem; opacity:.8; }
+.scroll-hint{ position:absolute; left:50%; bottom:26px; transform:translateX(-50%); z-index:2; display:flex; flex-direction:column; align-items:center; gap:6px; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; opacity:.7; }
+.scroll-hint i{ width:18px; height:18px; animation:bob 1.8s ease-in-out infinite; }
+@keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(6px);} }
+
+/* =====================================================================
+   MENU DU JOUR
+   ===================================================================== */
+.daily{ background:var(--ink); color:var(--cream); }
+.daily-grid{ display:grid; grid-template-columns:1.05fr 1fr; gap:54px; align-items:center; }
+.daily .section-head h2{ color:var(--cream); }
+.daily .eyebrow{ color:var(--mango); }
+.daily .eyebrow::before{ background:var(--mango); }
+.daily-photo{ position:relative; }
+.daily-photo .ph{ aspect-ratio:4/5; box-shadow:var(--shadow-lg); }
+.daily-photo .price-tag{ position:absolute; top:-18px; right:-12px; background:var(--terra); color:#fff; font-family:var(--font-display); font-weight:800; font-size:1.55rem; width:96px; height:96px; border-radius:50%; display:grid; place-items:center; box-shadow:var(--shadow); transform:rotate(7deg); }
+.daily-photo .price-tag small{ display:block; font-size:.62rem; font-weight:600; letter-spacing:.06em; opacity:.85; }
+.badge-dispo{ display:inline-flex; align-items:center; gap:8px; background:rgba(76,122,63,.2); color:#9ed18d; border:1px solid rgba(76,122,63,.5); padding:7px 14px; border-radius:999px; font-size:.82rem; font-weight:700; }
+.badge-dispo .blip{ width:8px; height:8px; border-radius:50%; background:#7ed957; box-shadow:0 0 0 4px rgba(126,217,87,.25); animation:pulse 1.8s infinite; }
+@keyframes pulse{ 0%,100%{ opacity:1;} 50%{ opacity:.4;} }
+.daily h3{ font-size:clamp(2rem,4vw,2.8rem); margin:18px 0 14px; }
+.daily-desc{ color:rgba(247,240,227,.82); font-size:1.08rem; max-width:46ch; }
+.allergenes{ display:flex; flex-wrap:wrap; gap:9px; margin:24px 0 30px; }
+.chip-aller{ font-size:.78rem; font-weight:600; color:rgba(247,240,227,.78); border:1px solid var(--line-dark); padding:6px 12px; border-radius:999px; }
+.daily-actions{ display:flex; flex-wrap:wrap; gap:13px; align-items:center; }
+
+/* =====================================================================
+   CARTE COMPLÈTE
+   ===================================================================== */
+.filters{ display:flex; flex-wrap:wrap; gap:11px; margin-bottom:36px; }
+.filter{ display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; border:1.5px solid var(--line); background:var(--cream-2); font-weight:600; font-size:.9rem; color:var(--muted); transition:all .2s; }
+.filter i{ width:16px; height:16px; }
+.filter:hover{ border-color:var(--ink); color:var(--ink); }
+.filter.active{ background:var(--ink); color:var(--cream); border-color:var(--ink); }
+
+.cat-block{ margin-bottom:56px; }
+.cat-title{ display:flex; align-items:baseline; gap:14px; margin-bottom:26px; }
+.cat-title h3{ font-size:1.7rem; }
+.cat-title .rule{ flex:1; height:1px; background:var(--line); }
+.cat-title .num{ font-family:ui-monospace,monospace; color:var(--terra); font-weight:700; font-size:.95rem; }
+
+.menu-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.dish{ background:var(--cream-2); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; transition:transform .25s ease, box-shadow .25s ease, border-color .25s; }
+.dish:hover{ transform:translateY(-5px); box-shadow:var(--shadow); border-color:#d8c7a8; }
+.dish-photo{ aspect-ratio:3/2; }
+.dish-photo .ph{ width:100%; height:100%; border-radius:0; }
+.dish-body{ padding:20px; display:flex; flex-direction:column; flex:1; }
+.dish-tags{ display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; min-height:22px; }
+.tag{ font-size:.68rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:4px 9px; border-radius:999px; display:inline-flex; align-items:center; gap:5px; }
+.tag i{ width:12px; height:12px; }
+.tag.vege{ background:rgba(76,122,63,.14); color:var(--basil); }
+.tag.sansgluten{ background:rgba(233,162,59,.16); color:#b5781d; }
+.tag.chef{ background:rgba(217,84,43,.13); color:var(--terra); }
+.dish h4{ font-size:1.22rem; margin-bottom:6px; }
+.dish p{ font-size:.93rem; color:var(--muted); flex:1; }
+.dish-foot{ display:flex; align-items:center; justify-content:space-between; margin-top:18px; gap:12px; }
+.price{ font-family:var(--font-display); font-weight:800; font-size:1.3rem; }
+.add-btn{ display:inline-flex; align-items:center; gap:8px; background:var(--ink); color:var(--cream); padding:10px 16px; border-radius:999px; font-weight:700; font-size:.86rem; transition:background .2s, transform .2s; }
+.add-btn:hover{ background:var(--terra); transform:scale(1.04); }
+.add-btn i{ width:16px; height:16px; }
+.add-btn.added{ background:var(--basil); }
+.dish.hide{ display:none; }
+.empty-cat{ display:none; }
+
+/* =====================================================================
+   LIVRAISON
+   ===================================================================== */
+.livraison{ background:linear-gradient(180deg, var(--cream) 0%, #F1E7D4 100%); }
+.liv-grid{ display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center; }
+.liv-cards{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:6px; }
+.liv-card{ background:var(--cream-2); border:1px solid var(--line); border-radius:var(--radius); padding:24px; }
+.liv-card .ic{ width:46px; height:46px; border-radius:13px; background:rgba(217,84,43,.1); color:var(--terra); display:grid; place-items:center; margin-bottom:14px; }
+.liv-card .ic i{ width:23px; height:23px; }
+.liv-card h4{ font-size:1.05rem; margin-bottom:5px; }
+.liv-card p{ font-size:.9rem; color:var(--muted); }
+.liv-card .big{ font-family:var(--font-display); font-weight:800; font-size:1.5rem; color:var(--ink); }
+.liv-panel{ background:var(--ink); color:var(--cream); border-radius:var(--radius); padding:40px; box-shadow:var(--shadow-lg); }
+.liv-panel h3{ font-size:1.7rem; margin-bottom:10px; }
+.liv-panel p{ color:rgba(247,240,227,.78); margin-bottom:22px; }
+.liv-zones{ display:flex; flex-wrap:wrap; gap:9px; margin-bottom:26px; }
+.liv-zones span{ font-size:.84rem; font-weight:600; background:var(--line-dark); padding:7px 13px; border-radius:999px; }
+.liv-panel .or{ text-align:center; font-size:.8rem; color:rgba(247,240,227,.5); margin:16px 0; letter-spacing:.1em; text-transform:uppercase; }
+
+/* =====================================================================
+   HORAIRES & INFOS
+   ===================================================================== */
+.infos-grid{ display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:start; }
+.hours{ width:100%; border-collapse:collapse; }
+.hours tr{ border-bottom:1px solid var(--line); }
+.hours tr:last-child{ border-bottom:none; }
+.hours td{ padding:16px 6px; vertical-align:middle; }
+.hours .day{ font-weight:700; font-size:1.02rem; }
+.hours .time{ text-align:right; color:var(--muted); font-size:.96rem; font-variant-numeric:tabular-nums; }
+.hours tr.today{ background:rgba(217,84,43,.07); }
+.hours tr.today td:first-child{ position:relative; }
+.hours .closed{ color:var(--terra); font-weight:600; }
+.today-pill{ display:inline-flex; align-items:center; gap:6px; font-size:.66rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--terra); background:rgba(217,84,43,.12); padding:3px 8px; border-radius:999px; margin-left:10px; }
+.note-ferm{ margin-top:18px; font-size:.86rem; color:var(--muted); display:flex; gap:10px; align-items:flex-start; }
+.note-ferm i{ width:18px; height:18px; color:var(--mango); flex-shrink:0; margin-top:2px; }
+
+.contact-card{ background:var(--cream-2); border:1px solid var(--line); border-radius:var(--radius); padding:30px; }
+.contact-card h3{ font-size:1.35rem; margin-bottom:20px; }
+.contact-line{ display:flex; align-items:center; gap:15px; padding:13px 0; border-bottom:1px solid var(--line); }
+.contact-line:last-of-type{ border-bottom:none; }
+.contact-line .ic{ width:42px; height:42px; border-radius:12px; background:var(--ink); color:var(--cream); display:grid; place-items:center; flex-shrink:0; }
+.contact-line .ic i{ width:20px; height:20px; }
+.contact-line .lbl{ font-size:.76rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); }
+.contact-line .val{ font-weight:700; font-size:1.02rem; }
+
+/* =====================================================================
+   LOCALISATION
+   ===================================================================== */
+.localisation{ background:var(--espresso); color:var(--cream); }
+.localisation .eyebrow{ color:var(--mango); }
+.localisation .eyebrow::before{ background:var(--mango); }
+.localisation .section-head h2{ color:var(--cream); }
+.loc-grid{ display:grid; grid-template-columns:1fr 1.2fr; gap:40px; align-items:stretch; }
+.loc-info{ display:flex; flex-direction:column; gap:22px; }
+.loc-addr h3{ font-size:1.5rem; margin-bottom:8px; }
+.loc-addr p{ color:rgba(247,240,227,.8); }
+.access-list{ display:flex; flex-direction:column; gap:14px; }
+.access-list li{ display:flex; gap:13px; align-items:flex-start; }
+.access-list .ic{ width:40px; height:40px; border-radius:11px; background:var(--line-dark); display:grid; place-items:center; flex-shrink:0; }
+.access-list .ic i{ width:20px; height:20px; color:var(--mango); }
+.access-list .t{ font-weight:700; }
+.access-list .d{ font-size:.88rem; color:rgba(247,240,227,.7); }
+.map-wrap{ border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-lg); min-height:380px; border:1px solid var(--line-dark); }
+.map-wrap iframe{ width:100%; height:100%; min-height:380px; border:0; filter:grayscale(.15) contrast(1.02); }
+
+/* =====================================================================
+   À PROPOS
+   ===================================================================== */
+.about-grid{ display:grid; grid-template-columns:1fr 1.05fr; gap:54px; align-items:center; }
+.about-photos{ display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto auto; gap:16px; }
+.about-photos .ph:nth-child(1){ grid-row:span 2; aspect-ratio:3/5; }
+.about-photos .ph:nth-child(2){ aspect-ratio:1/1; }
+.about-photos .ph:nth-child(3){ aspect-ratio:1/1; }
+.about-text h2{ font-size:clamp(2rem,4.5vw,3rem); margin:14px 0 18px; }
+.about-text > p{ color:var(--muted); font-size:1.06rem; margin-bottom:14px; }
+.values{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:30px; }
+.value{ display:flex; gap:14px; align-items:flex-start; }
+.value .ic{ width:44px; height:44px; border-radius:12px; background:rgba(76,122,63,.12); color:var(--basil); display:grid; place-items:center; flex-shrink:0; }
+.value .ic i{ width:22px; height:22px; }
+.value h4{ font-size:1.02rem; margin-bottom:3px; }
+.value p{ font-size:.88rem; color:var(--muted); }
+
+/* =====================================================================
+   AVIS
+   ===================================================================== */
+.avis{ background:var(--ink); color:var(--cream); }
+.avis .eyebrow{ color:var(--mango); }
+.avis .eyebrow::before{ background:var(--mango); }
+.avis .section-head h2{ color:var(--cream); }
+.avis-top{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:44px; }
+.rating-big{ display:flex; align-items:center; gap:18px; }
+.rating-big .score{ font-family:var(--font-display); font-weight:800; font-size:3.6rem; line-height:1; }
+.stars{ display:inline-flex; gap:3px; color:var(--mango); }
+.stars i{ width:19px; height:19px; fill:var(--mango); }
+.avis-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.avis-card{ background:rgba(247,240,227,.05); border:1px solid var(--line-dark); border-radius:var(--radius); padding:28px; display:flex; flex-direction:column; gap:16px; }
+.avis-card .stars i{ width:16px; height:16px; }
+.avis-card .txt{ font-size:1.02rem; color:rgba(247,240,227,.92); flex:1; }
+.avis-card .who{ display:flex; align-items:center; gap:12px; }
+.avis-card .av{ width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--terra),var(--mango)); display:grid; place-items:center; font-family:var(--font-display); font-weight:800; color:#fff; }
+.avis-card .name{ font-weight:700; }
+.avis-card .meta{ font-size:.8rem; color:rgba(247,240,227,.55); }
+
+/* =====================================================================
+   FOOTER
+   ===================================================================== */
+footer{ background:#17110b; color:rgba(247,240,227,.7); padding:72px 0 30px; }
+.foot-grid{ display:grid; grid-template-columns:1.6fr 1fr 1fr 1.2fr; gap:40px; padding-bottom:48px; border-bottom:1px solid var(--line-dark); }
+.foot-brand .logo{ color:var(--cream); margin-bottom:16px; }
+.foot-brand p{ font-size:.92rem; max-width:34ch; }
+.foot-col h5{ font-family:var(--font-display); color:var(--cream); font-size:1rem; margin-bottom:16px; }
+.foot-col a{ display:block; padding:6px 0; font-size:.92rem; transition:color .2s; }
+.foot-col a:hover{ color:var(--terra); }
+.socials{ display:flex; gap:11px; margin-top:8px; }
+.socials a{ width:42px; height:42px; border-radius:11px; background:var(--line-dark); display:grid; place-items:center; transition:background .2s, transform .2s; }
+.socials a:hover{ background:var(--terra); transform:translateY(-3px); color:#fff; }
+.socials i{ width:19px; height:19px; }
+.foot-bottom{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; padding-top:26px; font-size:.83rem; }
+.foot-bottom a:hover{ color:var(--cream); }
+
+/* =====================================================================
+   PANIER (drawer latéral)
+   ===================================================================== */
+.cart-overlay{ position:fixed; inset:0; background:rgba(20,15,10,.5); backdrop-filter:blur(3px); z-index:120; opacity:0; visibility:hidden; transition:opacity .3s, visibility .3s; }
+.cart-overlay.open{ opacity:1; visibility:visible; }
+.cart-drawer{ position:fixed; top:0; right:0; height:100%; width:min(420px,100vw); background:var(--cream); z-index:130; transform:translateX(100%); transition:transform .38s cubic-bezier(.4,0,.1,1); display:flex; flex-direction:column; box-shadow:var(--shadow-lg); }
+.cart-drawer.open{ transform:translateX(0); }
+.cart-header{ display:flex; align-items:center; justify-content:space-between; padding:22px 24px; border-bottom:1px solid var(--line); }
+.cart-header h3{ font-size:1.3rem; display:flex; align-items:center; gap:10px; }
+.cart-close{ width:40px; height:40px; border-radius:11px; background:var(--cream-2); display:grid; place-items:center; transition:background .2s; }
+.cart-close:hover{ background:var(--line); }
+.cart-items{ flex:1; overflow-y:auto; padding:14px 24px; }
+.cart-empty{ display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; text-align:center; color:var(--muted); gap:14px; padding:40px; }
+.cart-empty i{ width:48px; height:48px; color:var(--line); }
+.ci{ display:flex; gap:14px; padding:16px 0; border-bottom:1px solid var(--line); }
+.ci-thumb{ width:64px; height:64px; border-radius:12px; flex-shrink:0; }
+.ci-thumb .ph{ width:100%; height:100%; border-radius:12px; }
+.ci-thumb .ph::after{ display:none; }
+.ci-main{ flex:1; min-width:0; }
+.ci-main h4{ font-size:1rem; font-family:var(--font-body); font-weight:700; }
+.ci-price{ color:var(--terra); font-weight:700; font-size:.92rem; }
+.ci-controls{ display:flex; align-items:center; gap:14px; margin-top:8px; }
+.qty{ display:flex; align-items:center; gap:0; border:1.5px solid var(--line); border-radius:999px; overflow:hidden; }
+.qty button{ width:30px; height:30px; display:grid; place-items:center; color:var(--ink); transition:background .15s; }
+.qty button:hover{ background:var(--line); }
+.qty button i{ width:15px; height:15px; }
+.qty .n{ min-width:26px; text-align:center; font-weight:700; font-size:.92rem; }
+.ci-remove{ color:var(--muted); font-size:.82rem; font-weight:600; display:inline-flex; align-items:center; gap:5px; transition:color .2s; }
+.ci-remove:hover{ color:var(--terra); }
+.ci-remove i{ width:14px; height:14px; }
+.cart-foot{ padding:22px 24px; border-top:1px solid var(--line); background:var(--cream-2); }
+.cart-row{ display:flex; justify-content:space-between; gap:14px; font-size:.95rem; margin-bottom:9px; color:var(--muted); }
+.cart-row span:last-child{ white-space:nowrap; }
+.cart-row.total{ font-size:1.3rem; font-weight:800; font-family:var(--font-display); color:var(--ink); margin:14px 0 18px; padding-top:14px; border-top:1px solid var(--line); }
+.cart-foot .btn{ width:100%; }
+.cart-min-note{ font-size:.8rem; color:var(--terra); text-align:center; margin-top:12px; font-weight:600; }
+.cart-min-note.ok{ color:var(--basil); }
+
+/* =====================================================================
+   ANIMATIONS AU SCROLL
+   ===================================================================== */
+.reveal{ opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+.reveal.in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion: reduce){
+  .reveal{ opacity:1; transform:none; transition:none; }
+  html{ scroll-behavior:auto; }
+}
+
+/* Toast confirmation ajout */
+.toast{ position:fixed; bottom:26px; left:50%; transform:translateX(-50%) translateY(120%); background:var(--ink); color:var(--cream); padding:14px 22px; border-radius:999px; font-weight:600; font-size:.92rem; z-index:140; box-shadow:var(--shadow-lg); display:flex; align-items:center; gap:10px; transition:transform .35s cubic-bezier(.2,.8,.2,1); }
+.toast i{ width:18px; height:18px; color:#7ed957; }
+.toast.show{ transform:translateX(-50%) translateY(0); }
+
+/* =====================================================================
+   RESPONSIVE
+   ===================================================================== */
+@media (max-width:1024px){
+  .menu-grid{ grid-template-columns:repeat(2,1fr); }
+  .avis-grid{ grid-template-columns:1fr; }
+  .foot-grid{ grid-template-columns:1fr 1fr; gap:32px; }
+}
+@media (max-width:860px){
+  .section{ padding:72px 0; }
+  .nav-links{ display:none; }
+  .burger{ display:flex; }
+  .nav-right .cart-btn span.lbl{ display:none; }
+  .daily-grid, .liv-grid, .infos-grid, .loc-grid, .about-grid{ grid-template-columns:1fr; gap:40px; }
+  .daily-photo{ order:-1; }
+  .liv-cards{ grid-template-columns:1fr 1fr; }
+  .about-photos{ max-width:480px; }
+  .map-wrap{ min-height:320px; }
+
+  /* Menu mobile déroulant */
+  .mobile-menu{ position:fixed; inset:0; background:var(--ink); z-index:100; display:flex; flex-direction:column; padding:90px 28px 40px; transform:translateY(-100%); transition:transform .4s cubic-bezier(.4,0,.1,1); }
+  .mobile-menu.open{ transform:translateY(0); }
+  .mobile-menu a{ color:var(--cream); font-family:var(--font-display); font-weight:700; font-size:1.8rem; padding:14px 0; border-bottom:1px solid var(--line-dark); }
+  .mobile-menu .mm-cta{ margin-top:auto; display:flex; flex-direction:column; gap:12px; }
+}
+@media (max-width:560px){
+  body{ font-size:16px; }
+  .wrap{ padding:0 18px; }
+  .section{ padding:60px 0; }
+  .menu-grid{ grid-template-columns:1fr; }
+  .liv-cards{ grid-template-columns:1fr; }
+  .values{ grid-template-columns:1fr; }
+  .about-photos{ grid-template-columns:1fr 1fr; }
+  .hero-meta{ gap:18px; }
+  .liv-panel{ padding:28px; }
+  .daily-photo .price-tag{ width:80px; height:80px; font-size:1.3rem; }
+  .foot-grid{ grid-template-columns:1fr; }
+  .rating-big .score{ font-size:2.8rem; }
+}
+.mobile-menu{ display:none; }
+@media (max-width:860px){ .mobile-menu{ display:flex; } }
+</style>
+</head>
+<body>
+
+<!-- ============================= HEADER ============================= -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#accueil" class="logo"><span class="dot"></span>Burgouz</a>
+    <nav class="nav-links">
+      <a href="#menu-jour">Menu du jour</a>
+      <a href="#carte">La carte</a>
+      <a href="#livraison">Livraison</a>
+      <a href="#infos">Horaires</a>
+      <a href="#about">À propos</a>
+    </nav>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartOpen" aria-label="Ouvrir le panier">
+        <i data-lucide="shopping-bag"></i>
+        <span class="lbl">Panier</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#menu-jour">Menu du jour</a>
+  <a href="#carte">La carte</a>
+  <a href="#livraison">Livraison</a>
+  <a href="#infos">Horaires & infos</a>
+  <a href="#localisation">Localisation</a>
+  <a href="#about">À propos</a>
+  <div class="mm-cta">
+    <a href="#carte" class="btn btn-primary"><i data-lucide="utensils"></i>Voir le menu</a>
+  </div>
+</div>
+
+<!-- ============================= HERO ============================= -->
+<section class="hero" id="accueil">
+  <div class="hero-bg">
+    <div class="ph dark" data-label="Photo d'ambiance — devanture / plat signature plein cadre"></div>
+  </div>
+  <div class="wrap hero-inner">
+    <span class="hero-badge reveal"><span class="pin"></span>Le Gosier · Guadeloupe · 100% fait maison</span>
+    <h1 class="reveal">Le bokit créole,<br /><span class="accent">version street.</span></h1>
+    <p class="hero-sub reveal">Bokits dorés, burgers boucanés et saveurs des îles. On cuisine à la minute, avec les produits du pays — à emporter, en livraison, ou sur place.</p>
+    <div class="hero-cta reveal">
+      <a href="#carte" class="btn btn-primary"><i data-lucide="shopping-bag"></i>Commander maintenant</a>
+      <a href="#menu-jour" class="btn btn-light"><i data-lucide="utensils"></i>Voir le menu</a>
+    </div>
+    <div class="hero-meta reveal">
+      <div class="item"><i data-lucide="star"></i><div><div class="k">4,8/5</div><div class="v">320+ avis</div></div></div>
+      <div class="item"><i data-lucide="bike"></i><div><div class="k">30–45 min</div><div class="v">Livraison</div></div></div>
+      <div class="item"><i data-lucide="flame"></i><div><div class="k">Boucané</div><div class="v">Au feu de bois</div></div></div>
+    </div>
+  </div>
+  <a href="#menu-jour" class="scroll-hint">Découvrir<i data-lucide="chevron-down"></i></a>
+</section>
+
+<!-- ============================= MENU DU JOUR ============================= -->
+<section class="section daily" id="menu-jour">
+  <div class="wrap">
+    <div class="daily-grid">
+      <div class="daily-photo reveal">
+        <div class="ph dark" data-label="Photo — Bokit boucané du jour"></div>
+        <div class="price-tag">9,50€<small>le bokit</small></div>
+      </div>
+      <div class="daily-text reveal">
+        <span class="eyebrow">Le plat du jour</span>
+        <div style="margin:14px 0 4px"><span class="badge-dispo"><span class="blip"></span>Disponible aujourd'hui</span></div>
+        <h3>Bokit Boucané, sauce chien</h3>
+        <p class="daily-desc">Notre pain bokit frit minute, garni de poulet boucané au feu de bois, crudités croquantes et notre sauce chien maison bien relevée. Le classique de la maison, en plus généreux.</p>
+        <div class="allergenes">
+          <span class="chip-aller">Allergènes : Gluten</span>
+          <span class="chip-aller">Œuf</span>
+          <span class="chip-aller">Moutarde</span>
+        </div>
+        <div class="daily-actions">
+          <button class="btn btn-primary" data-add="bokit-boucane"><i data-lucide="plus"></i>Ajouter au panier</button>
+          <span style="color:rgba(247,240,227,.6); font-size:.9rem;">Servi avec ti-piment à part 🌶️</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CARTE COMPLÈTE ============================= -->
+<section class="section" id="carte">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">La carte</span>
+      <h2>Tout est fait maison, chaque jour.</h2>
+      <p>Des entrées créoles aux desserts coco. Filtrez selon vos envies et composez votre commande.</p>
+    </div>
+
+    <!-- Filtres -->
+    <div class="filters reveal" id="filters">
+      <button class="filter active" data-filter="all"><i data-lucide="list"></i>Tout</button>
+      <button class="filter" data-filter="vege"><i data-lucide="leaf"></i>Végétarien</button>
+      <button class="filter" data-filter="sansgluten"><i data-lucide="wheat-off"></i>Sans gluten</button>
+      <button class="filter" data-filter="chef"><i data-lucide="chef-hat"></i>Spécialité du chef</button>
+    </div>
+
+    <!-- Les catégories sont générées par JavaScript -->
+    <div id="menuRoot"></div>
+  </div>
+</section>
+
+<!-- ============================= LIVRAISON ============================= -->
+<section class="section livraison" id="livraison">
+  <div class="wrap">
+    <div class="liv-grid">
+      <div class="liv-left reveal">
+        <span class="eyebrow">Livraison & retrait</span>
+        <h2 style="font-size:clamp(2rem,4.5vw,3rem); margin:14px 0 16px;">On vous l'apporte tout chaud.</h2>
+        <p style="color:var(--muted); max-width:44ch; margin-bottom:6px;">Commandez en quelques clics, on prépare et on livre dans tout l'est de la Grande-Terre. Pressé ? Passez prendre votre commande au comptoir.</p>
+        <div class="liv-cards">
+          <div class="liv-card">
+            <div class="ic"><i data-lucide="map-pin"></i></div>
+            <h4>Zone de livraison</h4>
+            <p>Le Gosier, Pointe-à-Pitre, Les Abymes & Baie-Mahault.</p>
+          </div>
+          <div class="liv-card">
+            <div class="ic"><i data-lucide="clock"></i></div>
+            <h4>Délai estimé</h4>
+            <p class="big">30–45 min</p>
+          </div>
+          <div class="liv-card">
+            <div class="ic"><i data-lucide="wallet"></i></div>
+            <h4>Commande min.</h4>
+            <p class="big">15 €</p>
+          </div>
+          <div class="liv-card">
+            <div class="ic"><i data-lucide="truck"></i></div>
+            <h4>Frais de livraison</h4>
+            <p>3 € — <strong>offerts dès 30 €</strong> de commande.</p>
+          </div>
+        </div>
+      </div>
+      <div class="liv-panel reveal">
+        <h3>Prêt à commander ?</h3>
+        <p>Ajoutez vos plats au panier puis finalisez sur WhatsApp en un message — ou écrivez-nous directement.</p>
+        <div class="liv-zones">
+          <span>📍 Le Gosier</span><span>📍 Pointe-à-Pitre</span><span>📍 Les Abymes</span><span>📍 Baie-Mahault</span>
+        </div>
+        <a href="#carte" class="btn btn-primary" style="width:100%; margin-bottom:12px;"><i data-lucide="shopping-bag"></i>Composer ma commande</a>
+        <a href="https://wa.me/590690000000?text=Bonjour%20Burgouz%2C%20je%20souhaite%20commander" target="_blank" rel="noopener" class="btn btn-wa" style="width:100%;"><i data-lucide="message-circle"></i>Commander sur WhatsApp</a>
+        <p class="or">— ou —</p>
+        <div style="display:flex; align-items:center; gap:13px; justify-content:center;">
+          <i data-lucide="store" style="width:20px;height:20px;color:var(--mango)"></i>
+          <span style="font-size:.95rem;">Retrait sur place au comptoir, sans frais.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= HORAIRES & INFOS ============================= -->
+<section class="section" id="infos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Horaires & infos pratiques</span>
+      <h2>Quand passer nous voir.</h2>
+    </div>
+    <div class="infos-grid">
+      <div class="reveal">
+        <table class="hours" id="hours">
+          <tr data-day="1"><td class="day">Lundi</td><td class="time closed">Fermé</td></tr>
+          <tr data-day="2"><td class="day">Mardi</td><td class="time">11h30 – 14h30&nbsp;&nbsp;·&nbsp;&nbsp;18h30 – 22h00</td></tr>
+          <tr data-day="3"><td class="day">Mercredi</td><td class="time">11h30 – 14h30&nbsp;&nbsp;·&nbsp;&nbsp;18h30 – 22h00</td></tr>
+          <tr data-day="4"><td class="day">Jeudi</td><td class="time">11h30 – 14h30&nbsp;&nbsp;·&nbsp;&nbsp;18h30 – 22h00</td></tr>
+          <tr data-day="5"><td class="day">Vendredi</td><td class="time">11h30 – 15h00&nbsp;&nbsp;·&nbsp;&nbsp;18h30 – 23h00</td></tr>
+          <tr data-day="6"><td class="day">Samedi</td><td class="time">11h30 – 15h00&nbsp;&nbsp;·&nbsp;&nbsp;18h30 – 23h00</td></tr>
+          <tr data-day="0"><td class="day">Dimanche</td><td class="time">11h30 – 15h00</td></tr>
+        </table>
+        <div class="note-ferm">
+          <i data-lucide="info"></i>
+          <span>Fermé le lundi, les 25 décembre et 1er janvier. Horaires étendus pendant les jours fériés et le carnaval — suivez-nous sur Instagram.</span>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <h3>Nous contacter</h3>
+        <div class="contact-line">
+          <div class="ic"><i data-lucide="phone"></i></div>
+          <div><div class="lbl">Téléphone</div><a class="val" href="tel:+590690000000">+590 690 00 00 00</a></div>
+        </div>
+        <div class="contact-line">
+          <div class="ic"><i data-lucide="message-circle"></i></div>
+          <div><div class="lbl">WhatsApp</div><a class="val" href="https://wa.me/590690000000" target="_blank" rel="noopener">+590 690 00 00 00</a></div>
+        </div>
+        <div class="contact-line">
+          <div class="ic"><i data-lucide="mail"></i></div>
+          <div><div class="lbl">Email</div><a class="val" href="mailto:bonjour@burgouz.gp">bonjour@burgouz.gp</a></div>
+        </div>
+        <a href="#carte" class="btn btn-dark btn-sm" style="width:100%; margin-top:20px;"><i data-lucide="utensils"></i>Commander en ligne</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= LOCALISATION ============================= -->
+<section class="section localisation" id="localisation">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Localisation</span>
+      <h2>Au cœur du bourg du Gosier.</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-info reveal">
+        <div class="loc-addr">
+          <h3>Burgouz</h3>
+          <p>15 Rue de la Plage<br />97190 Le Gosier, Guadeloupe</p>
+        </div>
+        <ul class="access-list">
+          <li>
+            <div class="ic"><i data-lucide="bus"></i></div>
+            <div><div class="t">En bus</div><div class="d">Lignes Karu'lis vers « Le Gosier Bourg », arrêt à 2 min à pied.</div></div>
+          </li>
+          <li>
+            <div class="ic"><i data-lucide="circle-parking"></i></div>
+            <div><div class="t">Parking</div><div class="d">Parking gratuit du bourg à 50 m, places minute devant le comptoir.</div></div>
+          </li>
+          <li>
+            <div class="ic"><i data-lucide="footprints"></i></div>
+            <div><div class="t">À pied</div><div class="d">À 3 min de la plage de la Datcha et du front de mer.</div></div>
+          </li>
+        </ul>
+        <a href="https://www.google.com/maps?q=Le+Gosier+Guadeloupe" target="_blank" rel="noopener" class="btn btn-light btn-sm" style="align-self:flex-start;"><i data-lucide="navigation"></i>Itinéraire</a>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps?q=Le+Gosier+Guadeloupe&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Carte — Burgouz, Le Gosier, Guadeloupe"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= À PROPOS ============================= -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-photos reveal">
+        <div class="ph" data-label="Photo — le chef au comptoir"></div>
+        <div class="ph" data-label="Photo — cuisine / feu de bois"></div>
+        <div class="ph" data-label="Photo — l'équipe"></div>
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">Notre histoire</span>
+        <h2>Né d'un food-truck, devenu un repère.</h2>
+        <p>Tout commence sur le bord de mer du Gosier, avec un petit camion, une friteuse et la recette de bokit de manman Lucie. Le chef <strong>Kévin Alphonse</strong>, enfant de Pointe-à-Pitre, voulait une seule chose : un bokit généreux, dressé comme un vrai burger, sans rien perdre de l'âme créole.</p>
+        <p>Dix ans plus tard, Burgouz est une adresse — mais la cuisine n'a pas bougé : produits du pays, marinades qui prennent leur temps, et ce feu de bois qui parfume tout le boucané.</p>
+        <div class="values">
+          <div class="value">
+            <div class="ic"><i data-lucide="sprout"></i></div>
+            <div><h4>Produits du pays</h4><p>Légumes, piments et épices des marchés de Guadeloupe.</p></div>
+          </div>
+          <div class="value">
+            <div class="ic"><i data-lucide="hand-platter"></i></div>
+            <div><h4>Fait maison</h4><p>Pains, sauces et marinades préparés sur place chaque matin.</p></div>
+          </div>
+          <div class="value">
+            <div class="ic"><i data-lucide="flame"></i></div>
+            <div><h4>Au feu de bois</h4><p>Le vrai boucané, fumé lentement comme à la maison.</p></div>
+          </div>
+          <div class="value">
+            <div class="ic"><i data-lucide="heart-handshake"></i></div>
+            <div><h4>Créole assumé</h4><p>Des saveurs franches, généreuses et bien relevées.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= AVIS ============================= -->
+<section class="section avis" id="avis">
+  <div class="wrap">
+    <div class="avis-top">
+      <div class="reveal">
+        <span class="eyebrow">Ils ont goûté</span>
+        <h2 style="color:var(--cream); font-size:clamp(2rem,4.5vw,3rem); margin-top:14px;">Vous allez vous régaler.</h2>
+      </div>
+      <div class="rating-big reveal">
+        <div class="score">4,8</div>
+        <div>
+          <div class="stars">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </div>
+          <div style="font-size:.88rem; color:rgba(247,240,227,.6); margin-top:6px;">Basé sur 320+ avis Google</div>
+        </div>
+      </div>
+    </div>
+    <div class="avis-grid">
+      <div class="avis-card reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p class="txt">« Le meilleur bokit boucané de l'île, sans exagérer. Pain ultra frais, sauce chien parfaite. On revient chaque vendredi. »</p>
+        <div class="who"><div class="av">M</div><div><div class="name">Marie-Laure C.</div><div class="meta">Le Gosier · il y a 2 semaines</div></div></div>
+      </div>
+      <div class="avis-card reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p class="txt">« Burger Colombo une tuerie 🔥 Livraison rapide et tout est arrivé bien chaud. Le ti-punch maison en plus, validé ! »</p>
+        <div class="who"><div class="av">J</div><div><div class="name">Jordan B.</div><div class="meta">Pointe-à-Pitre · il y a 1 mois</div></div></div>
+      </div>
+      <div class="avis-card reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p class="txt">« Accueil au top, portions généreuses et prix justes. Le féroce d'avocat me rappelle celui de ma grand-mère. Bravo l'équipe ! »</p>
+        <div class="who"><div class="av">S</div><div><div class="name">Sandrine M.</div><div class="meta">Les Abymes · il y a 3 semaines</div></div></div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:40px;" class="reveal">
+      <a href="https://www.google.com/maps?q=Le+Gosier+Guadeloupe" target="_blank" rel="noopener" class="btn btn-light"><i data-lucide="external-link"></i>Voir tous les avis Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#accueil" class="logo"><span class="dot"></span>Burgouz</a>
+        <p>Street-food créole, faite maison au Gosier. Bokits, burgers boucanés et saveurs des îles, à emporter ou en livraison.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.24 10.44 22v-7.02H7.9v-2.92h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.1 0 2.24.2 2.24.2v2.48h-1.26c-1.24 0-1.63.78-1.63 1.57v1.87h2.78l-.44 2.92h-2.34V22C18.34 21.24 22 17.08 22 12.06Z"></path></svg></a>
+          <a href="https://wa.me/590690000000" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Le resto</h5>
+        <a href="#menu-jour">Menu du jour</a>
+        <a href="#carte">La carte</a>
+        <a href="#about">À propos</a>
+        <a href="#avis">Avis clients</a>
+      </div>
+      <div class="foot-col">
+        <h5>Commander</h5>
+        <a href="#livraison">Livraison</a>
+        <a href="#livraison">Retrait sur place</a>
+        <a href="https://wa.me/590690000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#infos">Horaires</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="tel:+590690000000">+590 690 00 00 00</a>
+        <a href="mailto:bonjour@burgouz.gp">bonjour@burgouz.gp</a>
+        <a href="#localisation">15 Rue de la Plage,<br />97190 Le Gosier</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Burgouz — Tous droits réservés.</span>
+      <span style="display:flex; gap:20px; flex-wrap:wrap;">
+        <a href="#">Mentions légales</a>
+        <a href="#">CGV</a>
+        <a href="#">Confidentialité</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================= PANIER (drawer) ============================= -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Panier">
+  <div class="cart-header">
+    <h3><i data-lucide="shopping-bag" style="width:22px;height:22px;color:var(--terra)"></i>Votre panier</h3>
+    <button class="cart-close" id="cartClose" aria-label="Fermer"><i data-lucide="x"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot" id="cartFoot">
+    <div class="cart-row"><span>Sous-total</span><span id="subTotal">0,00 €</span></div>
+    <div class="cart-row"><span>Livraison</span><span id="livFee">—</span></div>
+    <div class="cart-row total"><span>Total</span><span id="grandTotal">0,00 €</span></div>
+    <a href="#" class="btn btn-wa" id="orderWa"><i data-lucide="message-circle"></i>Commander sur WhatsApp</a>
+    <p class="cart-min-note" id="minNote">Minimum de commande : 15 €</p>
+  </div>
+</aside>
+
+<!-- Toast -->
+<div class="toast" id="toast"><i data-lucide="check-circle"></i><span id="toastMsg">Ajouté au panier</span></div>
+
+<script>
+/* =====================================================================
+   BURGOUZ — JavaScript (vanilla, sans framework)
+   ===================================================================== */
+
+/* ---------- 1. Données du menu ---------- */
+const MENU = [
+  // --- Entrées ---
+  { id:"accras",        cat:"Entrées",  name:"Accras de morue (x6)", desc:"Beignets dorés de morue relevée, croustillants dehors, moelleux dedans.", price:6.00, tags:[], label:"Accras de morue" },
+  { id:"boudin",        cat:"Entrées",  name:"Boudin créole (x4)",   desc:"Boudin antillais maison, épicé comme il faut, pain frais en option.", price:6.50, tags:[], label:"Boudin créole" },
+  { id:"feroce",        cat:"Entrées",  name:"Féroce d'avocat",      desc:"Avocat écrasé, morue émiettée, farine de manioc et piment. Frais et puissant.", price:7.00, tags:["sansgluten"], label:"Féroce d'avocat" },
+  { id:"sauce-chien",   cat:"Entrées",  name:"Mini-bokits sauce chien", desc:"Trois petits bokits à partager, sauce chien maison bien herbacée.", price:6.50, tags:["vege"], label:"Mini-bokits" },
+
+  // --- Plats ---
+  { id:"bokit-boucane", cat:"Plats",    name:"Bokit Boucané",        desc:"Poulet boucané au feu de bois, crudités, sauce chien. Le signature.", price:9.50, tags:["chef"], label:"Bokit boucané" },
+  { id:"burger-colombo",cat:"Plats",    name:"Burger Colombo",       desc:"Galette de bœuf, sauce colombo onctueuse, oignons confits, cheddar.", price:12.50, tags:["chef"], label:"Burger Colombo" },
+  { id:"bokit-vege",    cat:"Plats",    name:"Bokit Végé Pays",      desc:"Légumes pays grillés, féroce d'avocat, salade. Généreux et sans viande.", price:9.00, tags:["vege"], label:"Bokit végé" },
+  { id:"colombo-poulet",cat:"Plats",    name:"Colombo de poulet",    desc:"Mijoté longuement aux épices colombo, riz créole et haricots rouges.", price:13.00, tags:["sansgluten"], label:"Colombo de poulet" },
+  { id:"poulet-boucane",cat:"Plats",    name:"Poulet boucané, riz",  desc:"Cuisse boucanée au feu de bois, riz, haricots rouges et bananes plantain.", price:13.50, tags:["sansgluten","chef"], label:"Poulet boucané" },
+  { id:"bokit-crevette",cat:"Plats",    name:"Bokit Crevettes piment", desc:"Crevettes sautées à l'ail et au piment, roquette, citron vert.", price:11.00, tags:[], label:"Bokit crevettes" },
+
+  // --- Desserts ---
+  { id:"tourment",      cat:"Desserts", name:"Tourment d'amour",     desc:"La pâtisserie des Saintes : sablé, confiture de coco, génoise fondante.", price:5.00, tags:["vege"], label:"Tourment d'amour" },
+  { id:"blanc-manger",  cat:"Desserts", name:"Blanc-manger coco",    desc:"Crème de coco prise, parfum vanille et zeste de citron vert.", price:5.00, tags:["vege","sansgluten"], label:"Blanc-manger coco" },
+  { id:"banane-flambee",cat:"Desserts", name:"Banane flambée au rhum",desc:"Banane caramélisée, rhum agricole, boule de glace coco.", price:6.00, tags:["vege"], label:"Banane flambée" },
+
+  // --- Boissons ---
+  { id:"jus-goyave",    cat:"Boissons", name:"Jus de goyave maison", desc:"Pressé du jour, sans sucre ajouté. Fruité et parfumé.", price:4.00, tags:["vege","sansgluten"], label:"Jus de goyave" },
+  { id:"planteur",      cat:"Boissons", name:"Planteur sans alcool", desc:"Jus des îles, sirop de canne, muscade râpée. Pour toute la famille.", price:5.00, tags:["vege","sansgluten"], label:"Planteur" },
+  { id:"ti-punch",      cat:"Boissons", name:"Ti-punch",             desc:"Rhum agricole, citron vert, sucre de canne. À consommer avec modération.", price:5.50, tags:["vege","sansgluten"], label:"Ti-punch" },
+  { id:"soda",          cat:"Boissons", name:"Sodas & eau",          desc:"Sodas locaux, eau plate ou pétillante.", price:2.50, tags:["vege","sansgluten"], label:"Boissons" }
+];
+
+const CATS = ["Entrées","Plats","Desserts","Boissons"];
+const TAG_LABELS = { vege:{t:"Végé", i:"leaf"}, sansgluten:{t:"Sans gluten", i:"wheat-off"}, chef:{t:"Chef", i:"chef-hat"} };
+const PHONE_WA = "590690000000";
+const MIN_ORDER = 15;
+const DELIV_FEE = 3;
+const FREE_FROM = 30;
+
+/* ---------- 2. Rendu de la carte ---------- */
+function renderMenu(){
+  const root = document.getElementById("menuRoot");
+  root.innerHTML = "";
+  CATS.forEach((cat, idx) => {
+    const items = MENU.filter(m => m.cat === cat);
+    const block = document.createElement("div");
+    block.className = "cat-block";
+    block.dataset.cat = cat;
+    block.innerHTML = `
+      <div class="cat-title">
+        <span class="num">0${idx+1}</span>
+        <h3>${cat}</h3>
+        <span class="rule"></span>
+      </div>
+      <div class="menu-grid">
+        ${items.map(dishCard).join("")}
+      </div>
+      <p class="empty-cat" style="color:var(--muted)">Aucun plat de cette catégorie ne correspond au filtre.</p>
+    `;
+    root.appendChild(block);
+  });
+  bindAddButtons();
+  if(window.lucide) lucide.createIcons();
+}
+
+function dishCard(m){
+  const tags = m.tags.map(t => `<span class="tag ${t}"><i data-lucide="${TAG_LABELS[t].i}"></i>${TAG_LABELS[t].t}</span>`).join("");
+  return `
+    <article class="dish" data-tags="${m.tags.join(' ')}" data-id="${m.id}">
+      <div class="dish-photo"><div class="ph" data-label="${m.label}"></div></div>
+      <div class="dish-body">
+        <div class="dish-tags">${tags}</div>
+        <h4>${m.name}</h4>
+        <p>${m.desc}</p>
+        <div class="dish-foot">
+          <span class="price">${money(m.price)}</span>
+          <button class="add-btn" data-add="${m.id}"><i data-lucide="plus"></i>Ajouter</button>
+        </div>
+      </div>
+    </article>`;
+}
+
+function money(n){ return n.toFixed(2).replace('.', ',') + ' €'; }
+
+/* ---------- 3. Filtres ---------- */
+let activeFilter = "all";
+document.getElementById("filters").addEventListener("click", e => {
+  const btn = e.target.closest(".filter");
+  if(!btn) return;
+  document.querySelectorAll(".filter").forEach(f => f.classList.remove("active"));
+  btn.classList.add("active");
+  activeFilter = btn.dataset.filter;
+  applyFilter();
+});
+
+function applyFilter(){
+  document.querySelectorAll(".cat-block").forEach(block => {
+    let visible = 0;
+    block.querySelectorAll(".dish").forEach(d => {
+      const match = activeFilter === "all" || d.dataset.tags.split(" ").includes(activeFilter);
+      d.classList.toggle("hide", !match);
+      if(match) visible++;
+    });
+    block.querySelector(".empty-cat").style.display = visible === 0 ? "block" : "none";
+  });
+}
+
+/* ---------- 4. Panier ---------- */
+let cart = JSON.parse(localStorage.getItem("burgouz_cart") || "{}");
+
+function saveCart(){ localStorage.setItem("burgouz_cart", JSON.stringify(cart)); }
+function cartCount(){ return Object.values(cart).reduce((a,b)=>a+b, 0); }
+function cartSubtotal(){ return Object.entries(cart).reduce((sum,[id,q]) => sum + (MENU.find(m=>m.id===id)?.price||0)*q, 0); }
+
+function addToCart(id){
+  cart[id] = (cart[id]||0) + 1;
+  saveCart(); updateCartUI();
+  const item = MENU.find(m=>m.id===id) || {name:"Article"};
+  showToast(`${item.name} ajouté !`);
+}
+function setQty(id, q){
+  if(q<=0){ delete cart[id]; } else { cart[id]=q; }
+  saveCart(); updateCartUI();
+}
+
+function bindAddButtons(){
+  document.querySelectorAll("[data-add]").forEach(btn => {
+    if(btn.dataset.bound) return;
+    btn.dataset.bound = "1";
+    btn.addEventListener("click", () => {
+      addToCart(btn.dataset.add);
+      btn.classList.add("added");
+      const original = btn.innerHTML;
+      if(btn.classList.contains("add-btn")){
+        btn.innerHTML = '<i data-lucide="check"></i>Ajouté';
+        if(window.lucide) lucide.createIcons();
+        setTimeout(()=>{ btn.classList.remove("added"); btn.innerHTML = original; if(window.lucide) lucide.createIcons(); }, 1300);
+      }
+    });
+  });
+}
+
+function updateCartUI(){
+  const count = cartCount();
+  document.getElementById("cartCount").textContent = count;
+  const itemsEl = document.getElementById("cartItems");
+  const footEl = document.getElementById("cartFoot");
+
+  if(count === 0){
+    itemsEl.innerHTML = `
+      <div class="cart-empty">
+        <i data-lucide="shopping-bag"></i>
+        <div><strong>Votre panier est vide</strong><br /><span style="font-size:.9rem">Ajoutez vos plats créoles préférés.</span></div>
+        <a href="#carte" class="btn btn-dark btn-sm" onclick="closeCart()"><i data-lucide="utensils"></i>Voir la carte</a>
+      </div>`;
+    footEl.style.display = "none";
+    if(window.lucide) lucide.createIcons();
+    return;
+  }
+
+  footEl.style.display = "block";
+  itemsEl.innerHTML = Object.entries(cart).map(([id,q]) => {
+    const m = MENU.find(x=>x.id===id); if(!m) return "";
+    return `
+      <div class="ci">
+        <div class="ci-thumb"><div class="ph" data-label=""></div></div>
+        <div class="ci-main">
+          <h4>${m.name}</h4>
+          <div class="ci-price">${money(m.price)}</div>
+          <div class="ci-controls">
+            <div class="qty">
+              <button onclick="setQty('${id}',${q-1})" aria-label="Moins"><i data-lucide="minus"></i></button>
+              <span class="n">${q}</span>
+              <button onclick="setQty('${id}',${q+1})" aria-label="Plus"><i data-lucide="plus"></i></button>
+            </div>
+            <button class="ci-remove" onclick="setQty('${id}',0)"><i data-lucide="trash-2"></i>Retirer</button>
+          </div>
+        </div>
+      </div>`;
+  }).join("");
+
+  const sub = cartSubtotal();
+  const fee = sub >= FREE_FROM ? 0 : DELIV_FEE;
+  document.getElementById("subTotal").textContent = money(sub);
+  document.getElementById("livFee").textContent = fee === 0 ? "Offerte 🎉" : money(fee);
+  document.getElementById("grandTotal").textContent = money(sub + fee);
+
+  const note = document.getElementById("minNote");
+  if(sub < MIN_ORDER){
+    note.classList.remove("ok");
+    note.textContent = `Encore ${money(MIN_ORDER - sub)} pour atteindre le minimum (15 €)`;
+    document.getElementById("orderWa").style.opacity = ".5";
+    document.getElementById("orderWa").style.pointerEvents = "none";
+  } else {
+    note.classList.add("ok");
+    note.textContent = sub >= FREE_FROM ? "Livraison offerte ✓" : "Prêt à commander ✓";
+    document.getElementById("orderWa").style.opacity = "1";
+    document.getElementById("orderWa").style.pointerEvents = "auto";
+  }
+  if(window.lucide) lucide.createIcons();
+}
+
+/* ---------- 5. Commande WhatsApp ---------- */
+document.getElementById("orderWa").addEventListener("click", e => {
+  e.preventDefault();
+  const sub = cartSubtotal();
+  if(sub < MIN_ORDER) return;
+  const fee = sub >= FREE_FROM ? 0 : DELIV_FEE;
+  let msg = "Bonjour Burgouz 👋, je souhaite commander :%0A%0A";
+  Object.entries(cart).forEach(([id,q]) => {
+    const m = MENU.find(x=>x.id===id); if(!m) return;
+    msg += `• ${q}× ${m.name} — ${money(m.price*q)}%0A`;
+  });
+  msg += `%0ASous-total : ${money(sub)}%0ALivraison : ${fee===0?'Offerte':money(fee)}%0A*Total : ${money(sub+fee)}*%0A%0AMode : (livraison / retrait)%0AAdresse :%0ANom :`;
+  window.open(`https://wa.me/${PHONE_WA}?text=${msg}`, "_blank");
+});
+
+/* ---------- 6. Ouverture / fermeture du panier ---------- */
+function openCart(){ document.getElementById("cartDrawer").classList.add("open"); document.getElementById("cartOverlay").classList.add("open"); document.body.style.overflow="hidden"; }
+function closeCart(){ document.getElementById("cartDrawer").classList.remove("open"); document.getElementById("cartOverlay").classList.remove("open"); document.body.style.overflow=""; }
+document.getElementById("cartOpen").addEventListener("click", openCart);
+document.getElementById("cartClose").addEventListener("click", closeCart);
+document.getElementById("cartOverlay").addEventListener("click", closeCart);
+document.addEventListener("keydown", e => { if(e.key==="Escape") closeCart(); });
+
+/* ---------- 7. Toast ---------- */
+let toastTimer;
+function showToast(msg){
+  const t = document.getElementById("toast");
+  document.getElementById("toastMsg").textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove("show"), 2200);
+}
+
+/* ---------- 8. Header au scroll + menu mobile ---------- */
+const nav = document.getElementById("nav");
+window.addEventListener("scroll", () => {
+  nav.classList.toggle("scrolled", window.scrollY > 40);
+}, { passive:true });
+
+const burger = document.getElementById("burger");
+const mobileMenu = document.getElementById("mobileMenu");
+burger.addEventListener("click", () => {
+  const open = mobileMenu.classList.toggle("open");
+  burger.innerHTML = open ? '<i data-lucide="x"></i>' : '<i data-lucide="menu"></i>';
+  document.body.style.overflow = open ? "hidden" : "";
+  if(window.lucide) lucide.createIcons();
+});
+mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  mobileMenu.classList.remove("open");
+  burger.innerHTML = '<i data-lucide="menu"></i>';
+  document.body.style.overflow = "";
+  if(window.lucide) lucide.createIcons();
+}));
+
+/* ---------- 9. Surlignage du jour dans les horaires ---------- */
+(function highlightToday(){
+  const today = new Date().getDay();
+  const row = document.querySelector(`#hours tr[data-day="${today}"]`);
+  if(row){
+    row.classList.add("today");
+    const cell = row.querySelector("td:first-child");
+    cell.innerHTML += '<span class="today-pill">Aujourd\'hui</span>';
+  }
+})();
+
+/* ---------- 10. Animations au scroll (fade-in) ---------- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+}, { threshold:0.12, rootMargin:"0px 0px -40px 0px" });
+
+/* ---------- 11. Init ---------- */
+renderMenu();
+applyFilter();
+updateCartUI();
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+if(window.lucide) lucide.createIcons();
+</script>
+</body>
+</html>
