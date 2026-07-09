@@ -17,7 +17,7 @@ Ce workspace est le Jarvis personnel de Tom. Il a été créé avec le Jarvis St
 > Cette section sera remplie automatiquement lors de l'installation initiale via le module `/install module-installs/jarvis-install`.
 > Elle peut ensuite évoluer au fil du temps quand votre situation change.
 
-Je m'appelle Tom et je vis à Sainte-Anne, en Guadeloupe. Je suis aujourd'hui chauffeur livreur dans le BTP (chargement de matériaux et de granulats, avec une forte dimension service client), mais mon ambition est de devenir entrepreneur dans l'IA. Je me forme en suivant du contenu sur l'IA (notamment des chaînes YouTube de vulgarisation).
+Je m'appelle Tom et je vis à Sainte-Anne, en Guadeloupe. Je suis actuellement sans emploi (j'étais auparavant chauffeur livreur dans le BTP), et mon ambition est de devenir entrepreneur dans l'IA. Je me forme en suivant du contenu sur l'IA (notamment des chaînes YouTube de vulgarisation).
 
 Mes objectifs prioritaires actuels sont d'acquérir un niveau solide en IA, de lancer un premier service ou produit basé sur l'IA, et de dégager mes premiers revenus.
 

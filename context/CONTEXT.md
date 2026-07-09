@@ -10,8 +10,8 @@
 - **Prénom :** Tom
 - **Âge :** 21 ans
 - **Ville / Pays :** Sainte-Anne, Guadeloupe
-- **Situation actuelle :** Employé (chauffeur livreur dans le BTP) avec une ambition entrepreneuriale dans l'IA
-- **Profil dominant :** Employé en transition vers l'entrepreneuriat dans l'IA
+- **Situation actuelle :** Sans emploi (ancien chauffeur livreur dans le BTP) avec une ambition entrepreneuriale dans l'IA
+- **Profil dominant :** Sans emploi, en transition vers l'entrepreneuriat dans l'IA
 
 ---
 
@@ -19,13 +19,13 @@
 
 ### Activité principale
 
-Je suis chauffeur livreur dans le BTP. Mon travail consiste à charger des matériaux (palettes de ciment, PPA, palettes de parpaings) ainsi que des granulats (sable noir, gravier, mélange). J'assure aussi une grande partie du service client : charger un camion avec 2 tonnes de sable, charger des sacs de ciment dans une voiture, donner des renseignements aux clients.
+Je suis actuellement sans emploi. J'étais auparavant chauffeur livreur dans le BTP : chargement de matériaux (palettes de ciment, PPA, palettes de parpaings) et de granulats (sable noir, gravier, mélange), avec une grande dimension service client.
 
 En parallèle, je me forme à l'IA en autodidacte, notamment en suivant des chaînes YouTube de vulgarisation (je suis abonné, pas créateur).
 
 ### Détails selon le profil
 
-**Employé :**
+**Ancien poste :**
 - Poste : Chauffeur livreur
 - Entreprise / Secteur : BTP (matériaux de construction)
 - Missions principales : Chargement de matériaux et de granulats, service client (chargement de véhicules clients, renseignements)

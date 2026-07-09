@@ -7,6 +7,14 @@
 
 ---
 
+## 2026-06-23
+
+### Changement de situation professionnelle
+- Tom n'est plus chauffeur livreur dans le BTP, il est actuellement sans emploi
+- CLAUDE.md et CONTEXT.md mis à jour en conséquence
+
+---
+
 ## 2026-05-29
 
 ### Installation initiale du Jarvis
