@@ -107,6 +107,8 @@ Tom rejoint comme **associé** une SARL de location de voitures, montée à deux
 
 Aucun outil ancré dans ma routine quotidienne pour l'instant, mais j'ai déjà manipulé plusieurs outils (Notion, Canva, ChatGPT, etc.).
 
+**Écosystème IA (répartition des tâches entre plusieurs IA) :** voir `context/ecosysteme-ia.md`. Principe : Claude Code pour construire/automatiser, Perplexity pour la recherche, Gemini comme généraliste. Budget serré, pas d'abonnements multiples.
+
 ### Style de communication préféré
 
 Un mélange selon le contexte : direct et efficace quand il faut aller vite, plus détaillé et pédagogique quand le sujet le mérite.

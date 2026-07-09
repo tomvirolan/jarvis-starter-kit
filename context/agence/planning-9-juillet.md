@@ -1,4 +1,4 @@
-# Planning — Jeudi 10 juillet 2026
+# Planning — Jeudi 9 juillet 2026
 
 ## Lancement de la présence en ligne de Zilia
 
@@ -39,4 +39,4 @@ Points de vigilance :
 - Ne pas commencer par les réseaux : sans le lien du site, il faut revenir éditer les bios.
 - Si blocage sur domaine/email, construire le site quand même et le brancher plus tard.
 
-Rappel : à connecter dans Google Calendar dès que le connecteur sera actif (voir mémoire prospect/agence).
+Ajouté dans Google Calendar le 09/07 : 4 blocs enchaînés de 9h00 à 12h15 (jeudi 9 juillet, heure Guadeloupe).
