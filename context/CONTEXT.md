@@ -8,6 +8,7 @@
 ## Qui je suis
 
 - **Prénom :** Tom
+- **Âge :** 21 ans
 - **Ville / Pays :** Sainte-Anne, Guadeloupe
 - **Situation actuelle :** Employé (chauffeur livreur dans le BTP) avec une ambition entrepreneuriale dans l'IA
 - **Profil dominant :** Employé en transition vers l'entrepreneuriat dans l'IA
