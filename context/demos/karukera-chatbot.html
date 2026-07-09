@@ -1,0 +1,339 @@
+<title>Démo Chatbot — Karukera Beauty</title>
+<style>
+  :root{
+    --nude:#F7F0EC; --nude-2:#EFE4DC;
+    --plum:#3B2233; --plum-soft:#5C4152;
+    --rose:#C4879B; --rose-deep:#A9647B;
+    --gold:#C9A46A;
+    --page-bg:#EDE2DA; --card:#ffffff; --ink:#3B2233; --muted:#8A7280;
+    --chat-bg:#E9DED6; --bot-bubble:#ffffff; --user-bubble:#DDCBE0;
+    --wa-header:#3B2233; --ok:#3F7D62; --ok-bg:#E4F0E9;
+    --line:rgba(59,34,51,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --page-bg:#211018; --card:#2C1A25; --ink:#F3E9EE; --muted:#B79CAB;
+      --line:rgba(255,255,255,.10);
+    }
+  }
+  :root[data-theme="light"]{
+    --page-bg:#EDE2DA; --card:#ffffff; --ink:#3B2233; --muted:#8A7280; --line:rgba(59,34,51,.10);
+  }
+  :root[data-theme="dark"]{
+    --page-bg:#211018; --card:#2C1A25; --ink:#F3E9EE; --muted:#B79CAB; --line:rgba(255,255,255,.10);
+  }
+
+  *{box-sizing:border-box}
+  body{margin:0}
+  .wrap{
+    min-height:100dvh; background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(196,135,155,.18), transparent 60%),
+      radial-gradient(900px 500px at 110% 110%, rgba(201,164,106,.16), transparent 55%),
+      var(--page-bg);
+    color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    display:flex; flex-direction:column; align-items:center;
+    padding:32px 18px 40px; gap:22px;
+  }
+
+  .intro{max-width:420px; text-align:center; display:flex; flex-direction:column; gap:8px}
+  .eyebrow{
+    font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--rose-deep); font-weight:700;
+  }
+  .intro h1{
+    font-family:Georgia,"Times New Roman",serif; font-weight:600;
+    font-size:26px; margin:0; letter-spacing:.01em; text-wrap:balance;
+  }
+  .intro p{margin:0; color:var(--muted); font-size:14px; line-height:1.5}
+
+  /* ---- Téléphone ---- */
+  .phone{
+    width:100%; max-width:390px; height:min(760px, 82dvh);
+    background:#0d0d0f; border-radius:44px; padding:12px;
+    box-shadow:0 40px 80px -30px rgba(59,34,51,.55), 0 0 0 2px rgba(0,0,0,.35);
+    position:relative;
+  }
+  .screen{
+    width:100%; height:100%; border-radius:34px; overflow:hidden;
+    background:var(--chat-bg); display:flex; flex-direction:column; position:relative;
+  }
+  .notch{
+    position:absolute; top:12px; left:50%; transform:translateX(-50%);
+    width:120px; height:26px; background:#0d0d0f; border-radius:0 0 16px 16px; z-index:6;
+  }
+
+  .wa-header{
+    background:var(--wa-header); color:#fff; padding:34px 14px 12px;
+    display:flex; align-items:center; gap:11px; z-index:5;
+  }
+  .avatar{
+    width:42px; height:42px; border-radius:50%; flex:none;
+    background:linear-gradient(150deg,var(--gold),#E6C892);
+    display:grid; place-items:center; color:#3B2233;
+    font-family:Georgia,serif; font-weight:700; font-size:17px;
+    box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);
+  }
+  .wa-meta{display:flex; flex-direction:column; line-height:1.25; min-width:0}
+  .wa-name{font-weight:600; font-size:15.5px}
+  .wa-status{font-size:12px; color:#B7E4C7; display:flex; align-items:center; gap:5px}
+  .wa-status .dot{width:7px; height:7px; border-radius:50%; background:#57D08A}
+  .wa-icons{margin-left:auto; display:flex; gap:16px; opacity:.85; font-size:15px}
+
+  .chat{
+    flex:1; overflow-y:auto; padding:16px 12px 10px;
+    display:flex; flex-direction:column; gap:9px;
+    background-image:radial-gradient(rgba(59,34,51,.04) 1px, transparent 1px);
+    background-size:22px 22px;
+    scroll-behavior:smooth;
+  }
+  .row{display:flex; max-width:100%}
+  .row.bot{justify-content:flex-start}
+  .row.user{justify-content:flex-end}
+  .bubble{
+    max-width:80%; padding:9px 12px; font-size:14.5px; line-height:1.45;
+    border-radius:16px; position:relative; word-wrap:break-word;
+    box-shadow:0 1px 1px rgba(59,34,51,.08); animation:pop .22s ease;
+  }
+  @keyframes pop{from{opacity:0; transform:translateY(6px) scale(.98)} to{opacity:1; transform:none}}
+  .bot .bubble{background:var(--bot-bubble); color:#2b1a25; border-top-left-radius:5px}
+  .user .bubble{background:var(--user-bubble); color:#2b1a25; border-top-right-radius:5px}
+  .bubble .time{font-size:10px; color:rgba(59,34,51,.4); margin-left:8px; float:right; margin-top:5px}
+  .bubble b{color:var(--rose-deep)}
+  .bubble .price{color:var(--gold); font-weight:700}
+
+  .confirm{
+    background:var(--ok-bg)!important; border:1px solid rgba(63,125,98,.25);
+  }
+  .confirm .lead{color:var(--ok); font-weight:700; display:flex; align-items:center; gap:6px}
+
+  .typing .bubble{display:inline-flex; gap:4px; padding:12px 14px}
+  .typing .d{width:7px; height:7px; border-radius:50%; background:#b9a6b0; animation:blink 1.2s infinite}
+  .typing .d:nth-child(2){animation-delay:.2s}
+  .typing .d:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,60%,100%{opacity:.3; transform:translateY(0)} 30%{opacity:1; transform:translateY(-3px)}}
+
+  /* ---- Réponses rapides ---- */
+  .quick{
+    padding:8px 12px 14px; display:flex; flex-wrap:wrap; gap:7px;
+    background:var(--chat-bg); border-top:1px solid var(--line);
+  }
+  .chip{
+    border:1.5px solid var(--rose); color:var(--rose-deep); background:#fff;
+    padding:8px 13px; border-radius:20px; font-size:13px; font-weight:600;
+    cursor:pointer; font-family:inherit; transition:transform .12s, background .12s;
+  }
+  .chip:hover{background:var(--rose); color:#fff}
+  .chip:active{transform:scale(.95)}
+  .chip:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+
+  .footer{
+    display:flex; align-items:center; gap:8px; color:var(--muted); font-size:12.5px;
+  }
+  .footer b{color:var(--rose-deep); font-weight:700}
+  .restart{
+    background:none; border:1px solid var(--line); color:var(--muted);
+    padding:5px 11px; border-radius:14px; font-size:12px; cursor:pointer; font-family:inherit;
+  }
+  .restart:hover{color:var(--ink); border-color:var(--rose)}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important; scroll-behavior:auto!important}
+  }
+</style>
+
+<div class="wrap">
+  <div class="intro">
+    <div class="eyebrow">Démonstration · Assistant WhatsApp</div>
+    <h1>Karukera Beauty répond à ses clientes, même fermé</h1>
+    <p>Touchez les suggestions en bas de l'écran pour discuter avec l'assistant, comme le ferait une cliente.</p>
+  </div>
+
+  <div class="phone">
+    <div class="screen">
+      <div class="notch"></div>
+      <div class="wa-header">
+        <div class="avatar">KB</div>
+        <div class="wa-meta">
+          <span class="wa-name">Karukera Beauty</span>
+          <span class="wa-status"><span class="dot"></span>en ligne · répond en quelques secondes</span>
+        </div>
+        <div class="wa-icons">📞 ⋮</div>
+      </div>
+
+      <div class="chat" id="chat" aria-live="polite"></div>
+
+      <div class="quick" id="quick"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <button class="restart" id="restart">↻ Recommencer</button>
+    <span>Démo conçue par <b>Zilia</b></span>
+  </div>
+</div>
+
+<script>
+(function(){
+  const chat = document.getElementById('chat');
+  const quick = document.getElementById('quick');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function now(){
+    const d = new Date();
+    return d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0');
+  }
+
+  function addUser(text){
+    const row = document.createElement('div');
+    row.className = 'row user';
+    row.innerHTML = '<div class="bubble">'+text+'<span class="time">'+now()+'</span></div>';
+    chat.appendChild(row);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function addBot(html, cls){
+    const row = document.createElement('div');
+    row.className = 'row bot';
+    row.innerHTML = '<div class="bubble '+(cls||'')+'">'+html+'<span class="time">'+now()+'</span></div>';
+    chat.appendChild(row);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function typing(){
+    const row = document.createElement('div');
+    row.className = 'row bot typing';
+    row.innerHTML = '<div class="bubble"><span class="d"></span><span class="d"></span><span class="d"></span></div>';
+    chat.appendChild(row);
+    chat.scrollTop = chat.scrollHeight;
+    return row;
+  }
+
+  function renderChips(options){
+    quick.innerHTML = '';
+    options.forEach(function(opt){
+      const b = document.createElement('button');
+      b.className = 'chip';
+      b.textContent = opt.label;
+      b.onclick = function(){ go(opt.to, opt.label); };
+      quick.appendChild(b);
+    });
+  }
+
+  // Séquence de messages bot puis affichage des puces
+  function botSequence(messages, options){
+    quick.innerHTML = '';
+    let i = 0;
+    function next(){
+      if(i >= messages.length){ renderChips(options); return; }
+      const t = typing();
+      const delay = reduce ? 250 : Math.min(1100, 500 + messages[i].length*9);
+      setTimeout(function(){
+        t.remove();
+        addBot(messages[i].html, messages[i].cls);
+        i++;
+        setTimeout(next, reduce ? 120 : 360);
+      }, delay);
+    }
+    next();
+  }
+
+  const menu = [
+    {label:'💧 C\'est quoi la lipocavitation ?', to:'lipo'},
+    {label:'✨ Quel soin pour moi ?', to:'conseil'},
+    {label:'💶 Vos tarifs', to:'tarifs'},
+    {label:'📅 Prendre rendez-vous', to:'rdv'},
+    {label:'🕐 Vos horaires', to:'horaires'}
+  ];
+
+  const nodes = {
+    lipo:{
+      msg:[
+        {html:'La <b>lipocavitation</b> utilise des ultrasons pour cibler les amas graisseux localisés (ventre, hanches, cuisses). 💧'},
+        {html:'C\'est <b>indolore, sans chirurgie et sans éviction sociale</b>. Les meilleurs résultats s\'obtiennent en cure de plusieurs séances.'},
+        {html:'Tarif : <span class="price">70€ la séance</span>. Et le <b>bilan est offert</b> pour évaluer ta zone 😊'}
+      ],
+      opt:[{label:'📅 Réserver mon bilan gratuit', to:'rdv'},{label:'↩️ Autre question', to:'menu'}]
+    },
+    conseil:{
+      msg:[{html:'Avec plaisir ! Quelle est ta zone prioritaire ? 👇'}],
+      opt:[
+        {label:'Ventre / taille', to:'z_ventre'},
+        {label:'Bras', to:'z_bras'},
+        {label:'Visage', to:'z_visage'},
+        {label:'Silhouette complète', to:'z_corps'}
+      ]
+    },
+    z_ventre:{
+      msg:[
+        {html:'Pour <b>affiner le ventre et redessiner la taille</b>, je recommande le <b>Waist Contouring</b> (maderothérapie) à <span class="price">60€</span>, ou la <b>lipocavitation</b> à <span class="price">70€</span> si tu as des amas graisseux à déloger.'},
+        {html:'Un bilan gratuit permet de choisir le bon protocole pour toi 💆‍♀️'}
+      ],
+      opt:[{label:'📅 Réserver mon bilan gratuit', to:'rdv'},{label:'↩️ Menu', to:'menu'}]
+    },
+    z_bras:{
+      msg:[{html:'Pour les bras, la <b>lipocavitation bras</b> est parfaite : <span class="price">45€</span> la séance, indolore. 💪'}],
+      opt:[{label:'📅 Réserver mon bilan gratuit', to:'rdv'},{label:'↩️ Menu', to:'menu'}]
+    },
+    z_visage:{
+      msg:[{html:'Pour raffermir et lisser le visage, la <b>Radiofréquence Visage (RF)</b> est idéale : <span class="price">40€</span>, effet bonne mine immédiat ✨'}],
+      opt:[{label:'📅 Réserver mon bilan gratuit', to:'rdv'},{label:'↩️ Menu', to:'menu'}]
+    },
+    z_corps:{
+      msg:[
+        {html:'Pour un résultat global, notre soin signature <b>Body Contouring</b> combine plusieurs techniques : <span class="price">110€</span>.'},
+        {html:'C\'est le plus complet pour remodeler la silhouette 💫'}
+      ],
+      opt:[{label:'📅 Réserver mon bilan gratuit', to:'rdv'},{label:'↩️ Menu', to:'menu'}]
+    },
+    tarifs:{
+      msg:[
+        {html:'Voici nos principaux soins :<br>• Lipocavitation — <span class="price">70€</span><br>• Lipocavitation bras — <span class="price">45€</span><br>• Lifting colombien — <span class="price">60€</span><br>• Waist Contouring — <span class="price">60€</span><br>• RF Visage — <span class="price">40€</span><br>• Body Contouring (combiné) — <span class="price">110€</span>'},
+        {html:'Le <b>bilan personnalisé est toujours offert</b> 🎁'}
+      ],
+      opt:[{label:'📅 Réserver mon bilan gratuit', to:'rdv'},{label:'✨ Quel soin pour moi ?', to:'conseil'}]
+    },
+    horaires:{
+      msg:[{html:'Nous sommes à <b>Petit-Bourg</b> 📍<br>Lun 06h-21h · Mar 07h-19h · Mer 06h45-20h · Jeu 07h-20h · Ven 06h45-20h · Sam 06h30-14h · Dim fermé.'}],
+      opt:[{label:'📅 Prendre rendez-vous', to:'rdv'},{label:'↩️ Menu', to:'menu'}]
+    },
+    rdv:{
+      msg:[{html:'Parfait ! Voici les prochains créneaux disponibles pour ton <b>bilan gratuit</b> 📅'}],
+      opt:[
+        {label:'Jeudi 10h30', to:'book'},
+        {label:'Vendredi 14h00', to:'book'},
+        {label:'Samedi 09h15', to:'book'}
+      ]
+    },
+    book:{
+      msg:[
+        {html:'<span class="lead">✅ Rendez-vous confirmé</span>Ton bilan gratuit est réservé. Tu vas recevoir la confirmation par WhatsApp 💌', cls:'confirm'},
+        {html:'Je t\'enverrai automatiquement un <b>rappel la veille</b>, pas besoin de confirmer à la main. À très vite chez Karukera Beauty 🌸'}
+      ],
+      opt:[{label:'↩️ Revenir au menu', to:'menu'}]
+    }
+  };
+
+  function go(to, label){
+    if(label) addUser(label);
+    if(to === 'menu'){
+      botSequence([{html:'Bien sûr, que veux-tu savoir ? 👇'}], menu);
+      return;
+    }
+    const n = nodes[to];
+    if(!n){ botSequence([{html:'Je note ta demande, une conseillère te répondra 💬'}], menu); return; }
+    botSequence(n.msg, n.opt);
+  }
+
+  function start(){
+    chat.innerHTML = '';
+    botSequence([
+      {html:'Bonjour et bienvenue chez <b>Karukera Beauty</b> 🌸'},
+      {html:'Je suis ton assistante beauté. Je peux te renseigner sur nos soins et te réserver un rendez-vous, 24h/24. Comment puis-je t\'aider ?'}
+    ], menu);
+  }
+
+  document.getElementById('restart').onclick = start;
+  start();
+})();
+</script>

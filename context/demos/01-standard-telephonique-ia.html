@@ -1,0 +1,630 @@
+<title>Alo — Standard téléphonique IA</title>
+<style>
+  :root {
+    --ground: #F4F6F5;
+    --panel: #FFFFFF;
+    --ink: #0F1E22;
+    --ink-soft: #48575A;
+    --line: #DCE2E0;
+    --coral: #E8674C;
+    --coral-deep: #C84B32;
+    --aqua: #159E8C;
+    --aqua-soft: #E3F3F0;
+    --night: #0E2226;
+    --night-2: #16333A;
+    --gold: #E8A13C;
+    --radius: 16px;
+    --maxw: 1080px;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 0 8px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: -0.03em;
+  }
+  .brand .dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--coral);
+    align-self: center;
+    box-shadow: 0 0 0 5px rgba(232,103,76,0.16);
+  }
+  .brand small {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .demo-tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--aqua);
+    background: var(--aqua-soft);
+    border: 1px solid #CDE8E2;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+
+  /* ---------- Hero copy ---------- */
+  .lede {
+    padding: 26px 0 34px;
+    max-width: 40ch;
+  }
+  .lede h1 {
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    font-weight: 820;
+  }
+  .lede h1 em {
+    font-style: normal;
+    color: var(--coral);
+  }
+  .lede p {
+    font-size: 1.08rem;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+
+  /* ---------- Stage ---------- */
+  .stage {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+  @media (max-width: 780px) {
+    .stage { grid-template-columns: 1fr; }
+  }
+
+  /* Call panel (dark) */
+  .call {
+    background:
+      radial-gradient(120% 90% at 85% 0%, rgba(232,103,76,0.18), transparent 55%),
+      linear-gradient(165deg, var(--night-2), var(--night));
+    color: #EAF2F1;
+    border-radius: var(--radius);
+    padding: 22px 22px 24px;
+    display: flex;
+    flex-direction: column;
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+  }
+  .call-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .status .live {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--aqua);
+    box-shadow: 0 0 0 0 rgba(21,158,140,0.7);
+  }
+  .status.ringing .live { background: var(--gold); }
+  .status.on .live { animation: pulse 1.6s infinite; }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(21,158,140,0.6); }
+    70% { box-shadow: 0 0 0 9px rgba(21,158,140,0); }
+    100% { box-shadow: 0 0 0 0 rgba(21,158,140,0); }
+  }
+  .caller {
+    text-align: right;
+    line-height: 1.3;
+  }
+  .caller .num {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.01em;
+  }
+  .caller .who {
+    font-size: 0.8rem;
+    color: rgba(234,242,241,0.6);
+  }
+
+  /* waveform */
+  .wave {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    height: 46px;
+    margin: 2px 0 16px;
+    opacity: 0.35;
+    transition: opacity 0.4s;
+  }
+  .wave.active { opacity: 1; }
+  .wave span {
+    width: 4px;
+    height: 10px;
+    border-radius: 3px;
+    background: linear-gradient(var(--aqua), #4FD1BE);
+    transform-origin: center;
+  }
+  .wave.active span { animation: bar 0.9s ease-in-out infinite; }
+  .wave span:nth-child(2n) { animation-duration: 1.1s; }
+  .wave span:nth-child(3n) { animation-duration: 0.75s; background: linear-gradient(var(--coral), #F08a72); }
+  .wave span:nth-child(4n) { animation-delay: 0.2s; }
+  .wave span:nth-child(5n) { animation-delay: 0.35s; }
+  @keyframes bar {
+    0%, 100% { transform: scaleY(0.5); }
+    50% { transform: scaleY(2.6); }
+  }
+
+  /* transcript */
+  .transcript {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+  .line {
+    max-width: 82%;
+    padding: 10px 13px;
+    border-radius: 13px;
+    font-size: 0.92rem;
+    line-height: 1.42;
+    animation: rise 0.35s ease both;
+  }
+  .line .tag {
+    display: block;
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 3px;
+    opacity: 0.65;
+    font-weight: 700;
+  }
+  .line.ai {
+    align-self: flex-start;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.09);
+  }
+  .line.ai .tag { color: #6FE0CE; }
+  .line.caller-line {
+    align-self: flex-end;
+    background: var(--coral);
+    color: #fff;
+  }
+  .line.caller-line .tag { color: rgba(255,255,255,0.8); }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .replay {
+    margin-top: 14px;
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #EAF2F1;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.16);
+    padding: 9px 15px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .replay:hover { background: rgba(255,255,255,0.16); }
+  .replay:focus-visible { outline: 2px solid var(--aqua); outline-offset: 2px; }
+
+  /* Outcome column */
+  .outcome {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 18px 20px;
+  }
+  .card h3 {
+    margin: 0 0 14px;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-soft);
+    font-weight: 700;
+  }
+  .rdv {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s, transform 0.5s;
+    border-left: 3px solid var(--aqua);
+    background: var(--aqua-soft);
+    border-radius: 10px;
+    padding: 13px 15px;
+  }
+  .rdv.show { opacity: 1; transform: none; }
+  .rdv .name { font-weight: 750; font-size: 1.05rem; }
+  .rdv .svc { color: var(--ink-soft); font-size: 0.9rem; margin: 2px 0 8px; }
+  .rdv .when {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-weight: 650; font-size: 0.92rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .rdv .conf {
+    margin-top: 9px;
+    font-size: 0.78rem;
+    color: var(--aqua);
+    font-weight: 600;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .rdv.empty {
+    opacity: 1; transform: none;
+    border-left-color: var(--line);
+    background: #F7F8F8;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+
+  .ledger .row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .ledger .row:last-child { border-bottom: 0; }
+  .ledger .k { color: var(--ink-soft); font-size: 0.92rem; }
+  .ledger .v {
+    font-weight: 800;
+    font-size: 1.35rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+  .ledger .v.good { color: var(--aqua); }
+  .ledger .v.miss { color: var(--coral-deep); }
+
+  /* ROI band */
+  .roi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 40px 0 8px;
+  }
+  @media (max-width: 640px) { .roi { grid-template-columns: 1fr; } }
+  .roi .stat {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .roi .big {
+    font-size: 2rem;
+    font-weight: 850;
+    letter-spacing: -0.03em;
+    color: var(--coral-deep);
+    line-height: 1;
+    margin-bottom: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .roi .stat:nth-child(3) .big { color: var(--aqua); }
+  .roi p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
+
+  /* Features */
+  .feat {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 46px 0;
+  }
+  @media (max-width: 640px) { .feat { grid-template-columns: 1fr; gap: 22px; } }
+  .feat .f h4 {
+    margin: 0 0 6px;
+    font-size: 1.02rem;
+    display: flex; align-items: center; gap: 9px;
+  }
+  .feat .f h4 .n {
+    width: 26px; height: 26px; flex: none;
+    border-radius: 8px;
+    background: var(--ink);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: grid; place-items: center;
+  }
+  .feat .f p { margin: 0; color: var(--ink-soft); font-size: 0.93rem; }
+
+  /* CTA */
+  .cta {
+    background: linear-gradient(160deg, var(--night-2), var(--night));
+    color: #EAF2F1;
+    border-radius: 20px;
+    padding: 34px 30px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .cta h2 {
+    font-size: clamp(1.4rem, 3.5vw, 2rem);
+    letter-spacing: -0.03em;
+    margin: 0 0 8px;
+    text-wrap: balance;
+  }
+  .cta p { margin: 0 auto 18px; color: rgba(234,242,241,0.72); max-width: 46ch; }
+  .cta a {
+    display: inline-block;
+    background: var(--coral);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 13px 26px;
+    border-radius: 999px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .cta a:hover { background: var(--coral-deep); transform: translateY(-1px); }
+
+  footer {
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 0.8rem;
+    padding: 8px 0 40px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    .wave span { transform: scaleY(1.4); }
+  }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <span class="dot"></span>
+      Alo
+      <small>Standard téléphonique IA</small>
+    </div>
+    <span class="demo-tag">Démo — chiffres illustratifs</span>
+  </header>
+
+  <div class="lede">
+    <h1>Ton téléphone ne sonne <em>jamais</em> dans le vide.</h1>
+    <p>Alo décroche à ta place, renseigne tes clients et prend leurs rendez-vous, même quand tu as les mains prises ou que le salon est fermé.</p>
+  </div>
+
+  <div class="stage">
+    <!-- Live call -->
+    <div class="call">
+      <div class="call-top">
+        <span class="status ringing" id="status"><span class="live"></span><span id="statusTxt">Appel entrant…</span></span>
+        <div class="caller">
+          <div class="num">+590 690 42 18 07</div>
+          <div class="who">Appel manqué → repris par Alo</div>
+        </div>
+      </div>
+
+      <div class="wave" id="wave" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="transcript" id="transcript" aria-live="polite"></div>
+
+      <button class="replay" id="replay" hidden>↻ Rejouer l'appel</button>
+    </div>
+
+    <!-- Outcome -->
+    <div class="outcome">
+      <div class="card">
+        <h3>Rendez-vous pris</h3>
+        <div class="rdv empty" id="rdv">En attente… l'assistant est en ligne.</div>
+      </div>
+      <div class="card ledger">
+        <h3>Salon Karukéra · Le Gosier · aujourd'hui</h3>
+        <div class="row"><span class="k">Appels traités</span><span class="v" id="cAppels">7</span></div>
+        <div class="row"><span class="k">RDV pris par l'IA</span><span class="v good" id="cRdv">5</span></div>
+        <div class="row"><span class="k">Appels manqués</span><span class="v miss">0</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROI -->
+  <div class="roi">
+    <div class="stat">
+      <div class="big">450 €</div>
+      <p>Le manque à gagner moyen d'un appel client qui tombe dans le vide.</p>
+    </div>
+    <div class="stat">
+      <div class="big">93 %</div>
+      <p>Des clients ne rappellent jamais après être tombés sur la messagerie.</p>
+    </div>
+    <div class="stat">
+      <div class="big">24/7</div>
+      <p>Alo répond la nuit, le dimanche et pendant que tu travailles.</p>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="feat">
+    <div class="f">
+      <h4><span class="n">1</span>Décroche à chaque fois</h4>
+      <p>Répond en français et en créole, dit bonjour au nom de ton commerce et ne laisse aucun appel sans réponse.</p>
+    </div>
+    <div class="f">
+      <h4><span class="n">2</span>Prend et confirme le RDV</h4>
+      <p>Propose un créneau libre dans ton agenda, note le nom, envoie la confirmation par SMS au client.</p>
+    </div>
+    <div class="f">
+      <h4><span class="n">3</span>Te fait le résumé</h4>
+      <p>À la fin de la journée, tu vois qui a appelé, pourquoi, et ce qui a été réservé. Rien ne t'échappe.</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2>Combien d'appels tu rates chaque semaine ?</h2>
+    <p>On branche Alo sur ton numéro et on teste une semaine sur ton vrai commerce. Tu comptes les RDV en plus, tu décides après.</p>
+    <a href="#">Tester sur mon commerce</a>
+  </div>
+
+  <footer>
+    Maquette de démonstration · Alo · Les conversations et chiffres sont illustratifs.
+  </footer>
+</div>
+
+<script>
+(function () {
+  var script = [
+    { s: 'caller', tag: 'Cliente', t: "Allô bonjour, je voudrais un rendez-vous pour des tresses samedi si possible." },
+    { s: 'ai', tag: 'Alo', t: "Bonjour et bienvenue au Salon Karukéra ! Avec plaisir. Samedi il me reste 9h30 ou 14h. Vous préférez lequel ?" },
+    { s: 'caller', tag: 'Cliente', t: "14h ça m'arrange." },
+    { s: 'ai', tag: 'Alo', t: "C'est noté pour samedi 14h. C'est à quel nom ?" },
+    { s: 'caller', tag: 'Cliente', t: "Sabrina." },
+    { s: 'ai', tag: 'Alo', t: "Parfait Sabrina. Je vous envoie la confirmation par SMS tout de suite. Bonne journée et à samedi !" }
+  ];
+
+  var transcript = document.getElementById('transcript');
+  var wave = document.getElementById('wave');
+  var status = document.getElementById('status');
+  var statusTxt = document.getElementById('statusTxt');
+  var rdv = document.getElementById('rdv');
+  var replay = document.getElementById('replay');
+  var cAppels = document.getElementById('cAppels');
+  var cRdv = document.getElementById('cRdv');
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timers = [];
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+  function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
+
+  function addLine(item) {
+    var el = document.createElement('div');
+    el.className = 'line ' + (item.s === 'ai' ? 'ai' : 'caller-line');
+    el.innerHTML = '<span class="tag">' + item.tag + '</span>' + item.t;
+    transcript.appendChild(el);
+    transcript.scrollTop = transcript.scrollHeight;
+  }
+
+  function showRdv() {
+    rdv.className = 'rdv show';
+    rdv.innerHTML =
+      '<div class="name">Sabrina</div>' +
+      '<div class="svc">Tresses</div>' +
+      '<div class="when">📅 Samedi · 14h00</div>' +
+      '<div class="conf">✓ Confirmé par SMS</div>';
+  }
+
+  function bump() {
+    cAppels.textContent = '8';
+    cRdv.textContent = '6';
+  }
+
+  function reset() {
+    clearTimers();
+    transcript.innerHTML = '';
+    rdv.className = 'rdv empty';
+    rdv.textContent = "En attente… l'assistant est en ligne.";
+    cAppels.textContent = '7';
+    cRdv.textContent = '5';
+    wave.classList.remove('active');
+    status.className = 'status ringing';
+    statusTxt.textContent = 'Appel entrant…';
+    replay.hidden = true;
+  }
+
+  function play() {
+    reset();
+
+    if (reduce) {
+      status.className = 'status on';
+      statusTxt.textContent = 'Appel traité';
+      wave.classList.add('active');
+      script.forEach(addLine);
+      showRdv();
+      bump();
+      replay.hidden = false;
+      return;
+    }
+
+    at(900, function () {
+      status.className = 'status on';
+      statusTxt.textContent = 'En ligne avec Alo';
+      wave.classList.add('active');
+    });
+
+    var t = 1500;
+    script.forEach(function (item, i) {
+      at(t, function () { addLine(item); });
+      t += 1500 + item.t.length * 22;
+    });
+
+    at(t + 200, function () { showRdv(); });
+    at(t + 700, function () {
+      bump();
+      status.className = 'status';
+      status.querySelector('.live').style.background = '#6b7b7e';
+      statusTxt.textContent = 'Appel terminé';
+      wave.classList.remove('active');
+      replay.hidden = false;
+    });
+  }
+
+  replay.addEventListener('click', play);
+
+  var started = false;
+  var io = new IntersectionObserver(function (entries) {
+    if (entries[0].isIntersecting && !started) { started = true; play(); }
+  }, { threshold: 0.4 });
+  io.observe(document.querySelector('.call'));
+})();
+</script>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Terre et Aventures - Roadmap Crèche</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+    background: linear-gradient(160deg, #7ecbd6 0%, #aee4ec 40%, #fdf6e3 100%);
+    padding: 40px 20px;
+    color: #1b3a4b;
+  }
+  .title {
+    text-align: center;
+    background: #1b3a4b;
+    color: #ffe27a;
+    border-radius: 40px;
+    padding: 18px 30px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  }
+  .title small {
+    display: block;
+    color: #fff;
+    font-size: 1rem;
+    margin-top: 6px;
+    font-weight: normal;
+  }
+  .depart {
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #1b3a4b;
+    margin-bottom: 30px;
+  }
+  .path {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .step {
+    background: #fff;
+    border-radius: 18px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-left: 8px solid #ff8c42;
+    position: relative;
+  }
+  .step:nth-child(2n) { border-left-color: #4cb8a0; }
+  .step:nth-child(3n) { border-left-color: #ffb703; }
+  .step-num {
+    position: absolute;
+    top: -14px;
+    left: -14px;
+    background: #1b3a4b;
+    color: #ffe27a;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  }
+  .step h3 {
+    margin: 6px 0 8px;
+    color: #ff6b00;
+    font-size: 1.1rem;
+  }
+  .step p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  .step .fr {
+    margin-top: 6px;
+    font-style: italic;
+    color: #555;
+    font-size: 0.85rem;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.85rem;
+    color: #1b3a4b;
+  }
+</style>
+</head>
+<body>
+
+  <div class="title">
+    TERRE ET AVENTURES
+    <small>du 6 juillet au 22 août 2026</small>
+  </div>
+
+  <div class="depart">🚩 Top, Départ !</div>
+
+  <div class="path">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h3>Babin, Morne-à-l'Eau</h3>
+      <p>Jodi-la, nou a Babin, Morne-à-l'Eau, pou tout matiné-la.</p>
+      <p class="fr">Aujourd'hui, nous sommes à Babin, Morne-à-l'Eau, pour toute la matinée.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <h3>Musée Edgar Clerc, Le Moule</h3>
+      <p>An wout pou vizit Musée Edgar Clerc, au Moule.</p>
+      <p class="fr">En route pour la visite du musée Edgar Clerc, au Moule.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <h3>Petit-Canal</h3>
+      <p>Mi nou! Nou ka pati pou an jounen an Petit-Canal pou planté, simen, rékòlté.</p>
+      <p class="fr">Nous voici ! Journée à Petit-Canal pour planter, semer, récolter.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <h3>Plage de Sainte-Anne</h3>
+      <p>Ka fè cho an péyi-la, mi nou si plaj Sent-Ann !</p>
+      <p class="fr">Il fait chaud, nous voici sur la plage de Sainte-Anne !</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">5</div>
+      <h3>Parc, Baie-Mahault</h3>
+      <p>Commune de Baie-Mahault. Mi nou ! Jodi-la nou kay amizé nou an parc-la.</p>
+      <p class="fr">Aujourd'hui, nous allons nous amuser dans le parc.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">6</div>
+      <h3>Mare et étang, Sainte-Anne</h3>
+      <p>Jodi-la, nou ka dékouvè mar é étan Sent-Ann.</p>
+      <p class="fr">Découverte de la mare et de l'étang de Sainte-Anne.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">7</div>
+      <h3>Parc d'Anse-Bertrand</h3>
+      <p>Vélo/trottinette en main, nou pati pou an jounen an parc Anse-Bertrand.</p>
+      <p class="fr">Vélo/trottinette en main, journée au parc d'Anse-Bertrand.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">8</div>
+      <h3>Cité Jacky, Gardel</h3>
+      <p>Dènié étape-la ! Nou kay an bwa-la amizé nou avè sé jé an tan lontan-an, sité Jacky, a Gardel.</p>
+      <p class="fr">Dernière étape ! Au bois pour jouer aux jeux d'antan, cité Jacky, à Gardel.</p>
+    </div>
+  </div>
+
+  <div class="footer">Grande-Terre, Guadeloupe 🌴</div>
+
+</body>
+</html>
