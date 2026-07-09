@@ -55,7 +55,15 @@ En parallèle, je me forme à l'IA en autodidacte, notamment en suivant des cha�
 
 Liste des projets ou chantiers actifs sur lesquels je veux que Claude m'aide :
 
-- Pas de projet précis défini pour l'instant. Priorité actuelle : me former et monter en compétence sur l'IA.
+### Projet Luxor
+
+Démarchage de Luxor Superworld, bijouterie en or 18 carats basée à Baie-Mahault (Guadeloupe), pour leur proposer des solutions IA.
+
+- **Contact :** rencontre informelle avec la gérante, qui doit valider l'intérêt avant proposition commerciale écrite
+- **Chatbot MVP :** construit sur Typebot, avec horaires, produits, services, contact et un estimateur de rachat d'or
+  - Lien : https://typebot.co/luxor-superworld-nv9aw3o
+- **Offres envisagées :** MVP chatbot (150-300€) ou formule complète avec WhatsApp/RDV automatisé et suivi mensuel (400-600€)
+- **À faire :** valider avec la gérante le vrai taux de marge sur le rachat d'or avant toute mise en production (les chiffres actuels de l'estimateur sont provisoires)
 
 ---
 
