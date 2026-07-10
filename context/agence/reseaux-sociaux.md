@@ -64,7 +64,7 @@ Crée un **compte professionnel** Instagram + une **page Facebook**, reliés.
 - **Couverture Facebook :** un bandeau avec le nom + « Solutions IA pour la Guadeloupe » + les 4 services.
 - **Ton visage :** dans une story à la une « Qui je suis » et dans tes vidéos. La marque est pro, mais on doit voir l'humain derrière.
 
-> Logo Zilia : à générer (jovial, une île, l'IA bien visible).
+> Logo Zilia : ✅ généré le 2026-07-09. Concept « soleil-réseau » (soleil corail + nœuds lagon). Fichiers : `logo-zilia.svg` / `.png` (marque seule) et `logo-zilia-profil.svg` / `.png` (carré fond sable, prêt pour photo de profil). Charte complète : `charte-graphique.md`.
 
 ---
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Photo de profil Zilia">
+  <title>Zilia - photo de profil</title>
+  <!-- Fond sable clair -->
+  <rect x="0" y="0" width="400" height="400" rx="72" fill="#FFF7ED"/>
+  <!-- Marque soleil-reseau centree et agrandie -->
+  <g transform="translate(60,60) scale(1.4)">
+    <g stroke="#14B8A6" stroke-width="3" stroke-linecap="round">
+      <line x1="100" y1="100" x2="170" y2="100"/>
+      <line x1="100" y1="100" x2="149.5" y2="149.5"/>
+      <line x1="100" y1="100" x2="100" y2="170"/>
+      <line x1="100" y1="100" x2="50.5" y2="149.5"/>
+      <line x1="100" y1="100" x2="30" y2="100"/>
+      <line x1="100" y1="100" x2="50.5" y2="50.5"/>
+      <line x1="100" y1="100" x2="100" y2="30"/>
+      <line x1="100" y1="100" x2="149.5" y2="50.5"/>
+    </g>
+    <polygon points="170,100 149.5,149.5 100,170 50.5,149.5 30,100 50.5,50.5 100,30 149.5,50.5"
+             fill="none" stroke="#14B8A6" stroke-width="2" stroke-opacity="0.35" stroke-linejoin="round"/>
+    <g>
+      <circle cx="170" cy="100" r="8" fill="#14B8A6"/>
+      <circle cx="149.5" cy="149.5" r="8" fill="#0F3B57"/>
+      <circle cx="100" cy="170" r="8" fill="#14B8A6"/>
+      <circle cx="50.5" cy="149.5" r="8" fill="#FF6B4A"/>
+      <circle cx="30" cy="100" r="8" fill="#14B8A6"/>
+      <circle cx="50.5" cy="50.5" r="8" fill="#0F3B57"/>
+      <circle cx="100" cy="30" r="8" fill="#14B8A6"/>
+      <circle cx="149.5" cy="50.5" r="8" fill="#FF6B4A"/>
+    </g>
+    <circle cx="100" cy="100" r="30" fill="#FF6B4A"/>
+    <circle cx="100" cy="100" r="30" fill="none" stroke="#FFF7ED" stroke-width="3" stroke-opacity="0.6"/>
+  </g>
+</svg>

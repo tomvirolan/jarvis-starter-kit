@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#ffffff"></rect>
+  <g transform="translate(32 32) scale(0.235) translate(-100 -100)">
+    <g stroke="url(#fRay)" stroke-width="8.5" stroke-linecap="round">
+      <line x1="146" y1="100" x2="166" y2="100"></line><line x1="132.5" y1="132.5" x2="146.7" y2="146.7"></line>
+      <line x1="100" y1="146" x2="100" y2="166"></line><line x1="67.5" y1="132.5" x2="53.3" y2="146.7"></line>
+      <line x1="54" y1="100" x2="34" y2="100"></line><line x1="67.5" y1="67.5" x2="53.3" y2="53.3"></line>
+      <line x1="100" y1="54" x2="100" y2="34"></line><line x1="132.5" y1="67.5" x2="146.7" y2="53.3"></line>
+    </g>
+    <g fill="#17BEBB">
+      <circle cx="180" cy="100" r="9"></circle><circle cx="156.6" cy="156.6" r="9"></circle>
+      <circle cx="100" cy="180" r="9"></circle><circle cx="43.4" cy="156.6" r="9"></circle>
+      <circle cx="20" cy="100" r="9"></circle><circle cx="43.4" cy="43.4" r="9"></circle>
+      <circle cx="100" cy="20" r="9"></circle><circle cx="156.6" cy="43.4" r="9"></circle>
+    </g>
+    <circle cx="100" cy="100" r="34" fill="url(#fCore)"></circle>
+    <circle cx="100" cy="100" r="12" fill="#0FB5B2"></circle>
+  </g>
+  <defs>
+    <linearGradient id="fCore" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6F61"></stop><stop offset="1" stop-color="#FFA62B"></stop></linearGradient>
+    <linearGradient id="fRay" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB13C"></stop><stop offset="1" stop-color="#FF7A5C"></stop></linearGradient>
+  </defs>
+</svg>
