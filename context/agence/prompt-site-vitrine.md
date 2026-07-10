@@ -2,7 +2,7 @@
 
 > Réécrit le 2026-07-09 (Bloc 3) — direction **sombre, tech & premium** (jamais enfantin), version **craft des grands studios + corrections critique**.
 > Contacts : email + Instagram + Facebook. Pas de WhatsApp pour l'instant (numéro privé, à ajouter plus tard).
-> Astuce : joins dans Claude Design (1) ton logo blanc `logo/zilia-1a-mono-blanc.svg`, (2) tes 2 captures d'inspiration Dribbble, et plus tard (3) tes vraies captures de démos + ta photo. Une image vaut mille mots.
+> Astuce : joins dans Claude Design (1) ton logo blanc `logo/zilia-1a-mono-blanc.svg`, (2) tes 2 captures d'inspiration Dribbble, et plus tard (3) tes vraies captures de démos. Une image vaut mille mots. (Pas de photo perso sur le site.)
 
 ---
 
@@ -61,13 +61,13 @@ Icône « soleil-réseau » : cercle central, 8 liaisons vers 8 nœuds en octogo
 
 ## Structure de la page (dans cet ordre)
 
-1. **Nav** (fond encre translucide, flottante/glassmorphism, **sticky : reste visible au scroll**, fine) : logo blanc + « Zilia » à gauche ; liens Services · Réalisations · À propos · Contact ; à droite un **bouton « Me contacter » toujours visible** (c'est le CTA de conversion, il suit le scroll). Léger fond/ombre qui apparaît quand on descend.
+1. **Nav** (fond encre translucide, flottante/glassmorphism, **sticky : reste visible au scroll**, fine) : logo blanc + « Zilia » à gauche ; liens Services · Réalisations · À propos · Contact ; à droite un **bouton « Nous contacter » toujours visible** (c'est le CTA de conversion, il suit le scroll). Léger fond/ombre qui apparaît quand on descend.
 
 2. **Hero immersif** (voir direction visuelle réf 1) :
    - Grand titre blanc centré : « L'IA au service des commerces guadeloupéens »
    - Sous-titre gris clair : « Sites web, chatbots, assistants téléphoniques et automatisations. Locale, concrète, à taille humaine. »
    - Bouton principal **blanc** : « Parlons de votre projet » (ancre contact, c'est l'action qui convertit)
-   - Bouton secondaire **verre** : « Voir mes réalisations » (ancre réalisations)
+   - Bouton secondaire **verre** : « Voir nos réalisations » (ancre réalisations)
    - Halo-soleil dégradé + réseau de lignes lumineuses en fond.
 
 3. **Bande de chiffres** (bento discret, chiffres honnêtes et homogènes, chacun avec un libellé clair) :
@@ -83,23 +83,24 @@ Icône « soleil-réseau » : cercle central, 8 liaisons vers 8 nœuds en octogo
    - Automatisations : « On automatise vos tâches répétitives pour vous faire gagner des heures. »
 
 5. **Réalisations / démos** (bento, honnête) :
-   - Titre : « Des démonstrations concrètes de ce que je réalise »
-   - Intro grise : « Je lance mon agence. Voici des exemples et démos que j'ai conçus pour montrer mon savoir-faire, pas des références clients. »
+   - Titre : « Des démonstrations concrètes de ce que nous réalisons »
+   - Intro grise : « Nous lançons notre agence. Voici des exemples et démos que nous avons conçus pour montrer notre savoir-faire, pas des références clients. »
    - 3 cartes élégantes avec un fin badge « Démo » : site vitrine (snack créole), chatbot de boutique, Alo (assistant téléphonique).
    - **Chaque carte a un vrai emplacement image en haut** (ratio 16:10 ou 4:3, coins arrondis, léger zoom au survol) qui recevra une capture réelle. J'ajouterai les images ensuite (`<img>` avec un `alt` décrivant la démo).
    - **Fallback élégant si l'image manque :** un fond dégradé sombre discret avec, en petit, l'icône du service concerné. **Surtout PAS de texte brut du genre « capture du site snack »** : c'est laid et ça fait chantier. Un emplacement propre qui a l'air fini même sans photo.
 
-6. **Pourquoi Zilia** (section de rythme `#1E2A44`) : 3 arguments, chacun avec un court trait lumineux : « Local, je connais la Guadeloupe » · « Concret, des outils qui rapportent » · « À taille humaine, on parle directement ».
+6. **Pourquoi Zilia** (section de rythme `#1E2A44`) : 3 arguments, chacun avec un court trait lumineux : « Local, nous connaissons la Guadeloupe » · « Concret, des outils qui rapportent » · « À taille humaine, on parle directement ».
 
-7. **Comment ça marche** (3 étapes, grands chiffres en dégradé corail→orange comme accent) : 1. On parle de votre besoin · 2. Je conçois la solution · 3. Vous gagnez du temps et des clients.
+7. **Comment ça marche** (3 étapes, grands chiffres en dégradé corail→orange comme accent) : 1. On parle de votre besoin · 2. Nous concevons la solution · 3. Vous gagnez du temps et des clients.
 
 8. **À propos de Tom** (l'humain, ton chaleureux, SANS photo) :
    - Bloc de texte **centré et resserré** (largeur limitée, ~600px max), pas de colonne vide à côté. Éviter tout grand vide.
    - Petit label « À propos » en turquoise, titre « Derrière Zilia, il y a Tom », puis le texte : jeune entrepreneur guadeloupéen passionné d'IA, qui aide les commerces locaux à passer au numérique simplement.
    - Pour habiller sans photo : un léger halo dégradé en fond ou une signature manuscrite « Tom » en accent. Sobre et premium.
+   - **Aucun cadre photo, aucune vignette, aucune zone d'upload dans cette section (surtout PAS de bloc « Photo de Tom » ni « browse files »).** Zéro conteneur image : juste le bloc de texte centré, habillé par le halo ou la signature. Si tu as l'idée d'y mettre un emplacement image, ne le fais pas.
 
 9. **Contact** (section soignée, halo dégradé en fond) :
-   - Titre : « Un projet en tête ? » · Sous-titre : « Écrivez-moi, je réponds vite. »
+   - Titre : « Un projet en tête ? » · Sous-titre : « Écrivez-nous, nous répondons vite. »
    - Bouton principal **blanc** : « Écrire à contact@zilia.fr » (`mailto:contact@zilia.fr`)
    - Liens réseaux visibles : Instagram `https://instagram.com/zilia_ai` et Facebook (placeholder `#`, à activer bientôt)
    - Localisation : « Sainte-Anne, Guadeloupe »
