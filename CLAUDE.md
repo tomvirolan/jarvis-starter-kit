@@ -115,6 +115,16 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 
 Claude va effectuer une veille des actualités du jour, filtrée selon mon contexte personnel (mes objectifs, mes projets), et me proposer un focus pour la journée. Cette commande utilise la skill `recherche-actualites-contextualisees`.
 
+### /apprendre
+
+**Objectif :** Lancer ou reprendre une semaine d'apprentissage intensif sur un sujet (~30 min/jour).
+
+- `/apprendre [sujet]` : génère un programme de 7 jours (vidéos, articles, quiz, exercices, évaluation finale notée) et le sauvegarde dans `context/apprentissage/`.
+- `/apprendre` (sans sujet) : reprend le programme en cours là où j'en suis.
+- `/apprendre bilan` : point sur tous mes apprentissages (sujets terminés, en cours, scores).
+
+Cette commande utilise la skill `apprentissage-intensif`.
+
 ---
 
 ## Skills disponibles
@@ -124,6 +134,10 @@ Claude va effectuer une veille des actualités du jour, filtrée selon mon conte
 Skill de veille intelligente qui filtre les actualités selon mon contexte personnel. Activée automatiquement quand je demande "fais-moi un point sur les actualités", "donne-moi les news du jour", ou via la commande `/morning`.
 
 L'avantage : pas de bruit. Seulement ce qui me concerne vraiment, vu mes objectifs et projets actuels.
+
+### apprentissage-intensif
+
+Skill qui construit et anime une semaine d'apprentissage sur n'importe quel sujet (~30 min/jour) : programme de 7 jours avec ressources réelles, quiz interactifs, exercices et évaluation finale notée. Activée par la commande `/apprendre` ou quand je dis "je veux apprendre X", "forme-moi sur X", "on continue", "jour 2". Programmes et progression stockés dans `context/apprentissage/`.
 
 ---
 

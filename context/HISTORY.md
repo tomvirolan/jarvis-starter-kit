@@ -7,6 +7,17 @@
 
 ---
 
+## 2026-08-28
+
+### Nouveau projet : système d'apprentissage intensif
+- Tom veut un système réutilisable pour apprendre n'importe quel sujet en une semaine (~30 min/jour) et devenir solide dessus, dans le but d'enrichir sa culture générale et sa montée en compétence
+- Format retenu : programme de 7 jours avec ressources réelles (vidéos, articles), quiz préparés et animés par Claude, exercices, et évaluation finale notée
+- Créé : la skill `apprentissage-intensif`, la commande `/apprendre`, et le dossier de suivi `context/apprentissage/` (gabarit + README)
+- Contrainte fixée par Tom : ~30 min/jour maximum
+- Pas de premier sujet choisi pour l'instant, il le sélectionnera au lancement de `/apprendre`
+
+---
+
 ## 2026-05-29
 
 ### Installation initiale du Jarvis

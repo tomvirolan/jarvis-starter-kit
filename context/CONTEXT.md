@@ -55,7 +55,7 @@ En parallèle, je me forme à l'IA en autodidacte, notamment en suivant des cha�
 
 Liste des projets ou chantiers actifs sur lesquels je veux que Claude m'aide :
 
-- Pas de projet précis défini pour l'instant. Priorité actuelle : me former et monter en compétence sur l'IA.
+- **Apprentissage intensif structuré** : système de montée en compétence par semaines de 7 jours (~30 min/jour) sur un sujet donné, avec ressources réelles, quiz, exercices et évaluation finale notée. Piloté par la commande `/apprendre` et la skill `apprentissage-intensif`. Objectif : devenir solide sur des sujets choisis et enrichir ma culture générale en enchaînant les thématiques. Programmes et progression stockés dans `context/apprentissage/`.
 
 ---
 
