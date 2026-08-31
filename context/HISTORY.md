@@ -17,6 +17,21 @@
 - **Règle posée pour toute la recherche d'emploi :** un vrai recruteur reçoit le candidat, annonce le salaire et fait signer un contrat avant que le moindre euro circule. Toute offre qui inverse cet ordre est écartée. Critères de détection ajoutés dans `context/recherche-emploi.md` pour que l'agent `/emploi` filtre ce type d'offres
 - Correction d'un bug dans `context/recherche-emploi.md` : les blocs A et B étaient inversés entre leur définition et la consigne de tri, l'agent aurait classé les offres à l'envers
 
+### Remise à plat : l'apprentissage et le revenu avant l'agence
+- Tom voulait « enfin définir sa niche ». Piste envisagée : automatisation devis/factures. **Écartée après vérification** : marché déjà saturé de logiciels souvent gratuits (Henrri, Facture.net, Tiime, Axonaut, Obat), et surtout **domaine désormais réglementé**. Depuis le 1er septembre 2026 toutes les entreprises assujetties à la TVA doivent recevoir leurs factures via une **Plateforme Agréée** certifiée, et les TPE/PME devront émettre par ce canal au 1er septembre 2027, en format structuré (Factur-X, UBL, CII). Un PDF généré ne sera plus une facture valide : un outil maison serait mort-né
+- **Tom dit alors être perdu, et que rien de ce qui a été construit depuis juillet ne lui parle.** Diagnostic posé ensemble :
+- **L'IA l'intéresse toujours**, c'est le **créneau** (vendre des chatbots à des salons) qui ne le porte pas. Les 10 idées venaient d'une recherche menée par Claude, pas de son terrain à lui
+- **Il ne se sent pas légitime techniquement** : il ne maîtrise pas ce qu'il est censé livrer
+- **Il a besoin d'un revenu**, et cette pression empoisonne tout le reste
+- **Il n'est PAS bloqué par la vente en face à face.** Atout rare, à préserver
+- **Constat de fond assumé, y compris par Claude :** son CLAUDE.md demande un apprentissage structuré depuis le premier jour, or `context/apprentissage-ia.md` faisait 22 lignes avec un seul concept non validé depuis le 30/06, pendant qu'on produisait 1 222 lignes de stratégie, une charte graphique, 13 fichiers de logo et un catalogue de démos. **L'agence a été construite avant les fondations, et produire de la documentation donnait l'illusion d'avancer.** La pause de 7 semaines était le symptôme, pas l'accident
+- **Trois décisions prises :**
+1. **Revenu par l'emploi en priorité immédiate** (profil Koann à compléter, inscription physique dans 4-5 agences d'intérim). Un salaire ne tue pas le projet, il le rend possible
+2. **Apprentissage remis au centre** : 3 à 4 h par semaine, objectif = savoir construire et livrer une automatisation de bout en bout, seul. Pas de théorie sans construction
+3. **Zilia en veilleuse assumée**, rien de supprimé (nom, logo, compte Insta conservés). Plus de nouvelles démos ni de documents de stratégie. Seule action ouverte : un message honnête à Karukera Beauty
+- **Règle posée : ne pas chercher un nouveau créneau maintenant.** Le choisir sur le papier est exactement ce qui a échoué. Il émergera de ce que Tom prendra plaisir à construire
+- Fichiers : `context/CONTEXT.md` réordonné par priorités réelles, `context/apprentissage-ia.md` refondu en parcours, `context/agence/STATUT.md` créé
+
 ---
 
 ## 2026-07-10
