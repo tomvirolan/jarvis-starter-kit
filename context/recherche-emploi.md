@@ -56,6 +56,7 @@ Tom veut CHANGER DE BRANCHE et aller vers l'hôtellerie (service, bar, restaurat
 
 ## Sources à surveiller
 - **Mails d'alertes dans Gmail (SOURCE PRINCIPALE)** : je reçois beaucoup de newsletters d'offres (Jooble, Jobijoba, Indeed, Hellowork, Meteojob) qui contiennent de vraies offres avec salaire. L'agent les lit à ma place, en extrait les offres, filtre selon mes critères et ne me montre que les bonnes. Ça règle le point faible du sourcing. (Ne pas se désabonner de ces alertes : elles sont le carburant de l'agent. Astuce : régler les critères d'alerte sur l'hôtellerie à la source.)
+- **Koann (`koann.app`)** : app de matching emploi implantée aux Antilles (soutiens FEDER, BPI, French Tech, partenariat CNRS). **Canal des offres Adecco Guadeloupe** (`koann.app/pro/adecco-guadeloupe/jobs/`). Le profil se remplit une seule fois et sert pour toutes leurs offres : le compléter à fond en orientant les expériences vers le service et l'accueil (Club Med en premier, PTMC discret) fait remonter le profil dans leur algorithme. Cibler leurs offres de service (agent d'accueil et d'animation touristique, cuisinier, hôte de caisse), pas la livraison.
 - **Agences d'intérim (utile en dépannage)** : Fiderim (antilles-guyane.fiderim.fr, agence Baie-Mahault 05 90 32 59 50), Adecco, Randstad, Manpower, Ergos, Geny Intérim, Domino RH, ORCA Travail Temporaire. Toutes à Baie-Mahault / Jarry. Le meilleur canal : je m'inscris une fois, l'agence m'appelle pour les missions. Action clé = m'inscrire dans 4-5 agences (je suis véhiculé, tour physique possible en une matinée avec CV).
 - **France Travail** (candidat.francetravail.fr) : la base principale, salaire et contrat souvent affichés
 - **Hellowork / Indeed** : salaire souvent visible, offres complémentaires
@@ -69,11 +70,40 @@ Tom veut CHANGER DE BRANCHE et aller vers l'hôtellerie (service, bar, restaurat
 
 ## Ce que l'agent produit
 1. Recherche des offres du jour sur les sources accessibles
-2. Filtre : écarte < 1 600 € net ; sépare Bloc A (semaine) et Bloc B (hôtellerie)
-3. Classe : Grande-Terre + matin + hors BTP en tête du Bloc A
+2. Filtre : écarte les offres frauduleuses (voir plus bas) puis celles < 1 600 € net ; sépare **Bloc A (hôtellerie-restauration, prioritaire)** et **Bloc B (dépannage, semaine)**
+3. Classe : Grande-Terre + hors BTP en tête du Bloc A
 4. Pour chaque offre retenue : lien cliquable, pourquoi elle matche, points à vérifier (horaires/week-end quand non précisés)
 5. **Candidature prête à envoyer :** CV adapté à l'offre + lettre de motivation personnalisée
 6. Écrit le tout dans une page Notion "Recherche emploi" mise à jour chaque matin
+
+---
+
+## Vigilance : offres frauduleuses (filtre à appliquer AVANT tout le reste)
+
+**Règle de sortie :** un vrai recruteur reçoit le candidat, annonce le salaire et fait signer un contrat **avant** que le moindre euro circule. Toute offre qui inverse cet ordre est écartée sans discussion.
+
+### Signaux disqualifiants (2 signaux ou plus = écarter, 1 seul = signaler à Tom)
+- **Forme juridique qui n'emploie pas :** une **SCI** est une structure de détention de patrimoine, elle n'a quasiment jamais de personnel administratif. Idem pour toute société sans effectif déclaré.
+- **Embauche sans entretien**, sur simple lecture du CV.
+- **Recruteur jamais rencontrable** : « je suis fréquemment en déplacement », contact uniquement par mail.
+- **Tâches non décrites**, renvoyées à une « prochaine correspondance ».
+- **Ni salaire, ni type de contrat, ni durée** ; « modalités à définir ensemble ».
+- **Travail à domicile + horaires libres + « revenu complémentaire »** : combinaison classique.
+- **Mail non nominatif** (« Bonjour, » sans le prénom) ou domaine créé récemment.
+- **Toute demande de RIB, de virement, d'encaissement de chèque ou de réexpédition de colis.**
+
+### Pourquoi c'est grave
+Le schéma le plus fréquent est la **mule financière** : de l'argent d'origine frauduleuse transite par le compte du candidat. C'est **lui** qui est poursuivi pour blanchiment, et sa banque peut clôturer son compte.
+
+### Vérifications à faire avant de répondre à un recruteur inconnu
+1. La société sur [annuaire-entreprises.data.gouv.fr](https://annuaire-entreprises.data.gouv.fr) : existe-t-elle, depuis quand, quel code APE, combien de salariés ?
+2. L'âge du nom de domaine de l'adresse mail (whois).
+3. Appeler le numéro **officiel** trouvé dans l'annuaire, jamais un numéro fourni dans le mail.
+4. Un profil LinkedIn au nom du signataire ne prouve rien : les escrocs usurpent des identités de vrais dirigeants.
+
+### Cas de référence rencontré
+- **28/08/2026 — « SCI DOMESOR IMMO », Jean-Pierre Domesor, "Chargé(e) de gestion administrative polyvalente" :** arnaque, tous les signaux ci-dessus réunis. Non répondu, signalé, marqué en spam.
+- Signalement : [signal-arnaques.com](https://www.signal-arnaques.com) et [cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/arnaques-a-l-emploi).
 
 ---
 

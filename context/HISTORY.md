@@ -7,6 +7,40 @@
 
 ---
 
+## 2026-08-31
+
+### Reprise après 7 semaines de pause + tri de deux propositions d'emploi
+- Reprise du workspace après une **pause complète du 10 juillet au 31 août**. Aucune activité sur Zilia, les prospects ou la recherche d'emploi pendant cette période. L'état des projets est resté figé au 10/07
+- Deux propositions d'emploi reçues par mail ont été analysées :
+- **SCI DOMESOR IMMO (Jean-Pierre Domesor), « Chargé de gestion administrative polyvalente », reçu le 28/08 : ARNAQUE.** Schéma de la mule financière. Signaux : une SCI est une structure de détention de patrimoine et n'emploie pas de personnel administratif, embauche sans entretien sur simple lecture du CV, gérant « fréquemment en déplacement » donc jamais rencontrable, tâches renvoyées à une « prochaine correspondance », aucun salaire ni type de contrat, travail à domicile en horaires libres présenté comme « revenu complémentaire », mail non nominatif. Décision : ne pas répondre, signaler (signal-arnaques.com, cybermalveillance.gouv.fr), marquer en spam
+- **Koann / Adecco Guadeloupe, « LIVREURS H/F », reçu le 29/08 : LÉGITIME.** Koann est une vraie app de matching emploi implantée aux Antilles (soutiens FEDER, BPI, French Tech, partenariat CNRS), et Adecco Guadeloupe y publie réellement ses offres. Le poste de livreur va en revanche à l'encontre du cap hôtellerie. Décision : compléter quand même le profil Koann pour entrer dans le vivier Adecco, mais viser leurs offres de service (agent d'accueil et d'animation touristique, cuisinier, hôte de caisse) plutôt que la livraison
+- **Règle posée pour toute la recherche d'emploi :** un vrai recruteur reçoit le candidat, annonce le salaire et fait signer un contrat avant que le moindre euro circule. Toute offre qui inverse cet ordre est écartée. Critères de détection ajoutés dans `context/recherche-emploi.md` pour que l'agent `/emploi` filtre ce type d'offres
+- Correction d'un bug dans `context/recherche-emploi.md` : les blocs A et B étaient inversés entre leur définition et la consigne de tri, l'agent aurait classé les offres à l'envers
+
+---
+
+## 2026-07-10
+
+### Identité visuelle Zilia et préparation de la mise en ligne
+- **Identité visuelle complète créée et versionnée** dans `context/agence/logo/` : logo principal, déclinaisons monochromes, lockups horizontal et vertical, app icon en dégradé, favicons de 16 à 512 px. Charte graphique dans `context/agence/charte-graphique.md`, bannière Facebook et captures de démos dans `captures-site/`
+- **Checklist de publication du site rédigée** (`context/agence/publication-site.md`) : domaine `zilia.fr` vérifié **disponible auprès de l'AFNIC**, registrar retenu **OVHcloud** (~8-9 €/an), hébergement **Netlify** gratuit, email `contact@zilia.fr` en redirection vers Gmail
+- **Hostinger écarté :** il affichait faussement `zilia.fr` comme indisponible et poussait `zilia.online` à 0,99 € la première année puis **33,99 €/an au renouvellement**. Piège classique, prendre le `.fr` chez un vrai registrar français
+- **Prompt du site vitrine corrigé** : passage à la voix entreprise (« nous ») et suppression de la zone photo
+- Fiche de call du prospect Karukera Beauty créée : `context/prospects/karukera-brief-call.md`
+
+---
+
+## 2026-07-09
+
+### Planning de lancement, page Facebook préparée et démo chatbot Luxor
+- **Planning de la journée construit et calé dans Google Calendar** (4 blocs enchaînés de 9h00 à 12h15) selon l'ordre des dépendances : identité, domaine, site, réseaux. Voir `context/agence/planning-9-juillet.md`
+- **Guide de création de la page Facebook Zilia préparé clé en main** (bio, à-propos, premier post, visuels à uploader, nom d'utilisateur `@zilia.ai`) dans `context/agence/facebook-creation.md`. **La page n'a pas été créée**, tout est prêt à exécuter
+- **Démo 2 du catalogue réalisée :** chatbot commerce sur le cas Luxor (`context/demos/luxor-chatbot.html`). Le catalogue passe à 2 démos faites sur 10
+- **Prospect Karukera Beauty** (institut esthétique minceur, Petit-Bourg), contacté via Instagram. Angle de vente identifié : elle est déjà équipée en réservation en ligne (Reservio), donc ne pas lui vendre un système de RDV. Son vrai point de douleur est la confirmation manuelle de chaque RDV la veille et les réponses aux clientes. Valeur proposée : assistant WhatsApp/Insta 24/7 + rappels automatiques. Démo WhatsApp cliquable livrée à ses couleurs. Fourchette envisagée : 250-350 € de mise en place + 50-80 €/mois
+- **Fiche écosystème IA créée** (`context/ecosysteme-ia.md`) : Claude Code pour construire et automatiser, Perplexity pour la recherche, Gemini en généraliste. Budget serré, pas d'abonnements multiples
+
+---
+
 ## 2026-07-07
 
 ### Cap business IA : 10 idées + lancement d'un catalogue de démos vendeuses

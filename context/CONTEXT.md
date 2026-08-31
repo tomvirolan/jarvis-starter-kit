@@ -62,13 +62,16 @@ Liste des projets ou chantiers actifs sur lesquels je veux que Claude m'aide :
 
 Je lance mon agence de solutions IA et digitales : **Zilia** (de *zil*, l'île en créole, + IA). Services : sites web, chatbots, assistants téléphoniques, automatisations. Pour les entreprises et les particuliers, ancrée en Guadeloupe.
 
-- **Logo :** concept « soleil-réseau » (soleil corail + nœuds lagon), validé.
-- **Réseaux :** compte Instagram pro **@zilia_ai** (logo + bio), premier post de lancement publié. Page Facebook à créer. Identité complète : `context/agence/reseaux-sociaux.md`.
+> **Statut au 2026-08-31 :** projet **en pause depuis le 10 juillet**, en reprise. Tout ce qui suit décrit l'état figé à cette date.
+
+- **Identité visuelle :** complète et versionnée (logo « soleil-réseau », déclinaisons mono, lockups, app icon, favicons) dans `context/agence/logo/`. Charte : `context/agence/charte-graphique.md`.
+- **Site vitrine :** prompt prêt (`context/agence/prompt-site-vitrine.md`) mais **site pas encore généré ni mis en ligne**. Domaine `zilia.fr` vérifié disponible, **non acheté**. Marche à suivre complète (OVHcloud + Netlify + email pro) : `context/agence/publication-site.md`.
+- **Réseaux :** compte Instagram pro **@zilia_ai** (logo + bio), premier post de lancement publié. **Page Facebook non créée**, guide clé en main prêt : `context/agence/facebook-creation.md`. Identité éditoriale : `context/agence/reseaux-sociaux.md`.
 - **Produit phare : Alo**, assistant téléphonique IA qui prend les RDV. Démo faite, cerveau testé dans Retell (plateforme choisie). MVP réel (numéro, agenda, SMS) à brancher quand un client signe. Tout dans `context/alo/`.
 - **Stratégie :** vendre d'abord (prospection salons de coiffure/instituts), brancher le réel ensuite. Plan, liste de salons et messages dans `context/alo/`.
-- **Catalogue :** 10 démos vendeuses prévues (1 faite : Alo). Voir `context/business-ia-idees.md` et `context/demos/`.
+- **Catalogue :** 10 démos vendeuses prévues, **2 faites** (Alo, chatbot Luxor). Voir `context/business-ia-idees.md` et `context/demos/`.
 - **Honnêteté (important) :** pas encore de vrai client. Sites Burgouz/AURUM = fictifs (portfolio de démo). Luxor = démarchage, nom non affichable publiquement. Ne jamais présenter une démo comme un vrai client.
-- **Prochaines actions :** 2e post (vidéo démo Alo), page Facebook, lancer la prospection ; puis créer un gabarit de démo réutilisable pour industrialiser.
+- **Prochaines actions à la reprise :** acheter `zilia.fr` et mettre le site en ligne, créer la page Facebook, relancer Karukera Beauty et Luxor, lancer la prospection des salons ; puis créer un gabarit de démo réutilisable pour industrialiser.
 
 ### Projet Luxor
 
@@ -80,6 +83,17 @@ Démarchage de Luxor Superworld, bijouterie en or 18 carats basée à Baie-Mahau
 - **Offres envisagées :** MVP chatbot (150-300€) ou formule complète avec WhatsApp/RDV automatisé et suivi mensuel (400-600€)
 - **À faire :** valider avec la gérante le vrai taux de marge sur le rachat d'or avant toute mise en production (les chiffres actuels de l'estimateur sont provisoires)
 
+### Prospect Karukera Beauty
+
+Institut esthétique minceur à **Petit-Bourg**, contacté via Instagram, intéressé par une solution chatbot. Prospect le plus avancé après Luxor.
+
+- **Angle de vente :** elle est **déjà équipée en réservation en ligne (Reservio)**, donc ne pas lui vendre un système de RDV. Son vrai point de douleur : elle confirme manuellement chaque RDV la veille et répond elle-même à toutes les questions des clientes
+- **Valeur proposée :** assistant WhatsApp/Insta qui répond 24/7 (soins, tarifs, dispos) et gère les rappels/confirmations automatiques de la veille
+- **Livré :** démo chatbot cliquable façon WhatsApp, à ses couleurs, avec ses vrais soins et tarifs. Assumée comme une démo scriptée, pas encore l'IA branchée
+- **Fourchette envisagée :** 250-350 € de mise en place + 50-80 €/mois
+- **Fiche de call complète (questions, objections, sortie de call) :** `context/prospects/karukera-brief-call.md`
+- **À faire :** relancer après la pause estivale, mener le call et verrouiller une prochaine étape ferme
+
 ### Recherche d'emploi active
 
 En parallèle de mes projets, je cherche un emploi salarié. Je veux **changer de branche et aller vers l'hôtellerie-restauration** (service, bar, restauration, employé polyvalent), ma plus longue expérience et celle qui me plaît. Je ne veux plus de manutention ni de BTP. Deux agents m'aident : `/collecte` (normalise les annonces des réseaux) et `/emploi` (recherche + prépare les candidatures).
@@ -88,6 +102,8 @@ En parallèle de mes projets, je cherche un emploi salarié. Je veux **changer d
 - **Critères :** 1 600 € net/mois minimum ; week-end travaillé accepté pour l'hôtellerie
 - **Préférences :** Grande-Terre, hors BTP
 - **Atouts :** expérience Club Med (service, bar, plonge), permis B et véhiculé, disponible immédiatement
+- **Sources actives :** alertes mail (Jooble, Jobijoba, Indeed, Hellowork, Meteojob), agences d'intérim, France Travail, et **Koann** (`koann.app`, app de matching implantée aux Antilles, canal des offres Adecco Guadeloupe)
+- **Vigilance arnaques :** un vrai recruteur reçoit, annonce le salaire et fait signer un contrat avant que le moindre euro circule. Critères de détection dans `context/recherche-emploi.md`
 - **CV de base :** `context/cv-tom.md` (axé hôtellerie) ; **détails et stratégie :** `context/recherche-emploi.md`
 
 ### Projet Société de location de voitures (SARL)

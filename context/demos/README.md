@@ -10,7 +10,7 @@ Ces fichiers sont des **maquettes de démonstration (niveau 1)** : elles simulen
 | # | Fichier | Idée | Nom produit | Statut |
 |---|---------|------|-------------|--------|
 | 1 | `01-standard-telephonique-ia.html` | Standard téléphonique IA (répond, prend les RDV) | **Alo** | ✅ Faite |
-| 2 | — | Chatbot commerce / WhatsApp | — | À faire |
+| 2 | `luxor-chatbot.html` | Chatbot commerce / WhatsApp | — | ✅ Faite (cas Luxor) |
 | 3 | — | Prise de RDV auto + anti no-show | — | À faire |
 | 4 | — | Contenu réseaux sociaux par IA | — | À faire |
 | 5 | — | Sites vitrines express | — | À faire |
