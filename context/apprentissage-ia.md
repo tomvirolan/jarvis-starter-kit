@@ -60,11 +60,14 @@ Ordonné du concret vers l'abstrait. Chaque brique se valide par une constructio
 
 ## Concepts maîtrisés
 
-_(vide, se remplira brique par brique, avec la preuve construite)_
+- **2026-09-01 — Ce qui n'est pas dit est inventé.** Un modèle d'image ne laisse jamais un trou vide, il le remplit au hasard. Écrire un prompt, c'est boucher les trous avant lui. **Preuve construite :** « une image pour mon journal » a sorti un personnage jamais demandé ; le même sujet décrit en six blocs a sorti l'image voulue. — *compris*
+- **2026-09-01 — Recette fixe + sujet variable = série cohérente.** Sur une production en série, la partie qui ne bouge pas porte l'identité, un seul paragraphe change. **Preuve construite :** même recette Financial Times, une puce puis un téléphone à cadran, deux images visiblement du même journal. — *compris*
+- **2026-09-01 — Ce qui est inventé n'est pas reproductible.** Un détail non demandé sort bien deux fois, mal la troisième. Dès qu'un détail plaît, il faut l'écrire, sinon il n'est pas à moi. **Preuve construite :** la courbe boursière fantôme, dégénérée en gribouillage sur la 3e image, puis commandée explicitement en v2. — *compris, et trouvé par Tom lui-même*
+- **2026-09-01 — Outil livré :** commande `/visuel` (`.claude/commands/visuel.md`) et carnet `context/atelier-images.md`, 7 recettes dont 1 validée par la pratique.
 
 ## En cours
 
-_(rien, la brique 1 démarre à la prochaine séance)_
+Tour d'horizon, **séance 3 sur 6 : « Faire parler »** (agents qui répondent, à l'écrit ou à la voix). Les 8 briques démarrent après le tour.
 
 ## Notes du coach
 
@@ -72,3 +75,6 @@ _(rien, la brique 1 démarre à la prochaine séance)_
 - Tom apprend mieux par l'exemple concret et l'analogie, pas par le vocabulaire. Toujours relier à quelque chose qu'il connaît.
 - **Ne pas le noyer.** Une notion par séance, vérifiée, puis on avance.
 - Point de vigilance : la tentation de repartir sur de la stratégie business dès qu'une brique est finie. Le business revient à la brique 8, pas avant.
+- **2026-09-01 — Séance 2, premier 5 du tour.** Le registre visuel l'a attrapé. Signal à retenir, mais un seul registre sur six est fait avec une note : ne pas conclure avant la fin du tour.
+- **2026-09-01 — Ce qui a marché pédagogiquement :** j'ai d'abord expliqué avec un tableau de six blocs, il n'a pas compris. J'ai tout repris en le faisant générer deux images avant toute théorie, et il a compris en trente secondes. **Chez Tom, l'expérience vient avant l'explication, systématiquement.** Ne plus jamais commencer par la théorie.
+- **2026-09-01 —** Il a repéré seul un détail que je n'avais pas vu (la courbe instable d'une image à l'autre) et en a tiré la bonne conclusion. Il observe bien. Lui laisser trouver plutôt que lui dire.
