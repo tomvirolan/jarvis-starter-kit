@@ -21,6 +21,18 @@ Pas « comprendre l'IA » (trop vague), pas « connaître les LLM » (de la cult
 
 ---
 
+## Avant les briques : le tour d'horizon
+
+**Étape 0, en cours :** `context/tour-horizon-ia.md`.
+
+Les 8 briques ci-dessous sont le bon socle technique, mais elles sont **génériques**. Enchaîner 8 étapes sans savoir ce qui m'attire, c'est le risque de décrocher une deuxième fois, comme en juillet.
+
+Donc : d'abord six séances dans six registres très différents de l'IA (automatiser, créer du visuel, faire parler, les chiffres, fabriquer un outil, voir), une chose construite à chaque fois. Ensuite seulement, **les briques sont réordonnées et leurs exemples réorientés** vers le registre qui m'a attrapé.
+
+Le socle ne change pas. Le chemin pour y arriver, si.
+
+---
+
 ## Niveau global
 
 Débutant. Utilise l'IA au quotidien, sait faire produire des choses par Claude, mais **n'a pas encore construit d'automatisation par lui-même**. Ne sait pas ce qu'il y a sous le capot.
