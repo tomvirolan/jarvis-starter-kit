@@ -60,3 +60,9 @@ yarn-error.log*
 # Couverture de tests
 coverage/
 .nyc_output/
+
+# Audio généré par /podcast (un mp3 par jour, inutile de le versionner)
+podcast/
+*.mp3
+*.m4a
+*.aiff

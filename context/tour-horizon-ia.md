@@ -31,8 +31,8 @@ L'IA est vaste, et je n'en connais que la vitrine : des vidéos YouTube et des c
 |---|----------|-------------------|--------|
 | 1 | **Automatiser** | Faire tourner des choses toutes seules, pendant que je dors | ✅ Fait |
 | 2 | **Créer du visuel** | Générer des images, des sites, du design à la chaîne | ✅ Fait |
-| 3 | **Faire parler** | Des agents qui répondent vraiment, à l'écrit ou à la voix | 🔵 Prochaine |
-| 4 | **Faire parler les chiffres** | Prendre des données brutes et en sortir quelque chose de lisible | À faire |
+| 3 | **Faire parler** | Des agents qui répondent vraiment, à l'écrit ou à la voix | ✅ Fait |
+| 4 | **Faire parler les chiffres** | Prendre des données brutes et en sortir quelque chose de lisible | 🔵 Prochaine |
 | 5 | **Fabriquer un outil** | Une vraie application qui résout un problème que j'ai | À faire |
 | 6 | **Voir** | L'IA qui lit des images, des photos, des documents scannés | À faire |
 
@@ -47,7 +47,7 @@ L'IA est vaste, et je n'en connais que la vitrine : des vidéos YouTube et des c
 |---|----------|----------------------|---------|----------------------|
 | 1 | Automatiser | Le veilleur d'offres d'emploi (lecture Gmail + tri + résumé du matin) | _laissée vide_ | Je ne m'en souvenais plus le lendemain. Note reportée à la fin du tour, quand j'aurai les six séances pour comparer |
 | 2 | Créer du visuel | La commande `/visuel` + le carnet de recettes des en-têtes du Journal IA | **5** | J'ai oublié de manger |
-| 3 | Faire parler | | | |
+| 3 | Faire parler | La commande `/podcast` : mon Journal IA réécrit pour l'oreille et lu par une voix neuronale, une voix différente par journal | **5** | J'ai oublié de manger |
 | 4 | Les chiffres | | | |
 | 5 | Fabriquer un outil | | | |
 | 6 | Voir | | | |

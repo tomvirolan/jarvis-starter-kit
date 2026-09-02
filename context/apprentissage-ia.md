@@ -65,9 +65,13 @@ Ordonné du concret vers l'abstrait. Chaque brique se valide par une constructio
 - **2026-09-01 — Ce qui est inventé n'est pas reproductible.** Un détail non demandé sort bien deux fois, mal la troisième. Dès qu'un détail plaît, il faut l'écrire, sinon il n'est pas à moi. **Preuve construite :** la courbe boursière fantôme, dégénérée en gribouillage sur la 3e image, puis commandée explicitement en v2. — *compris, et trouvé par Tom lui-même*
 - **2026-09-01 — Outil livré :** commande `/visuel` (`.claude/commands/visuel.md`) et carnet `context/atelier-images.md`, 7 recettes dont 1 validée par la pratique.
 
+- **2026-09-02 — Un texte pour l'œil n'est pas un texte pour l'oreille.** Titres, puces et gras sont des repères visuels : l'œil les saute, l'oreille les subit. Un contenu audio se **réécrit**, il ne se lit pas. **Preuve construite :** le même tableau du tour d'horizon lu tel quel (« astérisque astérisque Automatiser, coche Fait ») puis reformulé, entendu à la suite. — *compris*
+- **2026-09-02 — La recette de style se transpose d'un média à l'autre.** Une voix par journal, exactement comme une recette visuelle par journal. **Trouvé par Tom lui-même**, sans que je le suggère : c'est la preuve que la brique du 1er septembre est acquise, pas juste comprise. — *à l'aise*
+- **2026-09-02 — Outil livré :** commande `/podcast` (`.claude/commands/podcast.md`), qui va chercher l'édition Notion, la réécrit en script de 2 minutes et la fait lire par la voix du jour. `edge-tts` installé, 4 voix neuronales retenues.
+
 ## En cours
 
-Tour d'horizon, **séance 3 sur 6 : « Faire parler »** (agents qui répondent, à l'écrit ou à la voix). Les 8 briques démarrent après le tour.
+Tour d'horizon, **séance 4 sur 6 : « Faire parler les chiffres »** (données brutes vers quelque chose de lisible). Les 8 briques démarrent après le tour.
 
 ## Notes du coach
 
@@ -78,3 +82,5 @@ Tour d'horizon, **séance 3 sur 6 : « Faire parler »** (agents qui répondent,
 - **2026-09-01 — Séance 2, premier 5 du tour.** Le registre visuel l'a attrapé. Signal à retenir, mais un seul registre sur six est fait avec une note : ne pas conclure avant la fin du tour.
 - **2026-09-01 — Ce qui a marché pédagogiquement :** j'ai d'abord expliqué avec un tableau de six blocs, il n'a pas compris. J'ai tout repris en le faisant générer deux images avant toute théorie, et il a compris en trente secondes. **Chez Tom, l'expérience vient avant l'explication, systématiquement.** Ne plus jamais commencer par la théorie.
 - **2026-09-01 —** Il a repéré seul un détail que je n'avais pas vu (la courbe instable d'une image à l'autre) et en a tiré la bonne conclusion. Il observe bien. Lui laisser trouver plutôt que lui dire.
+- **2026-09-02 — Deux 5 d'affilée, et une hypothèse à surveiller.** Les registres 2 et 3 ont tous les deux été construits **sur le Journal IA**. Il se peut donc que ce ne soit pas le registre qui l'attrape, mais **le projet lui-même**. Information importante : ne pas conclure « Tom aime le visuel et la voix » avant d'avoir testé un registre sur un autre terrain. Les séances 4, 5 et 6 doivent porter sur autre chose que le journal, sinon le tour ne mesure plus rien.
+- **2026-09-02 — Il refuse le jeu de rôle, il veut construire.** Séance 3 démarrée sur une simulation d'entretien, écartée en trois secondes : « on ne peut pas faire un truc comme tout à l'heure ». Un exercice qui ne laisse pas d'outil derrière lui ne l'intéresse pas. À retenir pour toutes les séances suivantes.
