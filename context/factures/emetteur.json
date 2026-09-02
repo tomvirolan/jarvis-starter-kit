@@ -1,0 +1,10 @@
+{
+  "nom": "TOM VIROLAN",
+  "lignes": [],
+  "siret": "",
+  "iban": "",
+  "bic": "",
+  "_lignes": "Coordonnées affichées sous le nom. Vide pour l'instant, à la demande de Tom.",
+  "_siret": "À remplir dès réception du numéro. Il apparaîtra alors automatiquement sur toutes les factures suivantes.",
+  "_bancaire": "Coordonnees bancaires volontairement vides : elles vivent dans emetteur.local.json, ignore par git. Le generateur le lit automatiquement s'il existe."
+}

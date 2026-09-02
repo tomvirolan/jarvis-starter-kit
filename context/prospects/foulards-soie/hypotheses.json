@@ -1,0 +1,160 @@
+{
+  "_lisez_moi": "Toutes les hypotheses chiffrees du business plan. Modifier ici, puis relancer previsionnel.py. Aucun chiffre ne doit etre ecrit en dur ailleurs. Montants en euros HT sauf mention contraire.",
+  "_statut": "HYPOTHESES DE TRAVAIL - a valider avec la cliente et par devis reels",
+
+  "marque": "[NOM DE MARQUE A CONFIRMER]",
+  "tva": 0.20,
+
+  "produit": {
+    "reference": "Carre 90x90 en twill de soie 14 mm, roulotte, avec un embout en or rose fixe sur une pointe",
+    "prix_vente_ttc": 140.0,
+    "modeles_au_lancement": 4,
+    "_note_prix": "Le prix de vente effectif vient de la variante de pointe retenue (voir pointe_or). Cette valeur ne sert que de repli."
+  },
+
+  "pointe_or": {
+    "_note": "L'element distinctif de la marque : un embout en or rose fixe sur une pointe du carre. Le choix entre or massif et plaque est la decision la plus structurante du projet, bien avant le choix de la soie.",
+    "variante_retenue": "plaque",
+    "variantes": {
+      "or_18k": {
+        "libelle": "Embout en or rose 18 carats massif, 1,5 g",
+        "cout_matiere": 127.5,
+        "cout_faconnage_et_fixation": 25.0,
+        "cout_poinconnage_et_controle": 3.0,
+        "prix_vente_ttc_conseille": 520.0,
+        "_source_cours": "Or 18 carats cote a 81,78 EUR/g le 31 aout 2026 ; fourchette constatee 82 a 90 EUR/g. Hypothese retenue : 85 EUR/g.",
+        "_contraintes": "Poincon de maitre et poincon de titre obligatoires. Ouvrage en metal precieux : declaration, controle, assurance du stock, tracabilite."
+      },
+      "plaque": {
+        "libelle": "Embout laiton plaque or rose, 3 microns",
+        "cout_matiere": 6.0,
+        "cout_faconnage_et_fixation": 3.0,
+        "cout_poinconnage_et_controle": 0.5,
+        "prix_vente_ttc_conseille": 170.0,
+        "_contraintes": "Poincon carre obligatoire dans l'UE depuis 2024. Le mot 'plaque or' exige au minimum 3 microns ; en dessous, l'appellation legale est 'dore a l'or fin'."
+      }
+    }
+  },
+
+  "filieres": {
+    "europe": {
+      "libelle": "Fabrication europeenne (Lyon ou Come), petite serie",
+      "cout_fabrication_unitaire": 45.0,
+      "moq_par_motif": 30,
+      "delai_semaines": 10,
+      "commentaire": "Fourchette professionnelle 40-80 EUR. A REMPLACER par un devis reel."
+    },
+    "chine": {
+      "libelle": "Fabrication Hangzhou, impression numerique",
+      "cout_fabrication_unitaire": 11.0,
+      "moq_par_motif": 30,
+      "delai_semaines": 6,
+      "commentaire": "Source : 8-12 USD constate. Hors droits de douane et transport."
+    }
+  },
+  "filiere_retenue": "europe",
+
+  "cout_variable_unitaire": {
+    "packaging": 6.0,
+    "expedition": 5.0,
+    "frais_paiement": 3.5,
+    "transport_import_par_piece": 2.0,
+    "retours_et_casse": 1.5
+  },
+
+  "volumes_pieces": {
+    "prudent":   { "an1": 180, "an2": 340, "an3": 520 },
+    "realiste":  { "an1": 350, "an2": 750, "an3": 1300 },
+    "optimiste": { "an1": 600, "an2": 1450, "an3": 2800 }
+  },
+
+  "charges_fixes_annuelles": {
+    "_note": "Charges reellement fixes : elles tombent quel que soit le volume vendu. Le budget d'acquisition, lui, est indexe sur le chiffre d'affaires (voir budget_acquisition_part_du_ca) : on ne depense pas 14 000 EUR de publicite une annee ou l'on vend peu.",
+    "an1": {
+      "Plateforme e-commerce et outils": 640,
+      "Comptabilite": 900,
+      "Assurance RC professionnelle": 250,
+      "Contenu et shooting photo": 2500,
+      "Deplacements": 600,
+      "Divers et imprevus": 500
+    },
+    "an2": {
+      "Plateforme e-commerce et outils": 700,
+      "Comptabilite": 1100,
+      "Assurance RC professionnelle": 250,
+      "Contenu et shooting photo": 3500,
+      "Deplacements": 1200,
+      "Divers et imprevus": 800
+    },
+    "an3": {
+      "Plateforme e-commerce et outils": 800,
+      "Comptabilite": 1400,
+      "Assurance RC professionnelle": 300,
+      "Contenu et shooting photo": 5000,
+      "Deplacements": 2000,
+      "Divers et imprevus": 1200
+    }
+  },
+
+  "budget_acquisition_part_du_ca": {
+    "_note": "Publicite, micro-influence, marches et pop-up. Exprime en part du CA HT : le budget suit les ventes au lieu de les precede. Monte progressivement a mesure que la marque peut se permettre d'acheter de l'audience.",
+    "an1": 0.10,
+    "an2": 0.14,
+    "an3": 0.18
+  },
+
+  "remuneration_dirigeante": {
+    "_note": "Montant net annuel que la porteuse se verse, par scenario. Une creatrice se paie sur ce qui reste : si les ventes ne suivent pas, elle ne se verse rien. A CONFIRMER selon son besoin personnel et son statut.",
+    "prudent":   { "an1": 0, "an2": 0,     "an3": 3000 },
+    "realiste":  { "an1": 0, "an2": 6000,  "an3": 15000 },
+    "optimiste": { "an1": 0, "an2": 12000, "an3": 28000 },
+    "taux_charges_sociales": 0.45,
+    "_note_charges": "Ordre de grandeur TNS. Nul si micro-entreprise (cotisations calculees sur le CA)."
+  },
+
+  "investissement_initial": {
+    "Depot de marque INPI (2 classes)": 230,
+    "Recherche de similarites INPI": 50,
+    "Creation des motifs et identite visuelle": 1500,
+    "Prototypes et echantillons": 400,
+    "Shooting photo de lancement": 1200,
+    "Creation du site e-commerce": 800,
+    "Premier lot de packaging": 600,
+    "Frais de creation de la societe": 250
+  },
+  "stock_initial_pieces": 120,
+  "tresorerie_de_securite": 2000,
+
+  "test_petite_echelle": {
+    "_note": "L'etape 0, avant tout engagement serieux. Un seul motif, une petite serie, vendue a l'entourage et sur un marche. Objectif : savoir si quelqu'un achete, pour une fraction du budget complet. Les MOQ constates (20 a 50 pieces par motif) rendent ce test possible.",
+    "pieces": 25,
+    "filiere": "europe",
+    "prix_vente_ttc": 140.0,
+    "postes_annexes": {
+      "Echantillons et mise au point du motif": 150,
+      "Packaging simple (pochette et carte)": 100,
+      "Deux jours de stand sur un marche": 120,
+      "Etiquettes et impressions": 80
+    },
+    "duree_mois": 3
+  },
+
+  "financement": {
+    "apport_personnel": 6000,
+    "pret_bancaire": 8000,
+    "pret_honneur_ou_subvention": 5000,
+    "_note": "A CONFIRMER entierement avec la cliente. Le total doit couvrir le besoin calcule."
+  },
+  "pret": {
+    "taux_annuel": 0.045,
+    "duree_annees": 5
+  },
+
+  "saisonnalite_an1": {
+    "_note": "Repartition des ventes de l'annee 1, mois par mois. Le foulard est un produit cadeau : novembre et decembre concentrent les ventes. M1 a M3 = mise en place, pas de vente.",
+    "poids": [0.0, 0.0, 0.0, 0.04, 0.05, 0.05, 0.04, 0.04, 0.08, 0.10, 0.28, 0.32]
+  },
+  "delai_paiement_fournisseur_mois": 0,
+  "reassort_mois": [8],
+  "reassort_part_du_stock_initial": 1.0
+}

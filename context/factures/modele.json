@@ -1,0 +1,12 @@
+{
+  "numero": "2026-002",
+  "emission": "JJ mois AAAA",
+  "periode": "Du X au Y mois AAAA",
+  "nature": "Manutention de conteneurs",
+  "echeance": "À réception",
+  "client": ["RAISON SOCIALE", "Adresse", "Code postal et ville"],
+  "lignes": [
+    ["JJ/MM/AAAA", "SITE", "XXXU 000000 0", "40 pieds", 1, 70.00],
+    ["JJ/MM/AAAA", "SITE", "XXXU 000000 0", "20 pieds", 1, 50.00]
+  ]
+}

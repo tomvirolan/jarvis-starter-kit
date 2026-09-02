@@ -1,0 +1,13 @@
+{
+  "numero": "2026-001",
+  "emission": "1er septembre 2026",
+  "periode": "Du 4 au 27 août 2026",
+  "nature": "Manutention de conteneurs",
+  "echeance": "À réception",
+  "client": ["EURL GRN SERVICE"],
+  "lignes": [
+    ["04/08/2026", "IMPEC", "TGBU 656373 2", "40 pieds", 1, 70.00],
+    ["26/08/2026", "IMPEC", "CMAU 988430 4", "40 pieds", 1, 70.00],
+    ["27/08/2026", "SOMAF", "ECMU 294697 2", "20 pieds", 1, 50.00]
+  ]
+}

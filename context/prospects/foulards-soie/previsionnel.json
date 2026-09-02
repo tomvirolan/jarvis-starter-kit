@@ -1,0 +1,566 @@
+{
+  "marque": "[NOM DE MARQUE A CONFIRMER]",
+  "filiere_retenue": "europe",
+  "marges": {
+    "europe": {
+      "filiere": "Fabrication europeenne (Lyon ou Come), petite serie",
+      "pointe": "Embout laiton plaque or rose, 3 microns",
+      "variante_pointe": "plaque",
+      "prix_vente_ttc": 170.0,
+      "prix_vente_ht": 141.66666666666669,
+      "details_couts": {
+        "packaging": 6.0,
+        "expedition": 5.0,
+        "frais_paiement": 3.5,
+        "transport_import_par_piece": 2.0,
+        "retours_et_casse": 1.5,
+        "fabrication": 45.0,
+        "pointe en or": 9.5
+      },
+      "cout_variable_total": 72.5,
+      "marge_brute": 69.16666666666669,
+      "taux_marge": 0.4882352941176471
+    },
+    "chine": {
+      "filiere": "Fabrication Hangzhou, impression numerique",
+      "pointe": "Embout laiton plaque or rose, 3 microns",
+      "variante_pointe": "plaque",
+      "prix_vente_ttc": 170.0,
+      "prix_vente_ht": 141.66666666666669,
+      "details_couts": {
+        "packaging": 6.0,
+        "expedition": 5.0,
+        "frais_paiement": 3.5,
+        "transport_import_par_piece": 2.0,
+        "retours_et_casse": 1.5,
+        "fabrication": 11.0,
+        "pointe en or": 9.5
+      },
+      "cout_variable_total": 38.5,
+      "marge_brute": 103.16666666666669,
+      "taux_marge": 0.7282352941176471
+    }
+  },
+  "comptes_resultat": {
+    "prudent": [
+      {
+        "annee": "an1",
+        "pieces": 180,
+        "chiffre_affaires_ht": 25500.000000000004,
+        "cout_variable": 13050.0,
+        "marge_brute": 12450.000000000004,
+        "charges_fixes": 5390,
+        "budget_acquisition": 2550.0000000000005,
+        "remuneration_chargee": 0.0,
+        "interets_emprunt": 546.6999348107098,
+        "resultat": 3963.300065189294,
+        "taux_marge_nette": 0.15542353196820757
+      },
+      {
+        "annee": "an2",
+        "pieces": 340,
+        "chiffre_affaires_ht": 48166.66666666667,
+        "cout_variable": 24650.0,
+        "marge_brute": 23516.66666666667,
+        "charges_fixes": 7550,
+        "budget_acquisition": 6743.333333333335,
+        "remuneration_chargee": 0.0,
+        "interets_emprunt": 364.4666232071399,
+        "resultat": 8858.866710126196,
+        "taux_marge_nette": 0.18392110816870993
+      },
+      {
+        "annee": "an3",
+        "pieces": 520,
+        "chiffre_affaires_ht": 73666.66666666667,
+        "cout_variable": 37700.0,
+        "marge_brute": 35966.66666666667,
+        "charges_fixes": 10700,
+        "budget_acquisition": 13260.0,
+        "remuneration_chargee": 4350.0,
+        "interets_emprunt": 364.4666232071399,
+        "resultat": 7292.200043459532,
+        "taux_marge_nette": 0.0989891408614416
+      }
+    ],
+    "realiste": [
+      {
+        "annee": "an1",
+        "pieces": 350,
+        "chiffre_affaires_ht": 49583.33333333334,
+        "cout_variable": 25375.0,
+        "marge_brute": 24208.333333333343,
+        "charges_fixes": 5390,
+        "budget_acquisition": 4958.333333333335,
+        "remuneration_chargee": 0.0,
+        "interets_emprunt": 546.6999348107098,
+        "resultat": 13313.300065189298,
+        "taux_marge_nette": 0.2685035307265068
+      },
+      {
+        "annee": "an2",
+        "pieces": 750,
+        "chiffre_affaires_ht": 106250.00000000001,
+        "cout_variable": 54375.0,
+        "marge_brute": 51875.000000000015,
+        "charges_fixes": 7550,
+        "budget_acquisition": 14875.000000000004,
+        "remuneration_chargee": 8700.0,
+        "interets_emprunt": 364.4666232071399,
+        "resultat": 20385.53337679287,
+        "taux_marge_nette": 0.19186384354628583
+      },
+      {
+        "annee": "an3",
+        "pieces": 1300,
+        "chiffre_affaires_ht": 184166.6666666667,
+        "cout_variable": 94250.0,
+        "marge_brute": 89916.66666666669,
+        "charges_fixes": 10700,
+        "budget_acquisition": 33150.0,
+        "remuneration_chargee": 21750.0,
+        "interets_emprunt": 364.4666232071399,
+        "resultat": 23952.200043459547,
+        "taux_marge_nette": 0.13005719480611516
+      }
+    ],
+    "optimiste": [
+      {
+        "annee": "an1",
+        "pieces": 600,
+        "chiffre_affaires_ht": 85000.00000000001,
+        "cout_variable": 43500.0,
+        "marge_brute": 41500.000000000015,
+        "charges_fixes": 5390,
+        "budget_acquisition": 8500.000000000002,
+        "remuneration_chargee": 0.0,
+        "interets_emprunt": 546.6999348107098,
+        "resultat": 27063.300065189305,
+        "taux_marge_nette": 0.3183917654728153
+      },
+      {
+        "annee": "an2",
+        "pieces": 1450,
+        "chiffre_affaires_ht": 205416.6666666667,
+        "cout_variable": 105125.0,
+        "marge_brute": 100291.66666666669,
+        "charges_fixes": 7550,
+        "budget_acquisition": 28758.33333333334,
+        "remuneration_chargee": 17400.0,
+        "interets_emprunt": 364.4666232071399,
+        "resultat": 46218.8667101262,
+        "taux_marge_nette": 0.22500056816288616
+      },
+      {
+        "annee": "an3",
+        "pieces": 2800,
+        "chiffre_affaires_ht": 396666.66666666674,
+        "cout_variable": 203000.0,
+        "marge_brute": 193666.66666666674,
+        "charges_fixes": 10700,
+        "budget_acquisition": 71400.00000000001,
+        "remuneration_chargee": 40600.0,
+        "interets_emprunt": 364.4666232071399,
+        "resultat": 70602.20004345958,
+        "taux_marge_nette": 0.17798873960536027
+      }
+    ]
+  },
+  "seuils": {
+    "an1": {
+      "charges_a_couvrir": 5936.69993481071,
+      "marge_par_piece": 55.000000000000014,
+      "pieces": 107.93999881474015,
+      "pieces_arrondi": 108,
+      "ca_ht": 15300.000000000002,
+      "pieces_par_mois": 9.0
+    },
+    "an2": {
+      "charges_a_couvrir": 16796.69993481071,
+      "marge_par_piece": 49.33333333333334,
+      "pieces": 340.47364732724407,
+      "pieces_arrondi": 341,
+      "ca_ht": 48308.33333333334,
+      "pieces_par_mois": 28.416666666666668
+    },
+    "an3": {
+      "charges_a_couvrir": 32996.69993481071,
+      "marge_par_piece": 43.666666666666686,
+      "pieces": 755.6496168277259,
+      "pieces_arrondi": 756,
+      "ca_ht": 107100.00000000001,
+      "pieces_par_mois": 63.0
+    }
+  },
+  "plan_financement": {
+    "besoins": {
+      "Depot de marque INPI (2 classes)": 230,
+      "Recherche de similarites INPI": 50,
+      "Creation des motifs et identite visuelle": 1500,
+      "Prototypes et echantillons": 400,
+      "Shooting photo de lancement": 1200,
+      "Creation du site e-commerce": 800,
+      "Premier lot de packaging": 600,
+      "Frais de creation de la societe": 250,
+      "Premier stock (120 pieces)": 6540.0,
+      "Tresorerie de securite": 2000
+    },
+    "total_besoins": 13570.0,
+    "ressources": {
+      "Apport personnel": 6000,
+      "Pret bancaire": 8000,
+      "Pret d'honneur ou subvention": 5000
+    },
+    "total_ressources": 19000,
+    "ecart": 5430.0
+  },
+  "tresoreries": {
+    "prudent": {
+      "mois": [
+        {
+          "mois": 1,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 12171.027759669641,
+          "flux": -12171.027759669641,
+          "solde": 6828.9722403303585
+        },
+        {
+          "mois": 2,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 601.0277596696417,
+          "flux": -601.0277596696417,
+          "solde": 6227.944480660717
+        },
+        {
+          "mois": 3,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 601.0277596696417,
+          "flux": -601.0277596696417,
+          "solde": 5626.916720991076
+        },
+        {
+          "mois": 4,
+          "pieces": 7.2,
+          "encaissements": 1008.0,
+          "decaissements": 820.6277596696416,
+          "flux": 187.3722403303584,
+          "solde": 5814.288961321434
+        },
+        {
+          "mois": 5,
+          "pieces": 9.0,
+          "encaissements": 1260.0,
+          "decaissements": 875.5277596696415,
+          "flux": 384.47224033035855,
+          "solde": 6198.761201651792
+        },
+        {
+          "mois": 6,
+          "pieces": 9.0,
+          "encaissements": 1260.0,
+          "decaissements": 875.5277596696415,
+          "flux": 384.47224033035855,
+          "solde": 6583.233441982151
+        },
+        {
+          "mois": 7,
+          "pieces": 7.2,
+          "encaissements": 1008.0,
+          "decaissements": 820.6277596696416,
+          "flux": 187.3722403303584,
+          "solde": 6770.605682312509
+        },
+        {
+          "mois": 8,
+          "pieces": 7.2,
+          "encaissements": 1008.0,
+          "decaissements": 7360.627759669642,
+          "flux": -6352.627759669642,
+          "solde": 417.97792264286727
+        },
+        {
+          "mois": 9,
+          "pieces": 14.4,
+          "encaissements": 2016.0,
+          "decaissements": 1040.2277596696415,
+          "flux": 975.7722403303585,
+          "solde": 1393.7501629732258
+        },
+        {
+          "mois": 10,
+          "pieces": 18.0,
+          "encaissements": 2520.0,
+          "decaissements": 1150.0277596696415,
+          "flux": 1369.9722403303585,
+          "solde": 2763.7224033035845
+        },
+        {
+          "mois": 11,
+          "pieces": 50.400000000000006,
+          "encaissements": 7056.000000000001,
+          "decaissements": 2138.2277596696413,
+          "flux": 4917.77224033036,
+          "solde": 7681.494643633944
+        },
+        {
+          "mois": 12,
+          "pieces": 57.6,
+          "encaissements": 8064.0,
+          "decaissements": 2357.8277596696407,
+          "flux": 5706.172240330359,
+          "solde": 13387.666883964303
+        }
+      ],
+      "solde_min": 417.97792264286727,
+      "mois_solde_min": 8,
+      "solde_fin": 13387.666883964303
+    },
+    "realiste": {
+      "mois": [
+        {
+          "mois": 1,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 12171.027759669641,
+          "flux": -12171.027759669641,
+          "solde": 6828.9722403303585
+        },
+        {
+          "mois": 2,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 601.0277596696417,
+          "flux": -601.0277596696417,
+          "solde": 6227.944480660717
+        },
+        {
+          "mois": 3,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 601.0277596696417,
+          "flux": -601.0277596696417,
+          "solde": 5626.916720991076
+        },
+        {
+          "mois": 4,
+          "pieces": 14.0,
+          "encaissements": 1960.0,
+          "decaissements": 1028.0277596696415,
+          "flux": 931.9722403303585,
+          "solde": 6558.888961321434
+        },
+        {
+          "mois": 5,
+          "pieces": 17.5,
+          "encaissements": 2450.0,
+          "decaissements": 1134.7777596696415,
+          "flux": 1315.2222403303585,
+          "solde": 7874.111201651793
+        },
+        {
+          "mois": 6,
+          "pieces": 17.5,
+          "encaissements": 2450.0,
+          "decaissements": 1134.7777596696415,
+          "flux": 1315.2222403303585,
+          "solde": 9189.333441982151
+        },
+        {
+          "mois": 7,
+          "pieces": 14.0,
+          "encaissements": 1960.0,
+          "decaissements": 1028.0277596696415,
+          "flux": 931.9722403303585,
+          "solde": 10121.30568231251
+        },
+        {
+          "mois": 8,
+          "pieces": 14.0,
+          "encaissements": 1960.0,
+          "decaissements": 7568.0277596696415,
+          "flux": -5608.0277596696415,
+          "solde": 4513.277922642868
+        },
+        {
+          "mois": 9,
+          "pieces": 28.0,
+          "encaissements": 3920.0,
+          "decaissements": 1455.0277596696412,
+          "flux": 2464.9722403303585,
+          "solde": 6978.250162973227
+        },
+        {
+          "mois": 10,
+          "pieces": 35.0,
+          "encaissements": 4900.0,
+          "decaissements": 1668.5277596696412,
+          "flux": 3231.4722403303585,
+          "solde": 10209.722403303585
+        },
+        {
+          "mois": 11,
+          "pieces": 98.00000000000001,
+          "encaissements": 13720.000000000002,
+          "decaissements": 3590.0277596696405,
+          "flux": 10129.97224033036,
+          "solde": 20339.694643633946
+        },
+        {
+          "mois": 12,
+          "pieces": 112.0,
+          "encaissements": 15680.0,
+          "decaissements": 4017.0277596696396,
+          "flux": 11662.97224033036,
+          "solde": 32002.666883964306
+        }
+      ],
+      "solde_min": 4513.277922642868,
+      "mois_solde_min": 8,
+      "solde_fin": 32002.666883964306
+    },
+    "optimiste": {
+      "mois": [
+        {
+          "mois": 1,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 12171.027759669641,
+          "flux": -12171.027759669641,
+          "solde": 6828.9722403303585
+        },
+        {
+          "mois": 2,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 601.0277596696417,
+          "flux": -601.0277596696417,
+          "solde": 6227.944480660717
+        },
+        {
+          "mois": 3,
+          "pieces": 0.0,
+          "encaissements": 0.0,
+          "decaissements": 601.0277596696417,
+          "flux": -601.0277596696417,
+          "solde": 5626.916720991076
+        },
+        {
+          "mois": 4,
+          "pieces": 24.0,
+          "encaissements": 3360.0,
+          "decaissements": 1333.0277596696412,
+          "flux": 2026.9722403303588,
+          "solde": 7653.888961321434
+        },
+        {
+          "mois": 5,
+          "pieces": 30.0,
+          "encaissements": 4200.0,
+          "decaissements": 1516.0277596696415,
+          "flux": 2683.9722403303585,
+          "solde": 10337.861201651793
+        },
+        {
+          "mois": 6,
+          "pieces": 30.0,
+          "encaissements": 4200.0,
+          "decaissements": 1516.0277596696415,
+          "flux": 2683.9722403303585,
+          "solde": 13021.833441982151
+        },
+        {
+          "mois": 7,
+          "pieces": 24.0,
+          "encaissements": 3360.0,
+          "decaissements": 1333.0277596696412,
+          "flux": 2026.9722403303588,
+          "solde": 15048.80568231251
+        },
+        {
+          "mois": 8,
+          "pieces": 24.0,
+          "encaissements": 3360.0,
+          "decaissements": 7873.0277596696415,
+          "flux": -4513.0277596696415,
+          "solde": 10535.777922642868
+        },
+        {
+          "mois": 9,
+          "pieces": 48.0,
+          "encaissements": 6720.0,
+          "decaissements": 2065.027759669641,
+          "flux": 4654.9722403303585,
+          "solde": 15190.750162973227
+        },
+        {
+          "mois": 10,
+          "pieces": 60.0,
+          "encaissements": 8400.0,
+          "decaissements": 2431.0277596696405,
+          "flux": 5968.972240330359,
+          "solde": 21159.722403303585
+        },
+        {
+          "mois": 11,
+          "pieces": 168.00000000000003,
+          "encaissements": 23520.000000000004,
+          "decaissements": 5725.02775966964,
+          "flux": 17794.972240330364,
+          "solde": 38954.69464363395
+        },
+        {
+          "mois": 12,
+          "pieces": 192.0,
+          "encaissements": 26880.0,
+          "decaissements": 6457.027759669638,
+          "flux": 20422.97224033036,
+          "solde": 59377.66688396431
+        }
+      ],
+      "solde_min": 5626.916720991076,
+      "mois_solde_min": 3,
+      "solde_fin": 59377.66688396431
+    }
+  },
+  "pointes": {
+    "or_18k": {
+      "libelle": "Embout en or rose 18 carats massif, 1,5 g",
+      "cout": 155.5,
+      "prix_vente_ttc": 520.0,
+      "marge_brute": 214.83333333333337,
+      "taux_marge": 0.4957692307692308,
+      "stock_immobilise": 24060.0
+    },
+    "plaque": {
+      "libelle": "Embout laiton plaque or rose, 3 microns",
+      "cout": 9.5,
+      "prix_vente_ttc": 170.0,
+      "marge_brute": 69.16666666666669,
+      "taux_marge": 0.4882352941176471,
+      "stock_immobilise": 6540.0
+    }
+  },
+  "test": {
+    "pieces": 25,
+    "filiere": "Fabrication europeenne (Lyon ou Come), petite serie",
+    "couts": {
+      "Soie (25 pieces a 45 EUR)": 1125.0,
+      "Embouts en or (25 a 10 EUR)": 237.5,
+      "Echantillons et mise au point du motif": 150,
+      "Packaging simple (pochette et carte)": 100,
+      "Deux jours de stand sur un marche": 120,
+      "Etiquettes et impressions": 80
+    },
+    "cout_total": 1812.5,
+    "prix_vente_ttc": 170.0,
+    "recette_si_tout_vendu": 4250.0,
+    "resultat_si_tout_vendu": 2437.5,
+    "pieces_pour_rentrer_dans_ses_frais": 11,
+    "part_du_budget_complet": 0.13356669123065587,
+    "duree_mois": 3
+  },
+  "annuite_pret": 1822.3331160356993
+}

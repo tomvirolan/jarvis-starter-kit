@@ -66,3 +66,10 @@ podcast/
 *.mp3
 *.m4a
 *.aiff
+
+# Coordonnées bancaires et surcharges locales — JAMAIS sur Git
+*.local.json
+
+# Factures générées : elles contiennent l'IBAN en clair
+context/factures/Facture-*.pdf
+context/factures/Facture-*.png
