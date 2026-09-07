@@ -1,0 +1,354 @@
+{
+  "_source": "Calcule par previsionnel.py a partir de hypotheses.json. Ne pas editer a la main.",
+  "marges_unitaires": {
+    "tshirt": {
+      "libelle": "T-shirt coton lourd 240 g/m², signe brodé poitrine 25 mm",
+      "moq": 100,
+      "prix_vente_ttc": 65.0,
+      "prix_vente_ht": 54.16666666666667,
+      "details_couts": {
+        "blanc": 13.0,
+        "broderie signe": 3.0,
+        "etiquette tissee": 1.2,
+        "packaging": 2.5,
+        "expedition": 5.0,
+        "frais paiement": 2.0
+      },
+      "cout_variable_total": 26.7,
+      "marge_brute": 27.466666666666672,
+      "taux_marge": 0.5070769230769231
+    },
+    "sacoche": {
+      "libelle": "Sacoche bandoulière en toile enduite, signe brodé",
+      "moq": 50,
+      "prix_vente_ttc": 95.0,
+      "prix_vente_ht": 79.16666666666667,
+      "details_couts": {
+        "blanc": 24.0,
+        "broderie signe": 3.5,
+        "etiquette tissee": 1.2,
+        "packaging": 3.0,
+        "expedition": 5.0,
+        "frais paiement": 2.0
+      },
+      "cout_variable_total": 38.7,
+      "marge_brute": 40.46666666666667,
+      "taux_marge": 0.5111578947368421
+    },
+    "sweat": {
+      "libelle": "Sweat molleton 400 g/m², signe poitrine et grande broderie dos",
+      "moq": 100,
+      "prix_vente_ttc": 120.0,
+      "prix_vente_ht": 100.0,
+      "details_couts": {
+        "blanc": 26.0,
+        "broderie signe": 3.0,
+        "etiquette tissee": 1.2,
+        "packaging": 3.5,
+        "broderie dos": 9.0,
+        "expedition": 5.0,
+        "frais paiement": 2.0
+      },
+      "cout_variable_total": 49.7,
+      "marge_brute": 50.3,
+      "taux_marge": 0.503
+    }
+  },
+  "lancement": {
+    "frais_de_lancement": {
+      "numerisation broderie signe": 50.0,
+      "numerisation broderie dos": 50.0,
+      "prototypes et echantillons": 450.0,
+      "etiquettes tissees premiere commande": 180.0,
+      "shooting photo": 600.0,
+      "site boutique en ligne": 350.0,
+      "depot marque inpi": 250.0
+    },
+    "total_frais_de_lancement": 1930.0,
+    "marchandise": {
+      "tshirt": {
+        "quantite": 100,
+        "cout_unitaire_production": 19.7,
+        "total": 1970.0
+      },
+      "sacoche": {
+        "quantite": 50,
+        "cout_unitaire_production": 31.7,
+        "total": 1585.0
+      }
+    },
+    "total_marchandise": 3555.0,
+    "total": 5485.0
+  },
+  "seuils": {
+    "an1": {
+      "marge_nette_par_piece": 22.968133333333338,
+      "prix_moyen_ht": 59.91666666666667,
+      "charges_fixes": 1530.0,
+      "pieces": 66.6140333563604
+    },
+    "an2": {
+      "marge_nette_par_piece": 24.093300000000006,
+      "prix_moyen_ht": 66.79166666666667,
+      "charges_fixes": 2420.0,
+      "pieces": 100.44286170844174
+    },
+    "an3": {
+      "marge_nette_par_piece": 24.093300000000006,
+      "prix_moyen_ht": 66.79166666666667,
+      "charges_fixes": 6920.0,
+      "pieces": 287.2167781084367
+    }
+  },
+  "scenarios": {
+    "prudent": {
+      "an1": {
+        "pieces_vendues": 90,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 69,
+            "ca_ht": 3737.5000000000005,
+            "marge_brute": 1895.2000000000003
+          },
+          "sacoche": {
+            "pieces": 21,
+            "ca_ht": 1662.5,
+            "marge_brute": 849.8000000000001
+          },
+          "sweat": {
+            "pieces": 0,
+            "ca_ht": 0.0,
+            "marge_brute": 0.0
+          }
+        },
+        "ca_ht": 5400.0,
+        "ca_ttc": 6480.0,
+        "marge_brute": 2745.0000000000005,
+        "perte_invendus": 242.99999999999997,
+        "budget_acquisition": 432.0,
+        "charges_fixes": 1530.0,
+        "resultat": 540.0000000000005
+      },
+      "an2": {
+        "pieces_vendues": 190,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 118,
+            "ca_ht": 6391.666666666667,
+            "marge_brute": 3241.0666666666675
+          },
+          "sacoche": {
+            "pieces": 44,
+            "ca_ht": 3483.3333333333335,
+            "marge_brute": 1780.5333333333333
+          },
+          "sweat": {
+            "pieces": 28,
+            "ca_ht": 2800.0,
+            "marge_brute": 1408.3999999999999
+          }
+        },
+        "ca_ht": 12675.0,
+        "ca_ttc": 15210.0,
+        "marge_brute": 6430.0,
+        "perte_invendus": 589.8000000000001,
+        "budget_acquisition": 1267.5,
+        "charges_fixes": 1820.0,
+        "resultat": 2752.7
+      },
+      "an3": {
+        "pieces_vendues": 330,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 205,
+            "ca_ht": 11104.166666666668,
+            "marge_brute": 5630.666666666668
+          },
+          "sacoche": {
+            "pieces": 76,
+            "ca_ht": 6016.666666666667,
+            "marge_brute": 3075.4666666666667
+          },
+          "sweat": {
+            "pieces": 50,
+            "ca_ht": 5000.0,
+            "marge_brute": 2515.0
+          }
+        },
+        "ca_ht": 22120.833333333336,
+        "ca_ttc": 26545.000000000004,
+        "marge_brute": 11221.133333333335,
+        "perte_invendus": 1029.9240000000002,
+        "budget_acquisition": 2212.0833333333335,
+        "charges_fixes": 3920.0,
+        "resultat": 4059.126
+      }
+    },
+    "realiste": {
+      "an1": {
+        "pieces_vendues": 140,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 108,
+            "ca_ht": 5850.000000000001,
+            "marge_brute": 2966.4000000000005
+          },
+          "sacoche": {
+            "pieces": 32,
+            "ca_ht": 2533.3333333333335,
+            "marge_brute": 1294.9333333333334
+          },
+          "sweat": {
+            "pieces": 0,
+            "ca_ht": 0.0,
+            "marge_brute": 0.0
+          }
+        },
+        "ca_ht": 8383.333333333334,
+        "ca_ttc": 10060.0,
+        "marge_brute": 4261.333333333334,
+        "perte_invendus": 377.04,
+        "budget_acquisition": 670.6666666666667,
+        "charges_fixes": 1530.0,
+        "resultat": 1683.626666666667
+      },
+      "an2": {
+        "pieces_vendues": 320,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 198,
+            "ca_ht": 10725.000000000002,
+            "marge_brute": 5438.4000000000015
+          },
+          "sacoche": {
+            "pieces": 74,
+            "ca_ht": 5858.333333333334,
+            "marge_brute": 2994.5333333333333
+          },
+          "sweat": {
+            "pieces": 48,
+            "ca_ht": 4800.0,
+            "marge_brute": 2414.3999999999996
+          }
+        },
+        "ca_ht": 21383.333333333336,
+        "ca_ttc": 25660.000000000004,
+        "marge_brute": 10847.333333333334,
+        "perte_invendus": 995.52,
+        "budget_acquisition": 2138.3333333333335,
+        "charges_fixes": 2420.0,
+        "resultat": 5293.48
+      },
+      "an3": {
+        "pieces_vendues": 620,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 384,
+            "ca_ht": 20800.0,
+            "marge_brute": 10547.200000000003
+          },
+          "sacoche": {
+            "pieces": 143,
+            "ca_ht": 11320.833333333334,
+            "marge_brute": 5786.733333333334
+          },
+          "sweat": {
+            "pieces": 93,
+            "ca_ht": 9300.0,
+            "marge_brute": 4677.9
+          }
+        },
+        "ca_ht": 41420.833333333336,
+        "ca_ttc": 49705.0,
+        "marge_brute": 21011.833333333336,
+        "perte_invendus": 1928.2799999999995,
+        "budget_acquisition": 4142.083333333334,
+        "charges_fixes": 6920.0,
+        "resultat": 8021.470000000003
+      }
+    },
+    "optimiste": {
+      "an1": {
+        "pieces_vendues": 200,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 154,
+            "ca_ht": 8341.666666666668,
+            "marge_brute": 4229.866666666668
+          },
+          "sacoche": {
+            "pieces": 46,
+            "ca_ht": 3641.666666666667,
+            "marge_brute": 1861.4666666666667
+          },
+          "sweat": {
+            "pieces": 0,
+            "ca_ht": 0.0,
+            "marge_brute": 0.0
+          }
+        },
+        "ca_ht": 11983.333333333336,
+        "ca_ttc": 14380.000000000002,
+        "marge_brute": 6091.333333333334,
+        "perte_invendus": 539.04,
+        "budget_acquisition": 958.6666666666669,
+        "charges_fixes": 1530.0,
+        "resultat": 3063.626666666667
+      },
+      "an2": {
+        "pieces_vendues": 520,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 322,
+            "ca_ht": 17441.666666666668,
+            "marge_brute": 8844.266666666668
+          },
+          "sacoche": {
+            "pieces": 120,
+            "ca_ht": 9500.0,
+            "marge_brute": 4856.0
+          },
+          "sweat": {
+            "pieces": 78,
+            "ca_ht": 7800.0,
+            "marge_brute": 3923.3999999999996
+          }
+        },
+        "ca_ht": 34741.66666666667,
+        "ca_ttc": 41690.00000000001,
+        "marge_brute": 17623.666666666668,
+        "perte_invendus": 1617.36,
+        "budget_acquisition": 3474.1666666666674,
+        "charges_fixes": 2420.0,
+        "resultat": 10112.14
+      },
+      "an3": {
+        "pieces_vendues": 1050,
+        "detail_par_produit": {
+          "tshirt": {
+            "pieces": 651,
+            "ca_ht": 35262.5,
+            "marge_brute": 17880.800000000003
+          },
+          "sacoche": {
+            "pieces": 242,
+            "ca_ht": 19158.333333333336,
+            "marge_brute": 9792.933333333334
+          },
+          "sweat": {
+            "pieces": 158,
+            "ca_ht": 15800.0,
+            "marge_brute": 7947.4
+          }
+        },
+        "ca_ht": 70220.83333333334,
+        "ca_ttc": 84265.00000000001,
+        "marge_brute": 35621.13333333334,
+        "perte_invendus": 3269.124,
+        "budget_acquisition": 7022.083333333335,
+        "charges_fixes": 6920.0,
+        "resultat": 18409.926000000003
+      }
+    }
+  }
+}

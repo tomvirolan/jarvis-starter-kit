@@ -1,0 +1,228 @@
+{
+  "_source": "Calcule par previsionnel.py a partir de hypotheses.json. Ne pas editer a la main.",
+  "gramme": {
+    "valeur_theorique_18k": 92.67,
+    "prix_achat_particulier": 72.2826,
+    "prix_revente_moyen": 93.819108,
+    "marge_moyenne": 20.452269,
+    "delai_moyen_encaissement_jours": 13.349999999999998
+  },
+  "canaux": {
+    "affineur": {
+      "libelle": "Fonte, revente à l'affineur",
+      "part": 0.75,
+      "prix_revente_g": 88.9632,
+      "perte_affinage_g": 1.4456520000000002,
+      "marge_g": 15.234947999999997,
+      "taux_marge": 0.17124999999999996,
+      "delai_paiement_jours": 5
+    },
+    "bijoutier": {
+      "libelle": "Revente en l'état à un bijoutier confrère",
+      "part": 0.18,
+      "prix_revente_g": 100.0836,
+      "perte_affinage_g": 0.0,
+      "marge_g": 27.801000000000002,
+      "taux_marge": 0.2777777777777778,
+      "delai_paiement_jours": 30
+    },
+    "particulier": {
+      "libelle": "Revente directe au particulier, bijou d'occasion",
+      "part": 0.07,
+      "prix_revente_g": 129.738,
+      "perte_affinage_g": 0.0,
+      "marge_g": 57.4554,
+      "taux_marge": 0.44285714285714284,
+      "delai_paiement_jours": 60
+    }
+  },
+  "lancement": {
+    "frais_de_lancement": {
+      "coffre fort homologue": 2200.0,
+      "balance certifiee et testeurs": 950.0,
+      "logiciel livre de police": 480.0,
+      "declaration et poincon responsabilite": 350.0,
+      "formation lcb ft": 400.0,
+      "amenagement et securite": 1500.0,
+      "conseil juridique et comptable creation": 900.0
+    },
+    "total_frais_de_lancement": 6780.0,
+    "grammes_en_stock_permanent": 250,
+    "prix_achat_g": 72.2826,
+    "fonds_de_roulement": 18070.65,
+    "total": 24850.65
+  },
+  "seuils": {
+    "an1": {
+      "marge_par_gramme": 20.452269,
+      "charges_a_couvrir": 6120.0,
+      "grammes": 299.23330267169865,
+      "grammes_par_mois": 24.936108555974887,
+      "transactions_par_mois": 1.1334594798170403
+    },
+    "an2": {
+      "marge_par_gramme": 20.452269,
+      "charges_a_couvrir": 8920.0,
+      "grammes": 436.13742807705097,
+      "grammes_par_mois": 36.34478567308758,
+      "transactions_par_mois": 1.6520357124130718
+    },
+    "an3": {
+      "marge_par_gramme": 20.452269,
+      "charges_a_couvrir": 11100.0,
+      "grammes": 542.7270685712182,
+      "grammes_par_mois": 45.22725571426818,
+      "transactions_par_mois": 2.055784350648554
+    }
+  },
+  "sensibilite_cours": {
+    "valeur_stock_au_cours_actuel": 18070.65,
+    "variations": {
+      "-30%": {
+        "valeur_du_stock": 12649.455,
+        "effet": -5421.195000000001
+      },
+      "-20%": {
+        "valeur_du_stock": 14456.520000000002,
+        "effet": -3614.1300000000006
+      },
+      "-10%": {
+        "valeur_du_stock": 16263.585000000001,
+        "effet": -1807.0650000000003
+      },
+      "+10%": {
+        "valeur_du_stock": 19877.715000000004,
+        "effet": 1807.0650000000003
+      },
+      "+20%": {
+        "valeur_du_stock": 21684.780000000002,
+        "effet": 3614.1300000000006
+      }
+    }
+  },
+  "scenarios": {
+    "prudent": {
+      "an1": {
+        "grammes_rachetes": 700,
+        "transactions": 31.818181818181817,
+        "achats": 50597.82,
+        "ventes": 65673.3756,
+        "perte_affinage": 758.9673000000001,
+        "marge_brute": 14316.5883,
+        "taux_marge_sur_ventes": 0.21799683919399446,
+        "taxe_collectee_reversee": 164.442915,
+        "communication": 1800.0,
+        "charges_fixes": 4320.0,
+        "resultat": 8196.5883
+      },
+      "an2": {
+        "grammes_rachetes": 1600,
+        "transactions": 72.72727272727273,
+        "achats": 115652.16,
+        "ventes": 150110.5728,
+        "perte_affinage": 1734.7824000000003,
+        "marge_brute": 32723.63039999999,
+        "taux_marge_sur_ventes": 0.21799683919399443,
+        "taxe_collectee_reversee": 375.86952,
+        "communication": 3600.0,
+        "charges_fixes": 5320.0,
+        "resultat": 23803.63039999999
+      },
+      "an3": {
+        "grammes_rachetes": 2800,
+        "transactions": 127.27272727272727,
+        "achats": 202391.28,
+        "ventes": 262693.5024,
+        "perte_affinage": 3035.8692000000005,
+        "marge_brute": 57266.3532,
+        "taux_marge_sur_ventes": 0.21799683919399446,
+        "taxe_collectee_reversee": 657.77166,
+        "communication": 4800.0,
+        "charges_fixes": 15900.0,
+        "resultat": 36566.3532
+      }
+    },
+    "realiste": {
+      "an1": {
+        "grammes_rachetes": 1200,
+        "transactions": 54.54545454545455,
+        "achats": 86739.12,
+        "ventes": 112582.9296,
+        "perte_affinage": 1301.0868,
+        "marge_brute": 24542.722800000007,
+        "taux_marge_sur_ventes": 0.2179968391939945,
+        "taxe_collectee_reversee": 281.90214000000003,
+        "communication": 1800.0,
+        "charges_fixes": 4320.0,
+        "resultat": 18422.722800000007
+      },
+      "an2": {
+        "grammes_rachetes": 3000,
+        "transactions": 136.36363636363637,
+        "achats": 216847.80000000002,
+        "ventes": 281457.324,
+        "perte_affinage": 3252.7170000000006,
+        "marge_brute": 61356.807,
+        "taux_marge_sur_ventes": 0.21799683919399446,
+        "taxe_collectee_reversee": 704.7553500000001,
+        "communication": 3600.0,
+        "charges_fixes": 14920.0,
+        "resultat": 42836.807
+      },
+      "an3": {
+        "grammes_rachetes": 5500,
+        "transactions": 250.0,
+        "achats": 397554.3,
+        "ventes": 516005.094,
+        "perte_affinage": 5963.3145,
+        "marge_brute": 112487.47949999999,
+        "taux_marge_sur_ventes": 0.21799683919399446,
+        "taxe_collectee_reversee": 1292.051475,
+        "communication": 4800.0,
+        "charges_fixes": 29900.0,
+        "resultat": 77787.47949999999
+      }
+    },
+    "optimiste": {
+      "an1": {
+        "grammes_rachetes": 2000,
+        "transactions": 90.9090909090909,
+        "achats": 144565.2,
+        "ventes": 187638.216,
+        "perte_affinage": 2168.478,
+        "marge_brute": 40904.53799999997,
+        "taux_marge_sur_ventes": 0.21799683919399435,
+        "taxe_collectee_reversee": 469.83690000000007,
+        "communication": 1800.0,
+        "charges_fixes": 4320.0,
+        "resultat": 34784.53799999997
+      },
+      "an2": {
+        "grammes_rachetes": 5000,
+        "transactions": 227.27272727272728,
+        "achats": 361413.0,
+        "ventes": 469095.54,
+        "perte_affinage": 5421.195000000001,
+        "marge_brute": 102261.34499999997,
+        "taux_marge_sur_ventes": 0.21799683919399443,
+        "taxe_collectee_reversee": 1174.5922500000001,
+        "communication": 3600.0,
+        "charges_fixes": 14920.0,
+        "resultat": 83741.34499999997
+      },
+      "an3": {
+        "grammes_rachetes": 9000,
+        "transactions": 409.09090909090907,
+        "achats": 650543.4,
+        "ventes": 844371.972,
+        "perte_affinage": 9758.151000000002,
+        "marge_brute": 184070.42099999991,
+        "taux_marge_sur_ventes": 0.21799683919399437,
+        "taxe_collectee_reversee": 2114.26605,
+        "communication": 4800.0,
+        "charges_fixes": 29900.0,
+        "resultat": 149370.42099999991
+      }
+    }
+  }
+}

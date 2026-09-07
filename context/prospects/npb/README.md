@@ -147,3 +147,62 @@ Toute piste doit les passer avant d'être montrée au client :
 
 Quand le client réoriente, c'est `prompt-claude-design.md` qu'on modifie, jamais
 le résultat produit.
+
+---
+
+## Les deux business plans, ajoutés le 6 septembre 2026
+
+Le client a demandé deux dossiers économiques, au-delà de la refonte de logo qui
+était le périmètre initial. **C'est une prestation distincte, à facturer à part.**
+
+| Dossier | Ce qu'il couvre | Verdict en une ligne |
+|---|---|---|
+| `vetements/` | T-shirts et sweats brodés, plus une sacoche en maroquinerie | Tient debout. 5 485 € à sortir avant la première vente. Le vrai frein est le minimum de commande, pas le prix de revient |
+| `or/` | Rachat d'or aux particuliers, revente aux particuliers et aux bijoutiers | Tient debout mais capitalistique : 24 851 € à immobiliser, dont 18 071 € de stock. Activité lourdement réglementée |
+
+### Ce que les deux dossiers disent ensemble
+
+**On ne lance pas les deux la même année.** Plus de 30 000 € d'immobilisation, deux
+métiers, deux réglementations et deux clientèles à apprendre en même temps.
+
+**L'or finance le vêtement, jamais l'inverse.** Rotation de 13 jours d'un côté, stock
+immobilisé des mois de l'autre.
+
+**L'audience de la marque est l'atout du projet or.** C'est le seul avantage que NPB a
+sur les cinq comptoirs déjà installés en Guadeloupe. Mais les deux communications
+restent séparées : une cliente qui achète un t-shirt et une vendeuse qui cède
+l'alliance de sa mère ne sont pas dans le même état d'esprit.
+
+### Les trois chiffres les plus fragiles, à vérifier avant de montrer les dossiers
+
+1. **Le prix de reprise de l'affineur.** Le modèle retient 96 % de la valeur théorique.
+   À 92 %, la marge chute de 20,45 € à 17,67 € le gramme. **Un appel suffit à le
+   vérifier, et c'est l'action la plus rentable de tout le dossier.**
+2. **Le coût réel du blanc et de la broderie.** 13 € et 3 € viennent de fourchettes
+   publiées, pas d'un devis. Deux demandes de devis à un atelier portugais et à un
+   brodeur.
+3. **La recherche d'antériorité INPI sur le nom NPB.** Gratuite, une heure, et c'est le
+   seul point qui peut invalider le projet vêtements en entier.
+
+### Organisation des fichiers
+
+Chaque dossier suit la même structure :
+
+| Fichier | Rôle |
+|---|---|
+| `recherche-marche.md` | Les chiffres avec leur source et leur date. Rien n'entre dans le BP sans y figurer d'abord |
+| `hypotheses.json` | **Toutes** les hypothèses chiffrées, au même endroit. C'est le seul fichier à modifier |
+| `previsionnel.py` | Calcule le prévisionnel depuis `hypotheses.json` |
+| `previsionnel.json`, `previsionnel-tableaux.md` | Sorties du calcul, jamais éditées à la main |
+| `business-plan.md` | Le texte, avec des marqueurs `{{TABLEAU: ...}}` à la place des chiffres |
+| `assembler.py` | Injecte les tableaux calculés dans le texte, puis produit le PDF |
+| `generer_bp.py` | Markdown vers PDF, repris du dossier foulards-soie |
+
+**Pour changer un chiffre : modifier `hypotheses.json`, puis relancer.**
+
+```
+python3 previsionnel.py && python3 assembler.py NPB-Business-Plan-Or.pdf
+```
+
+Aucun chiffre n'est recopié à la main entre le calcul et le document : c'est ce qui
+garantit que les totaux tombent juste après une modification d'hypothèse.

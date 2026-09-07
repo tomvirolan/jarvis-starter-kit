@@ -1,0 +1,142 @@
+{
+  "_lisez_moi": "Toutes les hypotheses chiffrees du business plan vetements NPB. Modifier ici, puis relancer previsionnel.py. Aucun chiffre ne doit etre ecrit en dur ailleurs. Montants en euros HT sauf mention contraire.",
+  "_statut": "HYPOTHESES DE TRAVAIL - a valider par devis reels aupres d'un atelier portugais et d'un brodeur",
+  "_date": "2026-09-06",
+  "marque": "NPB - Née Pour Briller",
+  "tva": 0.2,
+  "produits": {
+    "tshirt": {
+      "libelle": "T-shirt coton lourd 240 g/m², signe brodé poitrine 25 mm",
+      "prix_vente_ttc": 65.0,
+      "cout_blanc": 13.0,
+      "cout_broderie_signe": 3.0,
+      "cout_etiquette_tissee": 1.2,
+      "cout_packaging": 2.5,
+      "moq": 100,
+      "_source": "Blanc premium Portugal 10-15 EUR (latelier.academy, opentextile.co). Broderie 5000 points en serie de 50 : 3 EUR/piece (magic-custom.com)."
+    },
+    "sweat": {
+      "libelle": "Sweat molleton 400 g/m², signe poitrine et grande broderie dos",
+      "prix_vente_ttc": 120.0,
+      "cout_blanc": 26.0,
+      "cout_broderie_signe": 3.0,
+      "cout_etiquette_tissee": 1.2,
+      "cout_packaging": 3.5,
+      "cout_broderie_dos": 9.0,
+      "moq": 100,
+      "_note": "La grande broderie dos est dense, donc chere. Elle ne se justifie que sur une piece vendue au-dessus de 100 EUR."
+    },
+    "sacoche": {
+      "libelle": "Sacoche bandoulière en toile enduite, signe brodé",
+      "prix_vente_ttc": 95.0,
+      "cout_blanc": 24.0,
+      "cout_broderie_signe": 3.5,
+      "cout_etiquette_tissee": 1.2,
+      "cout_packaging": 3.0,
+      "moq": 50,
+      "_note": "Toile enduite et non cuir : MOQ 50 au lieu de 200, cout unitaire a deux chiffres au lieu de trois. C'est la seule maroquinerie finançable la premiere annee.",
+      "_source": "MOQ toile des 50 pieces, cuir sur mesure 200 pieces, cout unitaire maroquinerie cuir 200-500 EUR (europages, fournisseur-textiles.fr)."
+    }
+  },
+  "cout_variable_commun": {
+    "expedition": 5.0,
+    "frais_paiement": 2.0,
+    "_note": "Expedition France metropolitaine depuis la Guadeloupe, moyenne lissee. Frais de paiement environ 2,5 % du panier."
+  },
+  "investissement_initial": {
+    "numerisation_broderie_signe": 50.0,
+    "numerisation_broderie_dos": 50.0,
+    "prototypes_et_echantillons": 450.0,
+    "etiquettes_tissees_premiere_commande": 180.0,
+    "shooting_photo": 600.0,
+    "site_boutique_en_ligne": 350.0,
+    "depot_marque_inpi": 250.0,
+    "_note_inpi": "Depot de marque INPI, une classe : 190 EUR, plus classes supplementaires. 250 EUR couvre deux classes (vetement et maroquinerie).",
+    "_note_site": "Abonnement boutique premiere annee plus nom de domaine. Le design est realise par Tom."
+  },
+  "premier_drop": {
+    "_note": "Le lancement reel. Quantites choisies au plus pres des MOQ pour limiter l'immobilisation.",
+    "tshirt_quantite": 100,
+    "sweat_quantite": 0,
+    "sacoche_quantite": 50,
+    "_note_sweat": "Le sweat est volontairement absent du premier drop : 26 EUR de blanc plus 9 EUR de broderie dos, sur 100 pieces, doublent le besoin de tresorerie."
+  },
+  "charges_fixes_annuelles": {
+    "an1": {
+      "boutique_en_ligne": 350.0,
+      "comptabilite": 700.0,
+      "assurance_rc_pro": 300.0,
+      "frais_bancaires_pro": 180.0,
+      "_note": "Aucun local, aucun salaire. Activite conduite en propre la premiere annee."
+    },
+    "an2": {
+      "boutique_en_ligne": 400.0,
+      "comptabilite": 900.0,
+      "assurance_rc_pro": 320.0,
+      "frais_bancaires_pro": 200.0,
+      "stockage_et_logistique": 600.0
+    },
+    "an3": {
+      "boutique_en_ligne": 450.0,
+      "comptabilite": 1100.0,
+      "assurance_rc_pro": 350.0,
+      "frais_bancaires_pro": 220.0,
+      "stockage_et_logistique": 1800.0,
+      "aide_ponctuelle": 3000.0
+    }
+  },
+  "budget_acquisition_pct_ca": {
+    "an1": 0.08,
+    "an2": 0.1,
+    "an3": 0.1,
+    "_note": "Volontairement bas. Le rapport Sourceready 2026 decrit une desirabilite fondee sur la rarete et le stade micro, pas sur la pression publicitaire. Le budget sert surtout aux envois createurs et aux marches locaux."
+  },
+  "scenarios_ventes": {
+    "_note": "Nombre de pieces vendues par an, tous produits confondus, reparties selon repartition_mix.",
+    "prudent": {
+      "an1": 90,
+      "an2": 190,
+      "an3": 330
+    },
+    "realiste": {
+      "an1": 140,
+      "an2": 320,
+      "an3": 620
+    },
+    "optimiste": {
+      "an1": 200,
+      "an2": 520,
+      "an3": 1050
+    }
+  },
+  "repartition_mix": {
+    "tshirt": 0.62,
+    "sacoche": 0.23,
+    "sweat": 0.15,
+    "_note": "An 1 le sweat n'est pas produit ; le previsionnel reporte sa part sur le t-shirt la premiere annee."
+  },
+  "taux_invendus": 0.12,
+  "_note_invendus": "Part de la production non ecoulee, passee en perte. Realiste pour une premiere collection sans historique de tailles.",
+  "charges_conditionnelles": {
+    "_note": "Charge engagee seulement si le volume de l'annee atteint ce nombre de pieces vendues. Sans cela le scenario prudent porterait une charge qu'aucun dirigeant n'engagerait a ce niveau d'activite.",
+    "aide_ponctuelle": 500,
+    "stockage_et_logistique": 250
+  },
+  "libelles_postes": {
+    "_note": "Libelles lisibles des postes de cout, pour les tableaux du business plan.",
+    "blanc": "le vêtement nu",
+    "broderie signe": "la broderie du signe",
+    "broderie dos": "la grande broderie dos",
+    "etiquette tissee": "l'étiquette tissée",
+    "packaging": "l'emballage",
+    "expedition": "l'expédition",
+    "frais paiement": "les frais de paiement",
+    "numerisation broderie signe": "Numérisation du fichier de broderie, signe",
+    "numerisation broderie dos": "Numérisation du fichier de broderie, dos",
+    "prototypes et echantillons": "Prototypes et échantillons",
+    "etiquettes tissees premiere commande": "Étiquettes tissées, première commande",
+    "shooting photo": "Shooting photo",
+    "site boutique en ligne": "Boutique en ligne, première année",
+    "depot marque inpi": "Dépôt de marque INPI, deux classes"
+  }
+}
