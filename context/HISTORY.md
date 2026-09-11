@@ -7,6 +7,19 @@
 
 ---
 
+## 2026-09-11
+
+### Ajout d'un journal finance automatique
+- Tom souhaite un second journal, sur le modèle de sa veille actualités, dédié à la finance (cours du marché, actu financière)
+- Périmètre choisi : marchés actions et indices (CAC 40, S&P 500, Nasdaq, Dow Jones, Euro Stoxx 50), en vue générale
+- Pas d'actif précis suivi pour l'instant
+- Création de la skill `veille-finance-contextualisee` (`.claude/skills/veille-finance/`)
+- Création de la commande `/finance` (`.claude/commands/finance.md`)
+- Ajout d'un point finance court intégré à la routine `/morning`
+- Règles posées : pas de conseil d'investissement, chiffres sourcés et datés, jamais de cours inventé
+
+---
+
 ## 2026-05-29
 
 ### Installation initiale du Jarvis

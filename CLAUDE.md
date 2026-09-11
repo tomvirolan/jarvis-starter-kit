@@ -75,9 +75,11 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 │   ├── commands/
 │   │   ├── prime.md             # /prime pour démarrer une session
 │   │   ├── update.md            # /update pour mettre à jour le contexte
-│   │   └── morning.md           # /morning pour démarrer la journée
+│   │   ├── morning.md           # /morning pour démarrer la journée
+│   │   └── finance.md           # /finance pour le journal finance du jour
 │   └── skills/
-│       └── recherche-actualites/ # Skill veille personnalisée
+│       ├── recherche-actualites/ # Skill veille personnalisée
+│       └── veille-finance/       # Skill journal finance quotidien
 └── module-installs/
     └── jarvis-install/          # Module d'installation initial
 ```
@@ -113,7 +115,13 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 
 **Objectif :** Démarrer ma journée avec une veille personnalisée en 30 secondes.
 
-Claude va effectuer une veille des actualités du jour, filtrée selon mon contexte personnel (mes objectifs, mes projets), et me proposer un focus pour la journée. Cette commande utilise la skill `recherche-actualites-contextualisees`.
+Claude va effectuer une veille des actualités du jour, filtrée selon mon contexte personnel (mes objectifs, mes projets), et me proposer un focus pour la journée. Cette commande utilise la skill `recherche-actualites-contextualisees`. Elle inclut aussi un point finance court.
+
+### /finance
+
+**Objectif :** Avoir mon journal finance du jour en 30 secondes.
+
+Claude va rapporter le cours des marchés (indices CAC 40, S&P 500, Nasdaq, etc.), les mouvements notables du jour et les actualités financières marquantes. Vue générale des marchés par défaut. Cette commande utilise la skill `veille-finance-contextualisee`. Pas de conseil d'investissement, chiffres sourcés et datés uniquement.
 
 ---
 
@@ -124,6 +132,12 @@ Claude va effectuer une veille des actualités du jour, filtrée selon mon conte
 Skill de veille intelligente qui filtre les actualités selon mon contexte personnel. Activée automatiquement quand je demande "fais-moi un point sur les actualités", "donne-moi les news du jour", ou via la commande `/morning`.
 
 L'avantage : pas de bruit. Seulement ce qui me concerne vraiment, vu mes objectifs et projets actuels.
+
+### veille-finance-contextualisee
+
+Skill de journal financier quotidien. Activée automatiquement quand je demande "fais-moi le point sur la finance", "les cours du marché", "où en sont les marchés", ou via la commande `/finance`.
+
+Elle rapporte l'état des marchés actions et indices, les mouvements du jour et l'actu financière qui compte. Règles strictes : pas de conseil d'investissement, chiffres sourcés et datés uniquement, jamais de cours inventé.
 
 ---
 

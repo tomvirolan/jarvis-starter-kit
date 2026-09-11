@@ -24,7 +24,14 @@ Lance la skill `recherche-actualites-contextualisees` avec ces paramètres par d
 - Filtre : selon mon contexte chargé
 - Format : présentation matinale claire
 
-### Étape 3 : Ajouter le résumé de mon agenda (si possible)
+### Étape 3 : Ajouter un point finance court
+
+Lance la skill `veille-finance-contextualisee` en **version courte** :
+- Juste les indices majeurs (CAC 40, S&P 500, Nasdaq) et 1 seule actu finance marquante
+- Pas le format complet de la skill, seulement un condensé de 3 à 4 lignes
+- Pas de conseil d'investissement, chiffres sourcés uniquement, toujours daté
+
+### Étape 4 : Ajouter le résumé de mon agenda (si possible)
 
 Si un connecteur calendrier (Google Calendar, etc.) est actif :
 - Récupère mes événements de la journée
@@ -32,7 +39,7 @@ Si un connecteur calendrier (Google Calendar, etc.) est actif :
 
 Si aucun connecteur calendrier actif, ne mentionne rien sur l'agenda.
 
-### Étape 4 : Présenter le tout dans un format unique
+### Étape 5 : Présenter le tout dans un format unique
 
 Format de sortie attendu :
 
@@ -41,6 +48,9 @@ Format de sortie attendu :
 
 📰 Votre veille du jour
 [Résultat de la skill recherche-actualites-contextualisees]
+
+💹 Le point finance
+[Indices majeurs + 1 actu finance marquante, en 3-4 lignes]
 
 📅 Votre agenda du jour (si connecteur disponible)
 [Liste des événements de la journée]
