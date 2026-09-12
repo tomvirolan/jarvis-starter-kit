@@ -4,6 +4,9 @@ Projet de la sœur de Tom : lancer une marque de foulards en soie.
 Positionnement visé : international, vente en ligne.
 Prestation gratuite. Ouvert le 2 septembre 2026.
 
+**La marque s'appelle Don Angel**, nom retenu le 7 septembre 2026.
+Disponibilité à l'INPI encore à vérifier (voir annexe du business plan).
+
 **Où elle en est :** elle explore. Elle veut savoir si son idée tient debout,
 elle n'est pas encore sur un dossier bancaire. Le document est donc calibré pour
 décider, pas pour convaincre un banquier, même si le dossier complet est là
@@ -23,6 +26,8 @@ pour le jour où il servira.
 | `business-plan.md` | Le document rédigé |
 | `generer_bp.py` | Transforme le markdown en PDF |
 | `Business-Plan.pdf` | Le livrable, celui qu'on envoie |
+| `gen_questionnaire_logo.py` | Questionnaire logo à cases cochables, part du signe astrologique du Lion qu'elle veut faire redessiner |
+| `Questionnaire-Logo.pdf` | Le questionnaire logo, à lui envoyer |
 
 ## Le cycle de travail
 

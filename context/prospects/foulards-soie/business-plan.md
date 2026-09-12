@@ -813,7 +813,8 @@ test.
    se permettre de perdre.
 4. **Qui assemble l'embout sur le foulard**, et à quel coût.
 5. Le dessin exact de l'embout, et son dépôt en dessin ou modèle.
-6. Le nom de la marque et sa disponibilité à l'INPI.
+6. **Le nom est choisi : Don Angel** (retenu le 07/09/2026). Reste sa
+   disponibilité à l'INPI à vérifier, avant toute dépense d'identité visuelle.
 7. Le parcours et la légitimité de la porteuse.
 8. Trois devis réels : soie, embouts, assemblage.
 9. Le statut juridique et le pays d'immatriculation.

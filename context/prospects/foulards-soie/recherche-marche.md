@@ -3,6 +3,8 @@
 > Recherche effectuée le 2 septembre 2026. Chaque chiffre a sa source.
 > Rien dans ce fichier ne vient de la cliente : ce sont des données externes,
 > à confronter avec ses réponses au questionnaire de brief.
+> Complétée le 7 septembre 2026 : contacts ateliers France/Italie, poids du
+> cadeau, saisonnalité, dépôt-vente, profil de la clientèle (sections 3, 6, 7, 8).
 
 ---
 
@@ -70,6 +72,24 @@ Hermès. Aucun prix public n'est disponible : il faut demander des devis nominat
 Ordre de grandeur professionnel à confirmer par devis : **entre 40 € et 80 €** le
 carré roulotté main en petite série, soit un coût 5 à 8 fois supérieur à la Chine.
 
+**Contacts identifiés le 07/09/2026, à solliciter pour un devis nominatif :**
+
+| Atelier | Ce qu'il propose | Contact | Source |
+|---|---|---|---|
+| [Frénésy](https://www.frenesy.net/) (Lyon) | Foulards et carrés en soie, petite et grande série | 04 84 88 53 39, formulaire sur le site | Page publiée 05/2020 |
+| [Brochier Soieries](https://www.linkedin.com/company/brochier-soieries) (Lyon) | Création et fabrication sur mesure, studio pour produits exclusifs sur cahier des charges | Via le site brochiersoieries.com | LinkedIn, consulté 23/03/2025 |
+| [CB Tissus / CB Foulards](https://cb-tissus-grenoble.fr/foulards-en-soie-2/) (Grenoble) | Foulards 100 % soie fabriqués en France, éditions limitées | Téléphone sur le site | Page publiée 31/08/2021 |
+| [Antartide](https://www.antartide.it/contact.cfm) (Côme, Italie) | Cravates, foulards et accessoires, entièrement made in Italy | info@antartide.it | Page contact du site |
+| [Larioseta](https://larioseta.com/) (Côme, Italie) | Foulards carrés en soie, fashion scarves, private label | info@larioseta.com, +39 031 570823 | Site consulté |
+| [Annuaire ItalianModa](https://www.italianmoda.com/italy-FASHION-ACCESSORIES_Silk-Scarves) | Autres fabricants italiens : Olitex, Gesys, Aquadulza, B&B Foulards | Contacts commerciaux sur l'annuaire | Page annuaire consultée |
+
+**Chine, un fournisseur déjà en contact.** Point du 07/09/2026 : la porteuse a
+déjà un fournisseur en Chine, pas encore documenté ici (nom, ville, prix pas
+encore connus de ce côté). Un déplacement sur place est prévu en février 2027
+pour le rencontrer et valider la production. Ça règle la question autrement
+que par une recherche web : à documenter ici dès le retour (nom, prix réel,
+MOQ, délais), pour remplacer l'hypothèse `filieres.chine` de `hypotheses.json`.
+
 **L'arbitrage central du projet.** Made in France coûte 5 à 8 fois plus cher mais
 ouvre le prix de vente à 150-250 € et donne un argument de marque défendable.
 La Chine permet une marge brute très élevée mais oblige à construire la valeur
@@ -133,10 +153,70 @@ plan, après confirmation du pays d'immatriculation.
 
 ---
 
-## 6. Ce que cette recherche ne dit pas encore
+## 6. Le poids du cadeau et la saisonnalité
 
-- Les devis réels des fabricants, français comme chinois. Aucun chiffre de
-  fabrication ne sera fiable avant trois devis en main.
-- Le poids du marché du cadeau dans le chiffre d'affaires des marques comparables.
-- La saisonnalité précise du foulard sur l'année.
-- Les conditions du dépôt-vente en boutique (taux de commission pratiqué).
+| Donnée | Valeur | Source |
+|---|---|---|
+| Achat de luxe fait comme cadeau | 45 % des achats de luxe, à traiter comme indicateur secondaire | [WorldMetrics, rapport 2026](https://worldmetrics.org/luxury-goods-statistics/) |
+| Usages avant achat en ligne (luxe) | 53 % achètent en ligne pour la commodité, 48 % pour trouver de bonnes affaires ; le cadeau ressort comme un usage important sans pourcentage isolé comparable | [Ipsos/Google, rapport luxe global](https://www.thinkwithgoogle.com/_qs/documents/714/affluent-shoppers-luxury-goods-global_research-studies.pdf) |
+| Pics de la demande foulard luxe | Début août et mars | [Analyse de tendances, 2025](https://www.accio.com/business/foulard-luxury-trends) |
+| Creux de la demande | Janvier et novembre | idem |
+
+**Lecture.** Les deux chiffres sur le poids du cadeau (45 %, 53 % / 48 %) viennent
+d'agrégateurs secondaires et portent sur le luxe en général, pas sur le foulard en
+particulier : à citer comme indication dans le business plan, jamais comme donnée
+dure. Les pics de mars et août surprennent, ni Noël ni la Fête des mères
+n'apparaissent en tête dans cette source : **à vérifier par une deuxième source**
+avant de bâtir un calendrier de lancement dessus.
+
+---
+
+## 7. Le dépôt-vente en boutique
+
+| Donnée | Valeur | Source |
+|---|---|---|
+| Répartition standard habillement / accessoires | 40/60 à 50/50 | [Guide consignation 2026](https://www.consignloop.com/guides/consignment-percentage/) |
+| Répartition côté luxe, plus favorable au consignataire | 55/45 à 70/30 | [ResaleOS](https://www.resaleos.co/blog/consignment-commission-splits) |
+| Exemple concept store luxe parisien | Commission dégressive 30 % / 20 % / 10 % selon le prix de vente, plus 5 € fixes par article | [Cornerluxe, « How to sell »](https://www.cornerluxe.com/en/content/9-how-to-sell), consulté 17/12/2024 |
+
+**Lecture.** Les guides génériques de consignation sont surtout anglo-saxons, à
+recouper avec des boutiques françaises ou guadeloupéennes réelles avant de
+chiffrer quoi que ce soit. L'exemple Cornerluxe montre qu'un concept store haut
+de gamme peut prendre une commission bien plus légère que la fourchette
+« classique » : un point à négocier au cas par cas, pas un standard à appliquer.
+
+---
+
+## 8. Le profil de la clientèle luxe et cadeau
+
+| Donnée | Valeur | Source |
+|---|---|---|
+| Âge moyen des acheteurs de luxe, marchés émergents | 37 ans | [Ipsos/Google, rapport luxe global](https://www.thinkwithgoogle.com/_qs/documents/714/affluent-shoppers-luxury-goods-global_research-studies.pdf) |
+| Part de femmes parmi ces acheteurs | 56 % | idem |
+| Équipement avant achat | Très digitalisés : smartphone, ordinateur, tablette, moteur de recherche utilisés avant l'achat | idem |
+| Achat de luxe via le social commerce, 18-34 ans | 46 % | [EMARKETER / Bizrate Insights, 2025](https://www.emarketer.com/content/luxury-consumers-still-willing-spend--with-younger-ones-leading-way) |
+| Femmes aisées ayant acheté du luxe via ordinateur (12 derniers mois) | 56 % | [Statista, enquête Q4 2024](https://www.statista.com/statistics/1608394/online-luxury-shopping-by-device-gender/) |
+
+**Lecture.** Ces chiffres portent sur le luxe global (joaillerie, maroquinerie,
+mode), pas spécifiquement sur l'accessoire à 90-180 € : à utiliser comme tendance
+de fond (clientèle jeune, très digitalisée, majoritairement féminine, qui se
+renseigne en ligne avant d'acheter même pour un achat en boutique), pas comme
+description exacte de la cliente Don Angel. Ça confirme un point déjà tranché en
+section 4 : miser sur le contenu et la recherche organique plutôt que sur la
+publicité payante pure.
+
+---
+
+## 9. Ce que cette recherche ne dit pas encore
+
+- **Les devis réels des fabricants.** Les contacts France/Italie de la section 3
+  permettent maintenant de les demander, mais aucun devis n'est encore en main.
+  Aucun chiffre de fabrication ne sera fiable avant trois devis reçus.
+- **Le prix réel, le MOQ et les délais du fournisseur chinois déjà en contact.**
+  À ramener du déplacement en Chine prévu en février 2027. Ce chiffre remplacera
+  l'hypothèse actuelle de `filieres.chine` dans `hypotheses.json` (11 €/pièce,
+  non confirmée par devis).
+- **Le poids exact du cadeau dans le CA d'une marque de foulards précisément** :
+  les chiffres du 07/09/2026 portent sur le luxe en général, pas sur ce produit.
+- **Une deuxième source sur la saisonnalité** (mars/août) pour la confirmer avant
+  de bâtir un calendrier de lancement dessus.

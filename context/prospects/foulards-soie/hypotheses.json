@@ -49,10 +49,11 @@
       "cout_fabrication_unitaire": 11.0,
       "moq_par_motif": 30,
       "delai_semaines": 6,
-      "commentaire": "Source : 8-12 USD constate. Hors droits de douane et transport."
+      "commentaire": "Source : 8-12 USD constate, hors droits de douane et transport. A REMPLACER par un prix reel : la porteuse a deja un fournisseur en Chine, deplacement prevu en fevrier 2027 pour le valider."
     }
   },
   "filiere_retenue": "europe",
+  "_note_filiere_retenue": "A reconsiderer selon le voyage en Chine de fevrier 2027 : si le fournisseur deja identifie confirme un prix proche de l'hypothese chine (11 EUR/piece contre 45 EUR/piece en Europe), la marge et tout le previsionnel changent du tout au tout.",
 
   "cout_variable_unitaire": {
     "packaging": 6.0,
