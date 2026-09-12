@@ -7,6 +7,20 @@
 
 ---
 
+## 2026-09-10
+
+### Création de deux nouveaux journaux Notion : Finance et Business
+- Sur le modèle du Journal IA existant (routine cloud à 16h), deux nouvelles routines créées :
+  - **Journal Finance** (`trig_018dU8hBA9woKdA8D6wVC62b`), tous les jours à 8h (Guadeloupe). Actus marchés/levées de fonds + rubrique fixe "Investisseurs & microboîtes" (exemple concret d'un business angel/VC qui finance une petite structure) + conseil finance actionnable. Rotation de styles : Financial Times, Wall Street Journal, The Economist, Bloomberg, Les Echos, Barron's, MarketWatch. Page Notion parente : "💰 Journal Finance"
+  - **Journal Business** (`trig_01KcJjuxpWFncGiqy4jqLUTG`), tous les jours à 12h (Guadeloupe). Actus/portraits d'entrepreneurs et de nouveaux business qui se lancent. Rotation : Forbes, Entrepreneur, Inc., Fast Company, TechCrunch, Fortune, Bloomberg Businessweek. Page Notion parente : "🚀 Journal Business"
+  - Les deux se terminent par une section "Focus Tom" reliée à son ambition d'agence IA. Horaires étalés dans la journée pour ne pas recevoir les 3 journaux (IA à 16h) d'un coup
+- **Nouveau, absent du Journal IA actuel : génération automatique d'images.** Découverte en creusant le sujet que les images du Journal IA sont en réalité un atelier manuel séparé (`context/atelier-images.md`, commande `/visuel`, Gemini à la main), jamais branchées sur la routine automatique. Pour ces deux nouveaux journaux, l'image d'en-tête est générée automatiquement dans la routine elle-même (recette fixe par style du jour + sujet du jour, sur le même principe que l'atelier), via l'API Gemini
+- Décisions prises avec Tom : Gemini plutôt qu'OpenAI pour les images (cohérent avec son usage existant), WebSearch gardé plutôt que d'ajouter Perplexity (éviter une troisième clé API payante, cohérent avec le principe "budget serré, pas d'abonnements multiples")
+- **Reste à faire :** Tom doit créer une clé API Gemini sur ai.google.dev et l'ajouter directement dans les paramètres de chaque routine sur claude.ai (variable `GEMINI_API_KEY`), pas dans le chat. Tant que ce n'est pas fait, les routines publient les pages sans image et le signalent
+- Les deux routines ont été testées manuellement une première fois (`RemoteTrigger run`) pour valider la création de page Notion avant de laisser tourner en automatique
+
+---
+
 ## 2026-08-31
 
 ### Reprise après 7 semaines de pause + tri de deux propositions d'emploi

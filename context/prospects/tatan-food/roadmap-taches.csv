@@ -1,0 +1,55 @@
+Phase,Tache,Depend de,Statut,Duree,Prix,Qui,Bloquant
+P0 - Deblocage,Savoir quand il ferme et rouvre son entreprise,,A faire,-,0,Client,Oui
+P0 - Deblocage,Decider ensemble : on attend la nouvelle structure ou on construit sans mettre en ligne,Savoir quand il ferme et rouvre son entreprise,A faire,-,0,Tom + Client,Oui
+P0 - Deblocage,Recuperer la carte actuelle complete avec les prix du 78,,A faire,-,0,Client,Oui
+P0 - Deblocage,Recuperer la liste des communes livrees,,A faire,-,0,Client,Oui
+P0 - Deblocage,Obtenir le tarif de livraison par commune ou par zone,Recuperer la liste des communes livrees,A faire,-,0,Client,Oui
+P0 - Deblocage,Obtenir l adresse et les horaires de retrait sur place,,A faire,-,0,Client,Oui
+P0 - Deblocage,Verifier ensemble l acces API SumUp dans son back-office,,A faire,0.5 j,0,Tom + Client,Oui
+P0 - Deblocage,Voir les photos produits de ses yeux,,A faire,-,0,Client,Oui
+P0 - Deblocage,Faire repondre le questionnaire design,,A faire,-,0,Client,Oui
+P0 - Deblocage,Reposer la question 2 sur les Tresse Royales,,A faire,-,0,Tom,Oui
+P0 - Deblocage,Obtenir les reponses aux questions 18 a 21,,A faire,-,0,Client,Non
+P0 - Deblocage,Aborder le budget avant de sortir un chiffre,,A faire,-,0,Tom,Non
+P1 - Fondations,Choisir et acheter le nom de domaine,Obtenir les reponses aux questions 18 a 21,A faire,0.5 j,,Client,Non
+P1 - Fondations,Souscrire l hebergement mutualise francais,,A faire,0.5 j,150-200,Tom,Non
+P1 - Fondations,Installer WordPress,Souscrire l hebergement mutualise francais,A faire,0.25 j,,Tom,Non
+P1 - Fondations,Installer et configurer WooCommerce France TVA euro,Installer WordPress,A faire,0.5 j,,Tom,Non
+P1 - Fondations,Installer un theme leger Astra ou GeneratePress,Installer WordPress,A faire,0.25 j,,Tom,Non
+P1 - Fondations,Activer les sauvegardes automatiques,Installer WordPress,A faire,0.25 j,,Tom,Non
+P2 - Catalogue,Creer les produits a partir de la carte reelle,Recuperer la carte actuelle complete avec les prix du 78,A faire,1 j,250-350,Tom,Non
+P2 - Catalogue,Monter le configurateur d options viande sauce supplements,Creer les produits a partir de la carte reelle,A faire,1 j,,Tom,Non
+P2 - Catalogue,Prevoir le champ accompagnement de la semaine modifiable par le client,Creer les produits a partir de la carte reelle,A faire,0.5 j,,Tom,Non
+P2 - Catalogue,Creer les categories formules et offres flash,Creer les produits a partir de la carte reelle,A faire,0.5 j,,Tom,Non
+P2 - Catalogue,Coder la regle de minimum 2 plats ou 2 tresses ou 1 de chaque,Creer les produits a partir de la carte reelle,A faire,0.5 j,,Tom,Non
+P2 - Catalogue,Mettre en place le coupon supplements offerts premiere commande,Creer les produits a partir de la carte reelle,A faire,0.5 j,,Tom,Non
+P3 - Precommande,Automatiser l ouverture lundi et la fermeture jeudi soir,Installer et configurer WooCommerce France TVA euro,A faire,0.5 j,250-300,Tom,Non
+P3 - Precommande,Installer les creneaux samedi 14h-17h et dimanche 11h-16h,Automatiser l ouverture lundi et la fermeture jeudi soir,A faire,0.5 j,,Tom,Non
+P3 - Precommande,Configurer les zones de livraison par commune avec tarifs,Obtenir le tarif de livraison par commune ou par zone,A faire,0.5 j,,Tom,Non
+P3 - Precommande,Ajouter le retrait sur place en methode gratuite,Obtenir l adresse et les horaires de retrait sur place,A faire,0.25 j,,Tom,Non
+P3 - Precommande,Afficher le bandeau samedi et dimanche uniquement,,A faire,0.25 j,,Tom,Non
+P3 - Precommande,Rediger la page consignes et zones de livraison,Recuperer la liste des communes livrees,A faire,0.5 j,,Tom + Client,Non
+P4 - Paiement,Installer le plugin SumUp Payment Gateway for WooCommerce,Verifier ensemble l acces API SumUp dans son back-office,A faire,0.5 j,200-250,Tom,Non
+P4 - Paiement,Connecter le compte SumUp et les cles API,Installer le plugin SumUp Payment Gateway for WooCommerce,A faire,0.5 j,,Tom + Client,Non
+P4 - Paiement,Tester une vraie commande a 1 euro payee puis remboursee,Connecter le compte SumUp et les cles API,A faire,0.25 j,,Tom,Oui
+P4 - Paiement,Rediger CGV mentions legales et politique de remboursement,Decider ensemble : on attend la nouvelle structure ou on construit sans mettre en ligne,A faire,0.5 j,,Tom,Oui
+P5 - WhatsApp,Tester le plugin de notification WhatsApp en conditions reelles,Installer et configurer WooCommerce France TVA euro,A faire,0.5 j,150-200,Tom,Non
+P5 - WhatsApp,Mettre en place le repli mail plus app mobile WooCommerce,Installer et configurer WooCommerce France TVA euro,A faire,0.25 j,,Tom,Non
+P5 - WhatsApp,Faire valider la notification sur son propre telephone,Tester le plugin de notification WhatsApp en conditions reelles,A faire,0.25 j,,Client,Non
+P6 - Design,Ecrire le prompt Claude Design a partir du questionnaire design,Faire repondre le questionnaire design,A faire,0.5 j,250-350,Tom,Non
+P6 - Design,Generer la maquette et la faire valider avant integration,Ecrire le prompt Claude Design a partir du questionnaire design,A faire,0.5 j,,Tom + Client,Non
+P6 - Design,Integrer la maquette sur le theme,Generer la maquette et la faire valider avant integration,A faire,1 j,,Tom,Non
+P6 - Design,Integrer les photos produits,Voir les photos produits de ses yeux,A faire,0.5 j,,Tom,Non
+P6 - Design,Trancher l usage de la baseline L orgasme culinaire assure,,A faire,-,,Tom + Client,Non
+P7 - Recette,Tester le parcours livraison samedi puis dimanche,Integrer la maquette sur le theme,A faire,0.25 j,150-200,Tom,Non
+P7 - Recette,Tester le retrait sur place,Ajouter le retrait sur place en methode gratuite,A faire,0.25 j,,Tom,Non
+P7 - Recette,Tester le blocage du panier sous le minimum,Coder la regle de minimum 2 plats ou 2 tresses ou 1 de chaque,A faire,0.25 j,,Tom,Non
+P7 - Recette,Tester l arrivee d un visiteur hors fenetre de commande,Automatiser l ouverture lundi et la fermeture jeudi soir,A faire,0.25 j,,Tom,Non
+P7 - Recette,Tester le site entier sur telephone,Integrer la maquette sur le theme,A faire,0.25 j,,Tom,Non
+P7 - Recette,Former le client 45 minutes sur la gestion quotidienne,Tester le site entier sur telephone,A faire,0.25 j,,Tom + Client,Non
+P7 - Recette,Mettre le site en ligne,Rediger CGV mentions legales et politique de remboursement,A faire,0.25 j,,Tom,Non
+P7 - Recette,Assurer deux semaines de suivi rapproche,Mettre le site en ligne,A faire,-,,Tom,Non
+Apres V1,Creer et remplir la fiche Google Business,Mettre le site en ligne,A faire,-,,Tom + Client,Non
+Apres V1,Proposer la relance du compte Instagram,Mettre le site en ligne,A faire,-,,Tom,Non
+Apres V1,Proposer un contrat de maintenance mensuel,Obtenir les reponses aux questions 18 a 21,A faire,-,,Tom,Non
+Apres V1,Etudier la duplication du site en Guadeloupe,Mettre le site en ligne,A faire,-,,Tom + Client,Non
